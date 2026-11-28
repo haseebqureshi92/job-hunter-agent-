@@ -16154,5 +16154,101 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-11-28T07:13:28.140564+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services",
+    "source": "WeWorkRemotely",
+    "title": "Stripe: Events Lead, Product & Financial Services",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services",
+    "description": "Headquarters:  South San Francisco, New York City, or Remote \n \n\n Who we are  \n About Stripe \n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n About the team \n The Events Marketing team is part of Stripe's broader Americas Marketing organization and builds high-impact event experiences across key industry, product, and segment priorities. The Product and Financial Services portfolio supports programs that drive pipeline, deepen customer relationships, and accelerate adoption of Stripe's revenue and financial infrastructure products. In this role, you'd join a team that values precision, creativity, sound judgment, and strong operational partnership. \n What you\u2019ll do \n We're looking for an experienced events professional to own the planning and execution of a focused portfolio of Product and Financial Services events within AMER Events Marketing. You'll lead end-to-end delivery of event programs aligned to Stripe's Financial Services and product go-to-market priorities, spanning third-party industry conferences and Stripe-hosted experiences. Your portfolio will include Financial Services programs such as Money20/20 and product-focused industry events. Day to day, you'll manage multiple concurrent programs while partnering closely with field marketing, product marketing, partner marketing, and external agencies to deliver experiences that support pipeline, account engagement, and relationship depth. \n Responsibilities \n \n Own end-to-end planning, coordination, and onsite execution for a portfolio of Financial Services and ",
+    "posted": "Sat, 28 Nov 2026 18:32:02 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-28T19:48:43.939912+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/stripe-enterprise-risk-management-erm-program-lead-malpb": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-enterprise-risk-management-erm-program-lead-malpb",
+    "source": "WeWorkRemotely",
+    "title": "Stripe: Enterprise Risk Management (ERM) Program Lead, MALPB",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/stripe-enterprise-risk-management-erm-program-lead-malpb",
+    "description": "Headquarters:  US-Remote\n \n\n Who we are  \n About Stripe \n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n About the team \n Stripe MALPB operates in a complex, fast-moving regulatory environment. The Risk and Compliance team is responsible for ensuring that our expansion is grounded in a bulletproof governance framework that matches the speed of our technology. Having successfully established our foundational ERM policies, taxonomy, and risk registers, we are entering the integration phase. This team is building the future of \"AI-Native\" risk management\u2014where governance frameworks are embedded into daily business operations through automated data pipelines and LLM orchestration. \n What you\u2019ll do \n We are seeking a risk professional who combines strong enterprise risk management (ERM) experience with an analytical mindset and an interest in technology. Grounded in risk, audit, or compliance, you\u2019ll help strengthen risk management across Stripe MALPB by bringing \u00a0independent judgment, cross-functional collaboration, and clear communication to complex business challenges. ERM expertise is the primary focus, complemented by SQL skills and curiosity about how AI and automation can improve risk and control processes. We are looking for a rare breed of professional: someone with the executive presence to stand up a banking governance program, combined with the hands-on engineering capabilities to automate it themselves. \u00a0 As Enterprise Risk Management Lead, you will lead MALPB\u2019s ERM program end-to-end, translating its establishe",
+    "posted": "Sat, 28 Nov 2026 18:31:46 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 3,
+    "pitch": "I noticed Stripe MALPB is building an AI-native risk management framework by integrating automated data pipelines and LLM orchestration directly into daily business operations. While my background is in full-stack engineering and AI implementation rather than traditional governance, I specialize in designing the technical infrastructure needed to operationalize these policies. I build robust data pipelines, automate compliance workflows, and deploy LLM-driven tooling that extracts insights from unstructured operational data. If you need technical firepower to bridge the gap between risk taxonomy and automated systems, I can help accelerate your integration phase.",
+    "status": "new",
+    "found_at": "2026-11-28T19:50:01.695927+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Software Engineer, Payments",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-software-engineer-payments",
+    "description": "Headquarters:  Remote, USA\n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join:  \n The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We are expanding insurance products across global markets and building the experimentation capabilities that help us understand and increase the share of Hosts and guests who are covered. You will join a fast-growing team with greenfield opportunities and a multi-year platform roadmap. \n The Difference You Will Make: \n \n Contribute to backend services and APIs for policy, coverage, enrollment and regional rules that scale to new markets. \n Translate product and regulatory requirements into clean, well-tested code and configurable platform behavior. \n Implement experimentation hooks, logging and metrics so Product and Data Science can test offers and measure attach rate with confidence. \n Partner with Product, Design, Data Science, Legal and other engineering teams to deliver high-impact work. \n Use data to find gaps in conversion and reliability, and drive fixes and improvements. \n Participate in code reviews, technical design discussions and operational improvements across the team. \n \n A Typical Day:\u00a0 \n \n Design, build and operate distributed backend services in a service-oriented architecture, with reliable monitoring, logging and alerting. \n Write and review code and technical designs, and apply sound engineering judgment within your scope. \n Build data pipelines and events that support analytics and experiments. \n Collaborate with infrastructure, security and privacy teams ",
+    "posted": "Sat, 28 Nov 2026 18:31:01 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-28T19:51:31.772008+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Senior Web Engineer, Profile & Community",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-web-engineer-profile-community",
+    "description": "Headquarters:  Remote, USA \n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join:  \n As a Web Engineer on the Profile & Community team within Airbnb\u2019s Passport & Commerce organization, you\u2019ll help build the social layer of Airbnb: a trusted social graph of real-world connections, the social features built on top of it, and the foundations that let people connect with the travelers they know and the people they meet along the way. The team is highly collaborative with its partners in design, product, data science, legal, and marketing to deliver features and experiences used by millions of people. We work closely with other engineering teams to ensure we build systems that are performant and configurable with architecture that's scalable and robust. \n \u00a0 \n A Typical Day:\u00a0 \n \n Collaborate with cross-functional partners such as Product Managers, Experience Designers and Engineers to design and deliver high-quality products on web \n Deliver high-impact social initiatives end to end. \n Build efficient and reusable web components and architect reliable, performant, and scalable solutions \n Identify areas of improvement and drive web best practices \n Working closely with Android and iOS engineers on the team to develop foundational, cross platform solutions \n Identify areas of improvement and drive web best practices, with a strong emphasis on performance, accessibility, and quality. \n Mentor, guide, advocate, and support the career growth of individual contributors. \n \n Your Expertise: \n \n 5+ years of experience in web product engineering at scale.. \n Expertise building and maintaining high-performance and scalable consumer web applicatio",
+    "posted": "Sat, 28 Nov 2026 18:30:50 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 7,
+    "pitch": "I specialize in architecting high-performance web and mobile platforms designed for scale, making the social graph work on the Profile & Community team an ideal match. With deep full-stack web expertise building reusable frontend design systems and resilient distributed backend services, I deliver responsive, high-traffic user experiences. Having engineered social features that bridge mobile and web ecosystems, I focus on performance, modular architecture, and seamless cross-functional delivery alongside product and design teams. I would welcome the opportunity to help strengthen Airbnb's trusted social layer and deliver robust, scalable community features to your millions of global users.",
+    "status": "new",
+    "found_at": "2026-11-28T19:52:15.792265+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-ads-product-innovation": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-ads-product-innovation",
+    "source": "WeWorkRemotely",
+    "title": "Pinterest: Solutions Engineer - Ads Product & Innovation",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-ads-product-innovation",
+    "description": "Headquarters:  San Francisco, CA, US; Remote, US\n \n\n About Pinterest: \n Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. \n Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the\u00a0 flexibility  to do your best work. Creating a career you love? It\u2019s Possible. \n At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. \n Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process  here . The PinTech team at Pinterest supports partnerships across a diverse set of companies to provide our Pinners with world class experiences bringing them the inspiration to create a life they love. As a Solutions Engineer, you\u2019ll work with a variety of Tier 1 clients across Pinterest products (Enterprise, Adtech, Shopping, Growth, etc.) to define and build scalable partner solutions, helping hundreds of millions of people find ideas and inspiration. You will be the evangelist of Pinterest\u2019s technology stack, both internationally and domestically.\u00a0 \n \u00a0 \n What you\u2019ll do: \n \n Serve as the subject-matter expert on the Pinterest API and partner integrations, the deep expert on Pinterest's business products and how to best troubleshoot them for partners \n Own technical relationships with partners",
+    "posted": "Sat, 28 Nov 2026 18:30:45 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 8,
+    "pitch": "I am a full-stack and mobile engineer with deep experience bridging technical integrations and product execution for high-growth platforms. Having built resilient full-stack systems and mobile client architectures, I understand the complexities of partner integrations, technical consulting, and developer APIs. I also actively leverage AI workflows to accelerate debugging, prototype solutions, and analyze data for Tier 1 client engagements. My background allows me to communicate complex architectural constraints directly with partner engineering teams while driving measurable business outcomes for your ads product ecosystem. Let's discuss how my full-stack and technical consulting background can immediately support Pinterest's PinTech initiatives.",
+    "status": "new",
+    "found_at": "2026-11-28T19:53:36.736047+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer",
+    "source": "WeWorkRemotely",
+    "title": "HR \u00e0 la carte: Senior Word Press / WooCommerce Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer",
+    "description": "Headquarters:  Kitchener, Ontario, Canada\n     URL:   https://hralacarte.ca \n \n\n Job Title Senior WordPress / WooCommerce Engineer Location Remote \u2013 Canada (EST Availability) Employment Type New, Full-Time Permanent position Compensation $100,000\u2013$130,000 CAD annually, plus 5% employer retirement matching and benefits About Mad Barn Mad Barn is a growing equine nutrition company dedicated to improving horse health through research, education, and evidence-based nutritional solutions. Our WordPress and WooCommerce platforms are central to our business, supporting e-commerce operations, recurring subscriptions, customer accounts, educational content, and custom functionality across the Canadian and US markets. As we continue to grow, we're investing in our engineering capabilities to ensure our platforms remain secure, reliable, performant, and scalable. The Opportunity We are seeking an experienced Senior WordPress / WooCommerce Engineer to join our development team. This is a hands-on technical role combining full-stack development with proactive platform engineering. You will spend approximately half your time developing new features, maintaining existing functionality, and resolving technical issues. The remaining time will focus on improving application security, database integrity, reliability, performance, and engineering practices. You will work alongside an experienced WordPress developer as a senior technical peer, contributing independently to development projects and collaboratively improving the quality and maintainability of our codebase. The ideal candidate has worked on complex, business-critical web applications and understands the engineering practices required to support a high-growth e-commerce business. You should be comfortable working directly in the codebase, investigating technical problems, identifying risks, and implementing solutions without requiring detailed instructions for every improvement. What We Offer: Competitive salary with compre",
+    "posted": "Sat, 28 Nov 2026 08:40:49 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-28T19:55:06.851873+00:00"
   }
 }
