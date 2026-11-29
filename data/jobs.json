@@ -16250,5 +16250,213 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-11-28T19:55:06.851873+00:00"
+  },
+  "remoteok-1138238": {
+    "id": "remoteok-1138238",
+    "source": "RemoteOK",
+    "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote",
+    "company": "Truelogic Software",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+    "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we\u00e2\u0080\u0099ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you\u00e2\u0080\u0099re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client This company is far more than a traditional real estate brokerage \u00e2\u0080\u0094 it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a completely new industry approach; its ecosystem spans luxury residential real estate, a powerful education platform, and an in-house creative agency, forming a vertically integrated model that is reshaping the real estate landscape, while offering engineers the opportunity to join an organization that treats technology as a core strategic differentiator, empowers small, autonomous, high-impact teams with full ownership, and values great design, clean code, and exceptional user experience, all within a company that is actively building the future of real estate. Job Summary We are seeking a highly skilled Senior Full-Stack Engineer to join a high-impact fintech-focused engineering team building resilient, scalable, and data-intensive systems. This role requires deep expertise across the full stack, from de",
+    "posted": "2026-11-28T01:40:41+00:00",
+    "tags": [
+      "exec"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:46:53.534604+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/glean-platform-security-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Glean: Platform Security Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
+    "description": "Headquarters:  Remote - US\n \n\n About Glean: \n \u00a0 \n Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. \n \u00a0 \n At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every employee. This foundation powers Glean\u2019s agentic capabilities - AI agents that automate real work across teams by accessing the industry\u2019s broadest range of data: enterprise and world, structured and unstructured, historical and real-time. The result: measurable business impact through faster onboarding, hours of productivity gained each week, and smarter, safer decisions at every level. \n \u00a0 \n Recognized by Fast Company as one of the World\u2019s Most Innovative Companies (Top 10, 2025), by CNBC\u2019s Disruptor 50, Bloomberg\u2019s AI Startups to Watch (2026), Forbes AI 50, and Gartner\u2019s Tech Innovators in Agentic AI, Glean continues to accelerate its global impact. With customers across 50+ industries and 1,000+ employees in more than 25 countries, we\u2019re helping the world\u2019s largest organizations make every employee AI-fluent, and turning the superintelligent enterprise from concept into reality. \n \u00a0 \n If you\u2019re excited to shape how the world works, you\u2019ll help build systems used daily across Microsoft Teams, Zoom, ServiceNow, Zendesk, GitHub, and many more. You'll be deeply embedded where people get things done. You'll ship agentic capabilities on an o",
+    "posted": "Sun, 29 Nov 2026 06:03:03 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:47:42.360425+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Staff Software Engineer, Cloud Infrastructure",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+    "description": "Headquarters:  Remote, USA\n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join:  \n The Cloud Infrastructure team is responsible for delivering and operating the foundational platforms and cloud environment that power Airbnb. We provide reliable, secure, efficient, and ergonomic platform for all Airbnb services to run seamlessly in the cloud. \n Airbnb is a member of the Cloud Native Computing Foundation (CNCF) end user community, and we work closely with the open source community (e.g. k8s, istio)\u00a0 and peer companies to tackle cloud native engineering challenges at scale. You will also have the chance to make an impact on the industry and open source communities.\u00a0 \n The Difference You Will Make: \n As a Software Engineer on our Cloud Infrastructure team, you will be at the forefront of developing the infrastructure platform that supports all teams across Airbnb. Your primary focus will be on operations and delivery of components such as our developer APIs and CLIs, Kubernetes infrastructure, autoscaling and capacity management tools, and cloud infrastructure automation. With a global user base, our team's core values emphasize reliability, scalability, efficiency, and high availability. \n A Typical Day:\u00a0 \n \n Innovate and build cutting-edge cloud-native infrastructure using public cloud technologies. \n Deliver secure, efficient, mature, and highly available frameworks and platforms that simplify infrastructure complexity. \n Optimize and enhance existing systems and services to boost performance and operational efficiency. \n Improve system availability by implementing industry best practices in distributed systems. \n Collaborate with ",
+    "posted": "Sun, 29 Nov 2026 06:03:03 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:49:12.445986+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/maven-clinic-senior-manager-gtm-narrative": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/maven-clinic-senior-manager-gtm-narrative",
+    "source": "WeWorkRemotely",
+    "title": "Maven Clinic: Senior Manager, GTM Narrative",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-manager-gtm-narrative",
+    "description": "Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com \n An award-winning culture working towards an important mission \u2013\u00a0 Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\u00a0 \n \n TIME 100 Most Influential Companies (2023, 2026) \n Fortune Change the World (2024) \n CNBC Disruptor 50 List (2022, 2023, 2024) \n Fortune Best Workplaces for Millennials (2024) \n Fortune Best Workplaces in Health Care (2024) \n Fast Company Most Innovative Companies (2020, 2023) \n Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024) \n About the Role \n We're looking for a strategic narrative leader to own and evolve Maven's go-to-market narrative. This role owns how Maven explains itself \u2014 to the employers and health plans evaluating our platform and care management programs, to clients d",
+    "posted": "Sun, 29 Nov 2026 06:02:58 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:50:42.536875+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Staff Data Scientist - Martech Platform (ML/Algos)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos",
+    "description": "Headquarters:  Remote - USA\n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: \n Marketing Data Science Measurement empowers Airbnb to optimize marketing ROI through data-informed decision-making. We lead the way in defining and advancing best practices for measuring and optimizing marketing impact. We collaborate with Marketing, Finance, Engineering, and Product to provide actionable recommendations and tools based on effective, timely, and granular measurements. \n The Difference You Will Make \n As a Data Scientist working on algorithms on the Marketing Data Science team, you will develop the models and measurement behind Airbnb\u2019s AI-driven marketing system where AI agents run campaigns within guardrails set by marketers. These systems shape how Airbnb acquires, retains, and re-engages its guest and host community across owned and paid channels. Your models will inform targeting, creative and spend across channels, audiences, and time. \n We are seeking a senior technical leader in ML-driven marketing systems to serve as the data science technical lead across these efforts. You will guide the measurement and optimization approaches for these systems, help develop the models that power them, set the scientific bar, and raise the capability of the team and our partners. \n \n Define with Marketing the objectives these systems optimize and the guardrails they operate within, so automated decisions on bids, budgets, audiences, content, and timing target incremental value rather than proxy metrics. \n Lead the measurement strategy for these programs, combining channel, program, and campaign experiment results into a meta-analytic view o",
+    "posted": "Sun, 29 Nov 2026 06:02:58 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:50:44.239009+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins",
+    "source": "WeWorkRemotely",
+    "title": "Databricks: Solutions Architect - Banking and Capital Markets (FINS)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins",
+    "description": "Headquarters:  New Jersey; New York City, New York; Remote - New York\n \n\n Solutions Architect (L5) \n FEQ128R41 \n The Role \n As a Solutions Architect, you will lead the technical strategy for your customers \u2014 owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers\u2019 data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain. \n The Impact You Will Have \n \n Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth \n Lead complex architecture discussions \u2014 designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics \n Serve as a trusted technical advisor to customer architects, engineering leads, and Directors \n Drive technical wins in competitive scenarios by demonstrating Databricks\u2019 differentiation through custom-built solutions \n Develop and declare an emerging technical specialization (archetype) \u2014 becoming a go-to resource for your team in that domain \n Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs \n Influence product direction by providing structured feedback on customer requirements and competitive gaps \n \n What We Look For \n \n 6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role \n Strong coding proficiency in Python and SQL \u2014 you must demonstrate live coding, debugging, and solution-building skills \n Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, and cloud-native data platforms \n Proficient on the Databricks Platform (or demonstrated ability to ",
+    "posted": "Sun, 29 Nov 2026 06:02:32 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:50:45.611350+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
+    "source": "WeWorkRemotely",
+    "title": "Twilio: Machine Learning Engineer (L3)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
+    "description": "Headquarters:  Remote - India\n \n\n Who we are\u00a0 \n At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to \u00a0hundreds of thousands of businesses\u00a0 and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, you\u2019re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u2019re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . \n Hiring and how we work \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\u00a0 \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. .   See yourself at Twilio \n Join the team as our next Machine Learning Engineer III in Twilio\u2019s Customer Memory Team.. \n About the job \n In this role, you will build the foundational AI/ML capabilities that power intelligent engagement experiences for Twilio customers - letting any application, human or AI agent, or channel know who a customer is, what they have done, and how best to reach them. \n This role requires a builder and curious mindset, someone who can bridge the gap across theoretical research, production-grade experimentation and enterprise quality software. You will lead rapid research cycles to solve complex problems regarding contextual intelligence and large scale ML problems ensuring every interaction feels seamless and personalized. \n Responsibilities \n In this role, you\u2019ll: \n \n Build out new functionality within a fast moving product seeing rapid adoption.\u00a0 \n Take a nebulous idea, design a rigorous experiment, and execute it within weeks",
+    "posted": "Sun, 29 Nov 2026 06:02:32 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:50:45.752939+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services",
+    "source": "WeWorkRemotely",
+    "title": "Rubrik Job Board: Services Engineering Leader, Professional Services",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services",
+    "description": "Headquarters:  USA , Remote \n \n\n About the Role \n Rubrik is seeking an innovative and strategic  Services Engineering Leader  to lead the lifecycle development of new Professional Services offerings. In this key leadership role, you will be responsible for creating, packaging, and launching high-value services that accelerate our customers' time-to-value for the entire Rubrik product portfolio. \n \u00a0 \n As a core member of the  Global Professional Services Leadership Team , you will bridge the gap between product strategy and field execution. You will work extensively across Product Management, Product Engineering, Global Practice Leaders, Consulting Leadership, and PS Delivery teams to ensure our services offerings evolve in lockstep with our technology roadmap. \n Reports To: Vice President, Global Professional Services \n Key Responsibilities \n 1. Service Productization & Portfolio Strategy \n \n Design & Launch Offerings:  Lead the end-to-end development of standardized, scalable Professional Services offerings, playbooks, and delivery methodologies that drive rapid customer adoption and time-to-value. \n Product & Engineering Alignment:  Partner closely with Product Management and Product Engineering teams during early-stage product releases to build corresponding service packages, deployment frameworks, and best practices. \n Service Lifecycle Management:  Continuously evaluate, refresh, and optimize the existing PS portfolio based on field feedback, customer outcomes, utilization data, and emerging market trends. \n \n 2. Strategic Leadership & Cross-Functional Collaboration \n \n PS Leadership Contribution:  Serve as an active member of the Global PS Leadership Team, contributing to overall services strategy, operational strategy, and long-term business growth. \n Practice & Delivery Enablement:  Collaborate with Global Practice Leaders and Field Delivery teams to ensure new services are operationally viable, efficiently packaged, and backed by robust delivery artifacts. ",
+    "posted": "Sun, 29 Nov 2026 06:02:32 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:51:30.897161+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/coinbase-head-of-kyc": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/coinbase-head-of-kyc",
+    "source": "WeWorkRemotely",
+    "title": "Coinbase: Head of KYC",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-head-of-kyc",
+    "description": "Headquarters:  Remote - USA\n \n\n Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As the Senior Manager, Head of KYC within Central Compliance, you'll own the global strategy, policy, and program execution for KYC across all Coinbase regulated entities. The KYC function operates as a shared services model, providing compliance advisory to Coinbase's global business lines. You'll serve as Coinbase's subject matter expert and senior escalation point for KYC, driving program design across jurisdictions, managing a team of KYC professionals, and partnering with operations, business, product, and regulatory stakeholders to ensure Coinbase's KYC program scales with the business while meeting evolving global regulatory requirements.\u00a0\u00a0 \n What you\u2019ll do:\u00a0 \n \n Own the end-to-end strategic direction of Coinbase's Global KYC program, including policy development, program implementation, advisory support, and enterprise-wide process design across all regulated entities. \n Lead a team of KYC professionals across second-line compliance supporting program design, setting performance standards, developing talent, and ensuring consistent execution across jurisdictions. \n Drive KYC issue management and resolution globally, providing oversight of corrective actions, systemic enhancements, and first-line KYC function performance.",
+    "posted": "Sun, 29 Nov 2026 06:02:14 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:51:31.058716+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
+    "source": "WeWorkRemotely",
+    "title": "Twilio: Machine Learning Engineer 2",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-2",
+    "description": "Headquarters:  Remote - US\n \n\n Who we are\u00a0 \n At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to \u00a0hundreds of thousands of businesses\u00a0 and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, you\u2019re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u2019re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . \n Hiring and how we work \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\u00a0 \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. .   See yourself at Twilio \n Join the team as Twilio\u2019s next Machine Learning Engineer, Customer Memory. \n About the job \n This position is needed to build and scale the pipelines that turn raw conversation data into structured, searchable customer memory, and the evaluation systems that keep that memory accurate as the product evolves. \n You'll join the Conversation Memory team, which builds the memory layer behind Twilio's Conversational AI platform: the systems that extract what matters from millions of conversations, resolve it to the right customer, and retrieve it in milliseconds when an agent needs it. Memory that is wrong, stale, or crossed between customers is worse than no memory at all, so quality measurement is a first-class part of the work. \n Responsibilities \n In this role, you\u2019ll: \n \n Build the extraction pipeline that turns raw data into structured memory, tuning the LLM prompts and schemas that decide what an AI agent remembers about a custome",
+    "posted": "Sun, 29 Nov 2026 06:02:10 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:51:31.192847+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
+    "source": "WeWorkRemotely",
+    "title": "Pinterest: Solutions Engineer Intern 2027 (USA)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/pinterest-solutions-engineer-intern-2027-usa",
+    "description": "Headquarters:  San Francisco, CA, US; Remote, US\n \n\n About Pinterest: \n Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. \n Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the\u00a0 flexibility  to do your best work. Creating a career you love? It\u2019s Possible. \n At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI. \n Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process  here . Solutions Engineer Interns work at the intersection of engineering, data and Pinterest\u2019s advertising and revenue ecosystem. They contribute to scoped technical projects that improve tools, workflows, integrations and support experiences for internal teams, advertisers and partners. \n The role offers exposure to real engineering work, cross-functional collaboration and responsible AI-assisted workflows, including applying judgment and verification to AI-supported work. This is an opportunity for someone who wants to see how technology drives customer and business impact. You\u2019ll partner with engineers, data and analytics specialists, product stakeholders and go-to-market teams; learn how ambiguous operational problems become reliable technical solutions; and gain hands-on experience across ",
+    "posted": "Sun, 29 Nov 2026 06:01:51 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:53:01.294350+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager",
+    "source": "WeWorkRemotely",
+    "title": "Nagarro: Principal Consultant - SAP Service Delivery Manager",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nagarro-principal-consultant-sap-service-delivery-manager",
+    "description": "Headquarters:  Remote, Remote, Canada\n \n\n Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleagues. That is where you come in! Job Description Role -  SAP Service Delivery Manager \n Location -  Remote Canada \n Employment Type -  Fulltime Job Overview: Lead and mentor SAP support SAP FICO functional teams. Act as the primary liaison between business stakeholders, clients, and technical teams.\u00a0 Ensure strict adherence to SLAs (Service Level Agreements), ITIL processes, and internal governance frameworks.\u00a0 Identify and implement continuous improvement initiatives for SAP support and service delivery Manage vendor relationships, contracts, and service performance for outsourced SAP support.\u00a0 Handle escalations, resolve complex issues, and manage transitions of projects to AMS support.\u00a0 Maintain and develop processes, procedures, documentation, and enforce best practices for SAP system maintenance and support.\u00a0 Assist in onboarding and growing AMS accounts, with a focus on public sector clients with funds and grants SAP implementation.\u00a0 Qualifications Must have skills:\u00a0 ITIL (Expert). Strong background (5- 8+ years) as a Service Delivery Manager or Service Manager in SAP AMS environments.\u00a0 Extensive hands-on techno-functional SAP consulting experience from SAP FICO module. Proficiency in incident, change, and problem management processes; ability to manage service delivery metrics and reporting.\u00a0 Experience managing both onshore and offshore cross-cultural teams.\u00a0 Ability to analyze service performance data, interpret trends, and recommend solutions.\u00a0 ITIL certification or experience working in ITIL-governed en",
+    "posted": "Sat, 28 Nov 2026 21:00:48 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:53:16.448016+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust",
+    "source": "WeWorkRemotely",
+    "title": "Travoom: Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-payments-gambling-exchange-architect-rust",
+    "description": "Headquarters:  Austin, TX, United States\n \n\n Company Description Company Description\u00a0 OleOle is building a global social network and messaging platform for football fans. Our mission is to create a single global community where supporters can follow their club and country, connect with other fans, message and call each other, follow live matches, discover content, and ultimately access a broader ecosystem of football products and services. The OleOle platform combines social networking, encrypted messaging, live scores, video, multilingual content, payments, digital wallets, AI, and Mini Programs designed around the global football community. \u00a0 OleOle \u2014 Where Fans Kick Off. \u00a0 Job Description We are seeking a hands-on Senior Payments Infrastructure Engineer to take ownership of an existing payments backend and complete its integration, testing, and production deployment. The role involves working with Rust-based microservices, financial ledgers, digital wallets, cryptocurrency transactions, Fireblocks custody infrastructure, and fiat payment integrations. Responsibilities include completing payment processing and settlement functionality, implementing transaction reconciliation, managing wallet integrations, ensuring accurate balance accounting, and building reliable transaction recovery and monitoring systems. The engineer will integrate existing financial services using REST and gRPC, troubleshoot distributed systems, complete end-to-end testing, and ensure the infrastructure is secure, scalable, and production-ready. Strong experience with backend engineering, financial transaction systems, distributed architecture, and cryptocurrency payments is essential. Experience with Rust, Fireblocks, TigerBeetle, Solana, AWS, and institutional wallet infrastructure is highly desirable. The ideal candidate can independently understand an existing codebase, resolve integration challenges, and deliver production-ready financial infrastructure without unnecessarily rebuilding c",
+    "posted": "Sat, 28 Nov 2026 20:40:45 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-11-29T06:53:16.597748+00:00"
   }
 }
