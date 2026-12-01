@@ -16874,5 +16874,197 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-11-30T07:30:40.292251+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content",
+    "source": "WeWorkRemotely",
+    "title": "LiveKit: Staff Developer Advocate \u2013 Content",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content",
+    "description": "Headquarters:  United States (Remote)\n \n\n About LiveKit LiveKit makes the infrastructure developers use to build voice AI agents. Our platform covers building, testing, deploying, scaling, and monitoring agents in production. Since 2021, LiveKit has powered voice AI apps for OpenAI, xAI, Salesforce, Coursera, Spotify, and thousands of other companies, handling billions of calls each year. \u00a0 About You LiveKit is real-time media infrastructure. Developers use it for WebRTC and voice AI agents when they're building something that has to hold up at scale, so our content has to go deep. We're looking for a developer advocate who can build a voice AI demo from scratch, explain each design decision in the README, and then walk through it on camera clearly enough that viewers understand how it works. If you like building things and explaining how they work, and you've always been the person who takes things apart to see what's inside, you'll probably enjoy this role. The Staff Developer Advocate, Content role is a good fit if you care a lot about what developers experience when they read or watch your work are the person teammates ask when something is hard to explain can build and ship demos quickly would rather publish one excellent piece than five average ones pick up new languages, tools, and frameworks quickly If you want to stand out, show us how you'd use LiveKit. Even better if you've already built something with it \ud83d\ude0a \u00a0 What You'll Do Publish technical content on a regular schedule, including tutorials, blog posts, demo apps, video walkthroughs, and code examples, for developers who want details and honest tradeoffs Build and maintain demos in the LiveKit Examples repo Host livestreams, webinars, and live coding sessions Work with the DevRel and Marketing teams to get content in front of the right people Bring what you hear from the community (product feedback, points of confusion, recurring questions) back to EPD and Marketing in a form they can act on \u00a0 Who You Ar",
+    "posted": "Mon, 30 Nov 2026 20:40:42 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:34:53.686661+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
+    "source": "WeWorkRemotely",
+    "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer-windows-endpoint",
+    "description": "Headquarters:  Remote Canada | Remote United States\n \n\n Diversity. Inclusion. They\u2019re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected. \n We take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together. \n The Role \n \u00a0 \n As Staff Software Development Engineer, you'll be the Windows kernel authority for the runtime enforcement layer of our Identity Security Platform. These components decide, in-kernel, whether to permit or deny each action an identity or AI agent attempts on a Windows endpoint. \n You'll set the technical direction for kernel-mode enforcement on Windows and own it end to end. That means hooks that make the right call in real time, across the fleet, without breaking legitimate workloads. Peer engineers own the macOS and Linux enforcement surfaces. You share one policy language, one event schema, and one userspace agent with them, but Windows kernel-space is yours. \n You know this layer better than anyone. You want your code to be the thing that stops a compromised credential or a runaway AI coding agent before it impacts production. \n What You\u2019ll Do \n \n Design, build, and own our kernel-mode enforcement drivers: file-system, process and thread creation, handle operations, and registry access. You'll block operations inline in the kernel rather than logging them after the fact, and you'll build the userspace agent that installs and drives them. \n Own the kernel/user-mode enforcement boundary: kernel-side event capture, policy evaluation in user mode, and deny decisions pushed back into the driver as hash-keyed caches so subsequent hits block inline. \n Drive down enforce-mode latency on the operation hot path as we scale across large fleets. That means process enrichment, image-h",
+    "posted": "Mon, 30 Nov 2026 18:34:12 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:35:40.837247+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer",
+    "source": "WeWorkRemotely",
+    "title": "BeyondTrust: Staff Software Development Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-staff-software-development-engineer",
+    "description": "Headquarters:  Remote United States | Remote Canada\n \n\n Diversity. Inclusion. They\u2019re more than just words for us. They are the guiding values of how we build our teams, cultivate leaders, and create a culture where people feel connected. \n We take care of our employees so they can take care of our customers. Customers who come from all walks of life just like us. We hire incredible people from diverse backgrounds because when we are different together, we are stronger together. \n The Role \n As a Staff Software Development Engineer, you play a crucial role in developing and supporting the cloud-native Workload credentials management solution within the BeyondTrust platform.\u00a0 You will be part of a fast-paced team designing, developing, delivering, and maintaining a cloud-based software solution utilizing modern orchestration technologies.\u00a0 This is a unique opportunity for you to step up as a technical leader in solving cloud-scale challenges and deliver a bar-raising secret management solution as part of our SaaS offering. \n What You\u2019ll Do \n \n Design, build, and maintain highly scalable, resilient full-stack platform components, services, and orchestration. \n Deliver an outstanding user experience for complex web-based enterprise applications. \n Lead and contribute to system design and provide technical leadership on projects of increasing complexity. \n Review functional and technical requirements to identify gaps and limitations, propose simplifications, and communicate ideas clearly across cross-functional teams. \n Partner with cross-functional teams, including engineering and non-engineering stakeholders, to drive project outcomes. \n Raise the bar for delivering results and take end-to-end ownership both individually and as part of a team. \n Pursue high quality relentlessly by applying engineering best practices. \n \n What You\u2019ll Bring \n \n 8+ years of experience delivering and supporting enterprise-ready, cloud-based systems. \n 4+ years of professional experience w",
+    "posted": "Mon, 30 Nov 2026 18:34:12 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:36:27.460133+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
+    "source": "WeWorkRemotely",
+    "title": "Clover Health: Senior Software Developer - Canada",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-canada",
+    "description": "Headquarters:  Remote - Canada\n \n\n This posting is for an existing vacancy. \n At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we are able to deliver improved outcomes to our patients at a lower cost through early diagnosis and longitudinal care management of chronic conditions.\u00a0 \n We are looking for a Senior Software Developer with expertise in full-stack engineering. In this role, you will collaborate with our operators, clinicians, and product managers to build tools that drive real change in healthcare. You won't just write code to spec \u2014 you'll understand the business problem, engage with stakeholders, and shape the solution. \n As a Senior Software Developer, you will: \n \n Simplify the complexities of healthcare by building systems that enhance human efforts. Understand the business context behind what you build \u2014 why it matters, who it serves, and how it connects to outcomes. \n Exercise agency: make informed technical and product decisions on your own to advance outcomes. Take ownership of your work from problem understanding through delivery and measurement. \n Stay up-to-date with new tools and technologies to solve challenges and advance our goals. \n Adopt and evangelize AI both in your own work and in the solutions you build. \n Help define and maintain development practices that enable fast iteration while ensuring quality, including writing tests and documenting key implementations. \n Collaborate with Product Managers and operational teams to conceptualize and develop new features. Engage directly with users and stakeholders to understand their needs \u2014 don't wait for requirements to be handed to you. \n \n You should get in touch if: \n \n You have 5+ years of experience in software with proficiency in one or more common languages, and are also familiar with various databases and web frontend technology. \n You know how to ",
+    "posted": "Mon, 30 Nov 2026 18:34:01 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:36:29.232550+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
+    "source": "WeWorkRemotely",
+    "title": "Clover Health: Senior Software Developer, Agentic AI - Canada",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
+    "description": "Headquarters:  Remote - Canada\n \n\n Clover is reinventing health insurance by working to keep people healthier. \n We value diversity in backgrounds and experiences. Healthcare is a universal concern, and we need people from all backgrounds and walks of life to help build the future of healthcare. Clover's engineering team is empathetic, caring, and supportive. We are deliberate about the team and culture we are building. We seek engineers who are strong in their own work and care deeply about supporting each other's growth. \n We are looking for a senior software developer to make Counterpart Health's existing customer-facing platform agentic. You will build applied AI systems that retrieve relevant information, call tools, and help healthcare users complete meaningful work. You will work with engineers, data scientists, and healthcare professionals, with ownership across data pipelines, backend services, model behavior, and the user experience. \n As a Senior Software Developer, you will: \n \n Simplify the complexities of healthcare by building systems that multiply human efforts. \n Build and maintain customer-facing agentic AI software, with ownership from data ingestion through to the user interface. \n \n Develop retrieval-augmented generation, or RAG, pipelines for ingestion, ETL, storage, indexing, retrieval, and context assembly. \n Build agent workflows that call tools and use application services, with clear permissions, execution limits, and human review where needed. \n Choose models, storage, retrieval, and orchestration patterns based on product needs and measured results. \n \n Protect PHI and tenant boundaries across data, prompts, retrieval, tools, and outputs in a HIPAA-regulated environment. \n Use customer feedback and failure analysis to improve answers and tool execution. \n Measure and improve quality, reliability, latency, and cost. \n Master new tools and technologies to solve concrete user problems while keeping the system simple enough for the team to m",
+    "posted": "Mon, 30 Nov 2026 18:33:54 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:37:15.862503+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+    "source": "WeWorkRemotely",
+    "title": "Maven Clinic: Staff Software Engineer, AI/ML",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/maven-clinic-staff-software-engineer-ai-ml",
+    "description": "Headquarters:  New York, NY; Remote, US (Hub cities)\n \n\n Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting and pediatrics, and menopause and midlife \u2014 improving clinical outcomes, reducing healthcare costs, and expanding equitable access to high-quality care at scale. Through its consumer platform, Maven provides direct access to virtual care across 30+ specialties, as well as dedicated hormone and GLP-1 care programs purpose-built for women. Founded in 2014 by CEO Kate Ryder, Maven Clinic has raised more than $425 million from leading healthcare and technology investors including General Catalyst, Sequoia, Dragoneer Investment Group, Oak HC/FT, StepStone Group, Icon Ventures, and Lux Capital. Recognized for innovation and industry leadership, Maven has been named to the TIME100 Most Influential Companies, CNBC Disruptor 50, Fast Company's Most Innovative Companies, and FORTUNE Best Places to Work. Learn more at mavenclinic.com \n An award-winning culture working towards an important mission \u2013\u00a0 Maven Clinic is a recipient of over 30 workplace and innovation awards, including:\u00a0 \n \n TIME 100 Most Influential Companies (2023, 2026) \n Fortune Change the World (2024) \n CNBC Disruptor 50 List (2022, 2023, 2024) \n Fortune Best Workplaces for Millennials (2024) \n Fortune Best Workplaces in Health Care (2024) \n Fast Company Most Innovative Companies (2020, 2023) \n Fortune Best Workplaces NY (2020, 2021, 2022, 2023, 2024) \n As a Staff ML/AI Engineer at Maven, you will: \n \n Design, build, and deploy end-to-end AI-powered solutions using AI models (e.g., OpenAI, Gemini) and modern orchestration techniques such as RAG, multi-call prompting, and agent frameworks to power intellige",
+    "posted": "Mon, 30 Nov 2026 18:33:31 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:38:03.981741+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
+    "source": "WeWorkRemotely",
+    "title": "Affirm: Financial Model Risk Management Lead",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/affirm-financial-model-risk-management-lead",
+    "description": "Headquarters:  Remote Canada\n \n\n At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About Enterprise Risk & Internal Audit \n The Enterprise Risk & Internal Audit department protects Affirm\u2019s operations and long-term success. We identify, assess, and monitor risk across the business. Our work includes internal audits, regulatory assurance, fraud prevention, and crisis planning. The team maintains strong controls, tracks key risk indicators, and ensures readiness for external reviews. We uphold accountability, transparency, and resilience to support responsible growth. \n About the Team \n We're looking for an intelligent, driven professional to join our Model Risk Management (MRM) team as a Lead validator for Finance and Analytics models. MRM serves as Affirm's second line of defense, establishing and overseeing an effective model risk management framework to identify, quantify, monitor, mitigate, and report on model risk throughout the company. \n What You'll Do: \n \n Perform independent challenges of financial and analytics quantitative models \u2014 including ALM, allowance/loss forecasting, loan transition models (LTM), corporate financial planning models, take-up and engagement models, and related decision-support analytics \u2014 through rigorous validation and ongoing monitoring \n Lead end-to-end validation engagements on high-complexity, high-criticality models \n Identify model weaknesses, limitations, and opportunities for improvement; articulate findings clearly to technical and non-technical stakeholders \n Collaborate with model owners and stakeholders across Finance, Quantitative Research, and Growth Analytics to remediate validation findings and strengthen model governance \n Partner cross-functionally to implement and maintain the company's MRM framework \n Partner with Internal Audit, Internal Controls, Accounting, and Compliance to ensure ti",
+    "posted": "Mon, 30 Nov 2026 18:31:57 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:38:50.364578+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc",
+    "source": "WeWorkRemotely",
+    "title": "Upgrade: Director, Credit Risk, HELOC",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/upgrade-director-credit-risk-heloc",
+    "description": "Headquarters:  Atlanta; United States (Remote)\n \n\n Upgrade helps customers move in the right direction with affordable and responsible financial products. Since 2017, we\u2019ve helped over 7.5 million customers access over $42 billion in consumer credit. With a relentless focus on improving our customers' financial well-being, we build products that put more money in their pocket and support their journey toward a better financial future. We\u2019re backed by some of the most prominent technology investors and were most recently valued at $7.3B. We\u2019re consistently recognized for our collaborative and inclusive culture. Most recently, we were named one of the World\u2019s Top Fintech Companies by CNBC, Best Places to Work by Built In, Best Places to Work by the San Francisco Business Times, America\u2019s Greatest Workplaces by Newsweek, Best Startup Employer by Forbes, and Healthiest Employers by Phoenix Business Journal.  We\u2019re looking for new team members who get excited about designing and delivering new and better products. Come join us and help build a better financial future for millions of people. \n \n About the Role: We're launching HELOC, and we're looking for someone who already knows this product cold. You will be Upgrade's HELOC subject matter expert \u2014 owning credit policy end-to-end and shaping how we grow the product and how we fund it. This is as much a capital markets job as a credit job. Home equity economics turn on how the paper performs and how investors price it, so we want someone who has sat on both sides of that conversation and can tell us what a policy change will do to a loss curve, an advance rate, and an execution before we make it. This role will be remote, with preference to candidates able to travel to the Atlanta office. What You\u2019ll Do: \n \n Be the HELOC expert at Upgrade \u2014 the person credit, product, and capital markets come to on how home equity lending actually works \n Own HELOC credit policy end-to-end: eligibility, property valuation, lien and title",
+    "posted": "Mon, 30 Nov 2026 18:31:37 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:40:20.478956+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+    "source": "WeWorkRemotely",
+    "title": "Coinbase: Internal Audit Senior Associate, Operations & Compliance",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-internal-audit-senior-associate-operations-compliance",
+    "description": "Headquarters:  Remote - USA\n \n\n Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions As an Internal Audit Senior Associate on the Internal Audit team within Finance, you'll execute risk-based operational and compliance audits end-to-end, covering planning, fieldwork, reporting, and remediation validation. Internal Audit is an independent, third-line function reporting directly to the Audit Committee, and this role strengthens Coinbase's control environment by evaluating governance, compliance, and risk management processes across global operations. You'll partner with first- and second-line stakeholders to identify control gaps, drive practical recommendations, and validate remediation, helping Coinbase maintain its position as the most trusted crypto platform. \n What you'll do: \n \n Execute end-to-end operational and compliance audits, including scoping, preliminary risk assessments, control walkthroughs, fieldwork testing (design and operating effectiveness), and reporting \n Own audit request tracking, open item management, and testing status, delivering proactive and transparent updates to Internal Audit leadership and cross-functional stakeholders \n Identify control gaps by performing root cause analysis, evaluating exception severity, and drafting risk-based recommendations that drive measurable improvement ",
+    "posted": "Mon, 30 Nov 2026 18:30:59 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:40:29.599071+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant",
+    "source": "WeWorkRemotely",
+    "title": "Nagarro: Associate Principal Engineer - SAP FICO Consultant",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nagarro-associate-principal-engineer-sap-fico-consultant",
+    "description": "Headquarters:  Remote, Remote, Canada\n \n\n Company Description We are a Digital Product Engineering company that is scaling in a big way! We build products, services, and experiences that inspire, excite, and delight. We work on a scale across all devices and digital mediums, and our people exist everywhere in the world (18000 plus experts across 40 countries, to be exact). Our work culture is dynamic and non-hierarchical. We are looking for great new colleagues. That is where you come in! Job Description Role -  SAP FICO Consultant \n Location \u2013  Remote, Canada \n Employment type -  Full-time Employee \n\u00a0 \n Job Overview:\u00a0 We are seeking an experienced SAP FICO Consultant specializing in Funds Management(PSM-FM) and Grants Management (PSM-GM).\u00a0 The consultant will translate complex public-sector, non-profit, or research-grant accounting requirements into scalable SAP Cloud ERP solutions, ensuring strict budgetary control, sponsor compliance, and seamless integration across core financial and logistics modules.\u00a0 The consultant is expected to bridge core SAP Finance & Controlling with Public Sector Management (PSM) modules\u2014ideal for government agencies, universities, non-profits, and research organizations.\u00a0 Will be responsible for the module Configuration & Design.\u00a0 Configure and maintain SAP Public Sector Management components\u2014specifically Funds Management (FM) and Grants Management for Grantee (GM-GTE)\u2014alongside core FI/CO modules. \u00a0 \n Master Data & Derivation Rules:\u00a0 Design and manage master data structures including Funds, Fund Centers, Commitment Items, Funded Programs, Grants, Sponsored Programs, Sponsored Classes, and Business Partners, along with automated derivation strategies.\u00a0 Budgeting & Availability Control: Implement Budget Control System (BCS) workflows, fund allocations, budget transfers, and active Availability Control (AVC) checks to prevent overspending.\u00a0 \u00a0 Grant Lifecycle Management: Configure indirect cost (IDC / overhead) calculations, cost-sharing ",
+    "posted": "Mon, 30 Nov 2026 18:20:40 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:40:29.766154+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party",
+    "source": "WeWorkRemotely",
+    "title": "EVERSANA: Email Marketing Operations Assistant - Salesforce Marketing Cloud experience REQUIRED - No 3rd party candidates",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/eversana-email-marketing-operations-assistant-salesforce-marketing-cloud-experience-required-no-3rd-party",
+    "description": "Headquarters:  Remote, OR, United States\n \n\n Company Description At EVERSANA, we are proud to be a Great Place to Work across the globe. We\u2019re fueled by our vision to create a healthier world. How? Our global team of more than 6,000 employees is committed to creating and delivering next-generation commercialization services to the life sciences industry. We are grounded in our cultural beliefs and serve more than 650 clients ranging from innovative biotech start-ups to established pharmaceutical companies. Our products, services and solutions help bring innovative therapies to the market and support the patients who depend on them. Our jobs, skills and talents are unique, but together we make an impact every day. Join us! \nAcross our growing organization, we embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backgrounds and swaths of life to help build the future of the healthcare and the life sciences industry. We believe our people make all the difference in cultivating an inclusive culture that embraces our cultural beliefs. We are deliberate and self-reflective about the kind of team and culture we are building. We look for team members that are not only strong in their own aptitudes but also who care deeply about EVERSANA, our people, clients and most importantly, the patients we serve. We are EVERSANA. Job Description No 3rd party candidates This is contract role with our fortune 100 client. We have been working with them for 20+ years and you will be joining our team of 50+ professionals. This role supports the Digital & Social Media department for a large corporation Operations and Team Enablement\u00a0 Salesforce Marketing Cloud -\u00a0 building and familiar with the platform to build emails, newsletters\u00a0 This role will also support general administrative and operational tasks across calendaring, budget tracking, POs, intranet postings, distribution lists, etc.\u00a0 Qualifications Required",
+    "posted": "Mon, 30 Nov 2026 18:01:27 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:40:31.678663+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/abbvie-study-project-manager-ii": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/abbvie-study-project-manager-ii",
+    "source": "WeWorkRemotely",
+    "title": "AbbVie: Study Project Manager II",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/abbvie-study-project-manager-ii",
+    "description": "Headquarters:  North Chicago, IL, United States\n \n\n Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at\u00a0 www.abbvie.com . Follow @abbvie on\u00a0 LinkedIn, \u00a0 Facebook ,\u00a0 Instagram ,\u00a0 X \u00a0and\u00a0 YouTube. Job Description The Study Project Manager II drives the connection between the asset and operational delivery and execution of one or more clinical research studies. Leading the delivery of clinical operational strategies to ensure studies are executed with quality and efficiency, on-time, within budget, and meet company objectives. The Study Project Manager II achieves these objectives by bringing scientific acumen, strategic asset level thinking, innovation, expertise in clinical study operations management and stakeholder management to address risks and challenges. Defines and drives the study level operational strategies and deliverables \u2013 linking these to asset level goals Brings strategic, asset level thinking and innovative problem solving to study planning and execution Responsible for executing clinical studies in compliance with quality standards (ICH/GCP, Global Regulations, and AbbVie policies and procedures). Effectively present and contribute to discussions on study operations at asset level strategic meetings-Leads clinical operations planning through to execution via cross functional matrix environment and influences cross functional stakeholders to drive milestone achievement Demonstrates the skills, experience and critical thinking to lead cross functional teams with minimal supervision. Expertise in end-to-end clinical study operations management(all phase",
+    "posted": "Mon, 30 Nov 2026 09:01:01 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-01T01:40:32.866228+00:00"
   }
 }
