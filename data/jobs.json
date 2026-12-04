@@ -18090,5 +18090,517 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-03T06:47:04.732000+00:00"
+  },
+  "remoteok-1138496": {
+    "id": "remoteok-1138496",
+    "source": "RemoteOK",
+    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+    "company": "Grafana Labs",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
+    "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at  grafana.com  and follow us on  LinkedIn  and  X . \n We\u00e2\u0080\u0099re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do. \n You may not meet every requirement, and that\u00e2\u0080\u0099s okay. If this role excites you, we\u00e2\u0080\u0099d love you to raise your hand for what could be a truly career-defining opportunity. This is a remote opportunity and we would be interested in applicants from Germany.\u00c2\u00a0 \n Staff AI Engineer - Grafana AI/ML \n The Opportunity:\u00c2\u00a0 \n At Grafana, we build observability tools that help users understand, respond to, and improve their systems \u00e2\u0080\u0093 regardless of scale, complexity, or tech stack. The Grafana AI team plays a key role in this mission by helping users make sense of complex observability data through AI-driven features. These capabilities reduce toil, lower the barrier of domain expertise, surface meaningful signals from noisy environments, and move us toward autonomous operations. \n What makes our ",
+    "posted": "2026-12-03T06:00:21+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:41:29.713727+00:00"
+  },
+  "remoteok-1138483": {
+    "id": "remoteok-1138483",
+    "source": "RemoteOK",
+    "title": "Senior iOS Engineer, Core Engagement",
+    "company": "Raya",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483",
+    "description": "We are seeking a Senior iOS Engineer to join our Core Engagement client team. Core Engagement owns key in-app experiences that shape how Raya members interact, communicate, and build meaningful connections. The team focuses on helping members form new relationships and deepen existing ones while driving long-term engagement and retention. \n This is a product-focused, generalist iOS engineering role with opportunities to work across a broad range of features. The ideal candidate has experience building polished, high-quality consumer applications, strong technical judgment, and an eye for the details that make an experience feel intuitive and delightful. You\u00e2\u0080\u0099ll work closely with Product, Design, and server engineering to bring new experiences to life, solve complex technical challenges, and continuously improve the quality and performance of the app. \n Responsibilities \n\nOwn the design, development, and delivery of iOS features across Core Engagement, from initial technical planning through implementation, testing, launch, and iteration.\nBuild polished, performant, and intuitive user experiences, with particular attention to animations, transitions, responsiveness, and the small details that make a consumer app feel great.\nDevelop and maintain complex, interactive interfaces across profile browsing, messaging, and other core member engagement experiences.\nCollaborate closely with Product and Design to translate product requirements and design concepts into scalable, maintainable technical solutions.\nPartner with server engineers on API design, data modeling, and client-server integration to ensure reliable and responsive experiences.\nContribute to the architecture and ongoing modernization of a large, long-lived iOS codebase, balancing new feature development with performance improvements, testing, and technical debt.\nTake ownership of the quality and reliability of features in production, proactively identifying issues, monitoring performance, and driving improvem",
+    "posted": "2026-12-03T01:40:22+00:00",
+    "tags": [
+      "product"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:41:38.271164+00:00"
+  },
+  "remoteok-1138452": {
+    "id": "remoteok-1138452",
+    "source": "RemoteOK",
+    "title": "Senior Machine Learning Engineer, Personalization",
+    "company": "Spotify",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
+    "description": "We are looking for a Senior Machine Learning Engineer to join the Deepend team within Personalization. Our team is working at the forefront of machine learning innovation, leveraging cutting-edge large language models (LLMs) and advanced deep learning techniques to shape the future of personalization. \n You will have the opportunity to tackle complex technical challenges, explore emerging AI technologies, and translate state-of-the-art research into scalable, production-ready solutions that deliver more relevant, engaging, and personalized experiences for our users. \n What You'll Do \n\nDesign, develop, and deploy scalable machine learning models that power personalization and recommendation systems.\nWork on cutting-edge LLM initiatives, exploring novel approaches to personalization and user experiences.\nTranslate emerging AI and machine learning research into impactful, production-ready solutions.\nOwn the end-to-end machine learning lifecycle, from research and experimentation to production deployment and monitoring.\nBuild and improve reliable, scalable, and performant machine learning systems.\nCollaborate with engineers, researchers, data scientists, and product partners to drive innovation.\nLeverage experimentation and data-driven insights to continuously improve model performance.\nDrive technical direction, architectural decisions, and engineering best practices.\nMentor and support other engineers, fostering a culture of collaboration, experimentation, and continuous learning.\n\n Who You Are \n\nYou have significant experience building, deploying, and maintaining machine learning models in production environments.\nYou have strong programming skills in Python and experience with machine learning frameworks such as PyTorch or TensorFlow.\nYou have experience with large language models, transformer architectures, or advanced deep learning techniques.\nYou have experience with personalization, recommendation systems, ranking, or related machine learning applications.\nYou h",
+    "posted": "2026-12-02T12:40:26+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:43:08.360438+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1",
+    "source": "WeWorkRemotely",
+    "title": "Abnormal: Machine Learning Engineer 1",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/abnormal-machine-learning-engineer-1",
+    "description": "Headquarters:  Remote - Singapore\n \n\n About the Role \n Abnormal AI is seeking a Machine Learning Engineer - I (MLE) to join the Misdirected Email Detection (MED) team. The MED team plays a critical role in preventing accidental data loss by detecting and blocking misdirected outbound emails, delivering protection at scale without adding operational burden to customer SOCs. \n This is a highly applied role for MLEs who thrive on building, iterating, and experimenting. Rather than focusing solely on model training, you will also be responsible for developing practical, end-to-end ML solutions. This includes but is not limited to generating and refining features, testing hypotheses, averaging signals, and translating research ideas into production-grade systems, all while collaborating cross-functionally to turn customer needs into measurable product improvements. The ideal candidate combines a tinkerer's mindset with technical rigor, balancing innovation with production excellence to drive experimentation, scale solutions, and deliver reliable detection capabilities that create meaningful customer impact in real-world environments. \n What you will do \n \n Partner with Product Manager, Tech Lead and engineering stakeholders to align technical deliverables to roadmap milestones and ensure successful GA launches across supported environments. \n Own the full ML lifecycle for Misdirected Email, including data wrangling, feature engineering, model training and evaluation, deployment, and monitoring. Deliver iterative improvements with measurable reliability and customer impact. \n Run rigorous experiments and evaluations (offline metrics, online A/B testing, post-launch monitoring), set thresholds, and conduct targeted error analysis to prevent regressions. \n Communicate effectively across time zones, maintain high-quality technical documentation, and contribute to shared team knowledge. \n Participate in shared on-call rotation for owned components, with responsibilities focus",
+    "posted": "Fri, 04 Dec 2026 06:03:53 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:43:57.231826+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Staff iOS Engineer, App Foundation",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-staff-ios-engineer-app-foundation",
+    "description": "Headquarters:  Remote, USA\n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: \u00a0 \n The App Foundation team builds impactful app wide product features and frameworks for Airbnb\u2019s Guests and Hosts with new and existing technologies to provide a cohesive user experience. The Staff iOS Engineer joining this team will play a critical role in the end-to-end development of product areas that leverage emerging technologies. They will collaborate closely with Design partners to rapidly ideate, prototype, develop, and ship innovative product experiences. \n The team is part of the Product Foundations organization, which is responsible for Airbnb\u2019s product infrastructure including Design System (DS), UI frameworks, media frontend, and data access across different client platforms (Android, iOS, and Web). It plays a central role in Airbnb\u2019s overall client strategy, contributes to libraries such as   Lottie  and  Epoxy , and has more recently enabled Airbnb\u2019s transition to SwiftUI. \n Learn more about  Mobile Engineering at Airbnb :  iOS Motion Engineering at Scale ,  Lottie 4.0 for iOS , and  Page Performance Score on iOS . Also, meet our App Foundation\u00a0 leader,  Cynthia Chu ! \n \u00a0 \n The Difference You Will Make:\u00a0 \n \n Explore, shape, and develop new product experiences alongside cross-functional partners (design and product); from ideation to implementation at scale. \n Establish a technical vision and lead efforts to architect, build, and launch reliable, performant, and scalable solutions to unlock product innovation.\u00a0 \n Develop prototypes to validate ideas while proactively considering long-term implications on technical design and architectu",
+    "posted": "Fri, 04 Dec 2026 06:03:02 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:44:44.170964+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference",
+    "description": "Headquarters:  Remote - USA\n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join: \n Marketplace Data Science enables Airbnb to find the right offerings for every guest . We identify listings to acquire, we personalize their outreach and guidance. We find great listings for every budget, accelerate growth, and evolve good listings into more productive and high-quality ones.\u00a0 \n You will join the Marketplace Data Science organization, which powers products and data-driven decisions over Airbnb\u2019s marketplace of Guest and Hosts. You will join a collaborative team of data scientists, analysts, engineers, product managers and designers who build, launch and iterate on our business and product roadmap to drive growth and deeper sophistication through experimentation, modeling, foundational tools and insights. We work directly with decision makers in engineering and product to develop data-driven frameworks, technical solutions, evaluate product changes and guide the company through rigorous measurement and modeling. \n The Difference You Will Make: \n Supply Optimization and Prioritization \n \n Lead the development of models and analytic frameworks to power data driven marketplace acquisition and optimization of our Supply base across business lines. \n Partner closely with Business, Product and Engineering to launch high-impact improvements to the host tooling and experience. Develop the long term strategy for evolution of the Marketplace optimization systems to manage the two-sided marketplace dynamics with the welfare of both guests and hosts in mind. \n Oversee the portfolio of scalable data products and modeling pipelines that power supply",
+    "posted": "Fri, 04 Dec 2026 06:02:53 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:45:30.242699+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing",
+    "source": "WeWorkRemotely",
+    "title": "Wrike: Lead HRBP Sales and Marketing",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/wrike-lead-hrbp-sales-and-marketing",
+    "description": "Headquarters:  US - Remote\n \n\n Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. \n \u00a0 \n Wrike is our people, not a place. As a distributed team, we own our growth, stay globally connected, and rely on the product we build to deliver impactful work alongside brilliant minds. You'll have real ownership over meaningful work, a global team that has your back, and the flexibility to do your best work your way. If that sounds like you, we'd love to hear from you. \n \u00a0 \n Our vision:\u00a0  A world where everyone is free to focus on their most purposeful work, together.\u00a0 \n \u00a0 About the Role: \n You'll work alongside diverse, cross-border teams and supportive colleagues who share knowledge and want to see you succeed. As the Lead HRBP for Sales and Marketing, you will serve as the trusted, execution-focused People partner to two Executive Leadership Team (ELT) leaders\u2014our Chief Revenue Officer (CRO) and Chief Marketing Officer (CMO)\u2014while leading and developing one direct report (HRBP). \n Your core mission is two-fold: partner closely with CRO, the Head of Sales, and the CRO\u2019s Chief of Staff to operationalize people programs that help our quota-carrying teams consistently hit their sales targets, and onboard and support our newly appointed CMO as they execute their end-to-end organizational transformation of Marketing and build toward 2027. This is a high-impact, hands-on operational role. Operating at the P4 level, you will translate executive priorities and Annual Operating Plan (AOP) decisions into seamless execution on the ground\u2014running talent and performance cycles, coaching managers to tackle underperformance early, and rolling up your sleeves to manage day-to-day employee relations, terminations, and operational workflows. \n Your ",
+    "posted": "Fri, 04 Dec 2026 06:02:31 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:45:33.530589+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Senior Analytics Engineer - Marketing",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n In 1989, Tim Berners-Lee wrote a proposal for CERN. CERN lost knowledge when people left because its information was in many systems that did not connect. His solution was simple: link documents so that all people can find them and use them. That proposal became the World Wide Web. \n Mercury has a similar challenge with data. Teams, models, and AI agents need data that they can find, understand, and trust. We are building an AI-native data platform that enables Mercury to have reliable analytics, accelerate product development, and enable the next generation of AI-powered products and internal tools. \n We are hiring a Senior Analytics Engineer to help us accelerate growth marketing. You\u2019ll join a team of high-performing Data and Analytics Engineers building the shared foundations that power decisioning, automation, and measurement across the company, collaborating closely with Data Scientists and partners in Marketing. Your curiosity and bias toward action will drive meaningful impact as you build durable data products, unlock faster experimentation, and help teams ship propensity models, agentic workflows, and amazing data-driven experiences for our customers. Come grow with us. \n Responsibilities: \n \n Build the data models behind campaign performance, funnel, spend, and attribution reporting \n Own marketing tracking and conversion delivery, including campaign tagging and browser- and server-side events, and trace discrepancies from the original event to its destination \n Deliver approved audiences and conversion signals to marketing platforms with tools like Segment and Polytomic, and bring marketing activity back into shared datasets \n Build and maintain integrations with advertising, analytics, and customer engagement platforms through APIs and webhooks \n Own Google Analytics 4 (GA4) and Rockerbox configuration, and define measurement with Data Science and ",
+    "posted": "Fri, 04 Dec 2026 06:02:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:46:19.452080+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time",
+    "source": "WeWorkRemotely",
+    "title": "Everpure: Designated Services Engineer (Shift: Friday - Monday, 7:00 PM - 8:00 AM Mountain Time)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/everpure-designated-services-engineer-shift-friday-monday-7-00-pm-8-00-am-mountain-time",
+    "description": "Headquarters:  Remote, Utah\n \n\n Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem. \n This type of work\u2014work that changes the world\u2014is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us. \u00a0 \n THE ROLE \n As a  Designated Support Engineer (DSE) , you will be the technical anchor for our most strategic accounts, ensuring their mission-critical infrastructure thrives on the\u00a0 Everpure Platform . You will bridge the gap between complex technical troubleshooting and relationship management, acting as a trusted advisor who transforms potential disruptions into seamless operations. Joining a team with industry-leading NPS scores, you\u2019ll collaborate closely with Engineering and Account teams to champion customer success and drive product excellence. \n WHAT YOU'LL DO \n \n Drive Account Health and Stability:  Act as the primary technical point of contact for named accounts, proactively identifying potential system risks and providing tailored architectural guidance to ensure long-term uptime. \n Orchestrate Complex Resolution:  Lead the end-to-end troubleshooting of high-impact cases involving hardware, software, and environmental variables, ensuring a rapid return to service while maintaining professional, concise executive communications. \n Champion the Customer Voice:  Represent customer needs in internal engineering reviews and lead high-stakes \"hot\" escalation calls, translating technical challenges into actionable product improvements. \n Scale Collective Intelligence:  Mentor junior engineers through structured coaching and contribute high-quality technical documentation (FAQs/KBs)",
+    "posted": "Fri, 04 Dec 2026 06:02:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:46:21.696963+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering",
+    "source": "WeWorkRemotely",
+    "title": "GitLab: Director, Analytics Engineering",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-director-analytics-engineering",
+    "description": "Headquarters:  Remote, Canada; Remote, United States\n \n\n GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values\u00a0and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how the world develops software. \n * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An overview of this role \n As Director, Analytics Engineering, you'll lead a team of 8 and report to the VP of Data & Insights. You set direction across the data organization, stay close enough to the work to guide technical decisions credibly, and partner with Data Engineering, Data Science, IT, and business leaders. You will have three mandates: \n \n Build trusted, AI-ready self-service.  Deliver a semantic model that answers business questions correctly, with the telemetry, evals, and model flexibility to prove it and keep costs in check. \n Set the strategy for how GitLa",
+    "posted": "Fri, 04 Dec 2026 06:02:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:47:06.837470+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-art-director-stories": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-art-director-stories",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Art Director - Stories",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-art-director-stories",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n In 1954, Eero Saarinen designed a bank with glass walls, no offices, and a completely open floor plan in Columbus, Indiana. It was surrounded by trees; the furniture was made by Herman Miller; the lobby flooring was thick, rustic brick. It was built with transparency and community at its core. Since then, a lot of things have happened. Saarinen\u2019s branch is now a conference center, people increasingly live on the internet, and it\u2019s hard to think of a single financial institution that holds design thinking as truly core to their company. \n Mercury is on a mission to defy those expectations. We\u2019re a financial technology company that helps startups spend less time banking* and more time building their companies. Brand is how we show that point of view, and Brand Studio (design, copy, and strategy) is now its own department within Creative. \n We\u2019re looking for an Art Director to own the visual vision for Stories, our narrative-led work: Meridian magazine in print and digital, the Mercury blog, commissioned illustration and photography, video storytelling, and other publications and editorial expressions that carry Mercury\u2019s voice. You\u2019ll be a hands-on creative leader with exceptional taste. You\u2019ll set the visual direction, design key pieces yourself, and direct the designers, artists, and agency partners who help carry it out. \n *Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC. \n In this role, you'll: \n \n Own the art direction for Stories from concept through production, including editorial design, illustration and art commissions, photo and video shoots, and the print and digital systems behind them. \n Own the creative vision for the Mercury blog, keeping it distinct, cohesive, and recognizably Mercury as the volume of content grows. \n Oversee creative direction for Mercu",
+    "posted": "Fri, 04 Dec 2026 06:02:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:47:33.200887+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/launchdarkly-staff-engineer-tech-admin": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/launchdarkly-staff-engineer-tech-admin",
+    "source": "WeWorkRemotely",
+    "title": "LaunchDarkly: Staff Engineer, Tech Admin",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/launchdarkly-staff-engineer-tech-admin",
+    "description": "Headquarters:  Remote - US\n \n\n Staff Engineer \n About LaunchDarkly Engineering \n LaunchDarkly helps engineering organizations ship software and AI with speed, safety, and control. Our platform gives teams the confidence to release gradually, target experiences to the right audiences, learn through experimentation, understand what is happening in production, and respond quickly when risk appears. \n Our engineers build the systems, services, SDKs, developer tools, cloud infrastructure, and product experiences that make this possible. The work spans high-scale distributed systems, reliable data and event pipelines, intuitive enterprise workflows, and AI-powered capabilities that help teams manage the next generation of software delivery. \n LaunchDarkly\u2019s SDKs are used in systems that perform trillions of feature flag evaluations each day, giving our engineering work a direct connection to the reliability and customer experience of software around the world. As the company grows, we are expanding beyond traditional feature management into experimentation, observability, and AgentControl\u2014helping customers control more of the software and AI lifecycle. That creates an unusually broad set of technical challenges, visible customer impact, and room for engineers to shape what comes next. \n We believe in the power of teams. We work with humility, openness, curiosity, and care; we value clear communication, thoughtful technical judgment, inclusive collaboration, and a strong sense of ownership. We encourage people to apply even when they do not meet every qualification listed below. We are interested in the experience, perspective, and potential you would bring to the role. \n About the role \n LaunchDarkly is looking for an experienced Staff Engineer to play a key role in shaping the future of software delivery at LaunchDarkly, reporting directly to the SVP of Engineering. In a world where agents are delivering code faster and more reliably, releasing safely is no longer option",
+    "posted": "Fri, 04 Dec 2026 06:01:18 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:47:33.350515+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Salesloft: Senior IT Systems Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/salesloft-senior-it-systems-engineer",
+    "description": "Headquarters:  United States, Remote\n \n\n Job Title: Senior IT Systems Engineer \n Location: United States, Remote \n This is a fully remote opportunity and can be worked from any location in the United States. \n ABOUT THE COMPANY: \n Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity into clear, decisive action for every team driving growth. \n We\u2019re building the industry\u2019s first Predictive Revenue System, where humans and AI work together to make confident decisions based on real signals. Thousands of customers run on our platforms every day, which gives us Revenue Context: a view into what happens in a deal, when, and with what outcome. \n Our vision is a future where revenue growth is predictable and the teams driving it are unstoppable. If you want to help build it, alongside people who Move as One and let Evidence over Ego guide the work, we\u2019d love to meet you. \n THE OPPORTUNITY Own the systems that control who can access what at Salesloft, from identity architecture to automation. \n As our  Senior IT Systems Engineer , you\u2019ll be the technical owner of the identity and access management (IAM) stack that lets Lofters securely reach the tools they use to build and run our Predictive Revenue System. You\u2019ll set the direction for how our end-user systems are engineered, secured and automated, and raise the bar for a fast-growing, high-performing IT team. In your first six months you will: \n \n Own the architecture, administration and scaling of our IAM stack (Okta, Google Workspace, Jamf and Jira), including long-range planning for capacity, resilience and security \n Lead the design, build, documentation and support of IAM automation using Okta Workflows, APIs and scripting, prioritizing work that can be automated \n Serve as the Tier 2/3 escalation point for complex IT issues, drive root-cause fixes, and equip the Helpdesk team with clear SOPs and training for the systems you own \n \n HOW YOU\u2019LL WORK HERE   (our values, in ",
+    "posted": "Fri, 04 Dec 2026 06:01:13 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:47:34.487705+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Celonis: Senior Value Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer",
+    "description": "Headquarters:  Remote, Finland\n \n\n Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. Senior Value Engineer\u00a0 \n The Team:  Value Engineering is responsible for our largest Fortune 500 customers and owns their transformation journey by working on the very frontier of what\u2019s possible with data and AI on the Celons Platform. Partnering closely with the Sales team, Value Engineering is responsible for ensuring that the Celonis Platform is deployed to tackle the most strategic business challenges, fits into the right place in our customers\u2019 technology stack and most importantly generates strong ROI through deep and broad deployments. \n The Role:  As a Senior Value Engineer, you will spearhead AI and data-driven business transformation by contributing to your customer\u2019s end-to-end value journey using the Celonis Context Model. Working alongside Lead and Principal VEs, you will combine technical execution with consulting and project management. As an AI-fluent operator, your core mandate is to orchestrate complex roadmaps and execute targeted transformation initiatives that improve how these businesses operate across their ecosystems. \n The work you\u2019ll do: \n \n Value Selling & Realization:  Uncover the real issues by peeling back layers of organizational complexity. Own the Outcome from firs",
+    "posted": "Thu, 03 Dec 2026 18:32:50 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:47:34.613203+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager",
+    "source": "WeWorkRemotely",
+    "title": "BeyondTrust: Software Development Manager",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-software-development-manager",
+    "description": "Headquarters:  Remote Canada | Remote United States\n \n\n BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. \n Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. \n The Role \n As a Software Development Manager for Platform Shared Services at BeyondTrust, you will lead the engineering team that builds and operates our cloud-native Workload Credentials management solution (secrets and credentials for machines, services, and CI/CD pipelines), and the shared platform services it runs on. You will own delivery, operations, and people development for , working with product managers, architects, program managers, and other engineering leaders. You will hire and grow engineers, set the technical bar for a multi-tenant SaaS service that customers trust with their most sensitive credentials, and advocate for engineering excellence. \n What You\u2019ll Do \n \n Own the full lifecycle of the team's services, from design and delivery through on-call and operations, for Workload Credentials management and shared platform components that must be always on. \n Hire, coach, and grow software engineers, give clear and regular feedback, and build a team that runs well without you in the room. \n Drive predictable delivery with measurable outcomes: plan, scope, and track work, so commitments are met and risks surface early. \n Partner with architects and senior engineers on the design of highly scalable, resilient services, APIs, and orchestration, and stay close enough to the code to weigh trade-offs. \n Turn the product roadmap into an execution plan, treat shared services as products, and keep internal and external customer needs in front of the team. \n Set and hold engineering standards f",
+    "posted": "Thu, 03 Dec 2026 18:32:18 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:47:34.749795+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Senior Infrastructure Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-infrastructure-engineer",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n Imagine being a pioneer, venturing through the uncharted territories of the cloud. You're not just navigating; you're shaping the landscape, constructing robust architectures that withstand the tests of time and scale. At Mercury, your mission, should you choose to accept it, is to help steer our cloud infrastructure into the future. We are building ephemeral environments in Kubernetes, building the foundations for non-technical folks to ship changes via an agent coding platform and building safe and secure networks for other platform teams to build inside. \n As a senior member of our infrastructure team, you will be equipped with essential tools and technologies designed for scaling and enhancing Mercury's infrastructure: \n \n AWS Services : Proficiently utilize EC2, RDS, IAM, Networking, ECS and EKS to build and manage robust cloud environments. \n Terraform : Leverage Terraform for infrastructure as code to efficiently manage and provision our cloud resources. \n Agentic Infrastructure:  Build the frameworks around using AI safely in our infrastructure, both for the agents and the users that kick off those agents. \n Monitoring and Observability Tools : Employ Prometheus, Grafana, and OpenTelemetry to maintain high availability and monitor system health. \n Version Control and CI/CD : Manage code and automate deployments using GitHub & GitHub Actions. \n \n As we gear up for the next stages of Mercury's growth, you will: \n \n Build our \u201cInfrastructure Platform\u201d to support the growing needs of the Engineering Organization. \n Focus on building a platform that is AI friendly while still usable for engineers. We want our users to be humans  and  Agents. \n Lead key infrastructure projects, break-down complex initiatives, and define our infrastructure strategy through detailed RFCs and technical specifications. \n \n Must haves: \n \n You have 5+ years of experience with AWS.",
+    "posted": "Thu, 03 Dec 2026 18:32:18 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:48:19.882579+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Senior Full-Stack Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-full-stack-engineer",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n Since the dawn of aviation, pilots have faced the constant challenge of air resistance, much like sailors navigating the friction of water. Amidst this relentless struggle, the  trim tab  emerges as an ingenious yet understated marvel. Just as the wheel revolutionized transportation by easing movement over land, the  trim tab  simplifies flight, allowing for smoother navigation through the skies. It embodies the elegance of simplicity in engineering, transforming the demanding task of controlling an aircraft into a more graceful and manageable endeavor.\u00a0 \n At Mercury, we are committed to crafting an exceptional banking* experience for startups. Our team is passionately focused on ensuring our product not only meets but anticipates the needs of our customers. \n Our product engineering group is growing and we\u2019re looking to hire  senior full-stack engineers . We\u2019re a team of pragmatic, product-minded engineers motivated by the desire to create lovable products that rescue our customers from frustrating, expensive legacy industry tools.\u00a0 \n As part of this role, you will: \n \n Feel a strong sense of product ownership and actively seek responsibility \u2013 we often self-organize on small/medium projects, and we want someone excited to help shape and build Mercury\u2019s future. \n Work in an autonomous environment on a close-knit team, with a \u201cstartup within a startup\u201d feel. \n Partner closely with designers and product leaders to ship lovable experiences. We want to transcend the status quo for banking and fintech software, and many of our customers are startups and appreciate our slick, magical designs. \n Join a team of experienced product engineers within one of our Mercury product groups such as Banking, Experiences, Expansion, or Risk.\u00a0 \n \n The ideal candidate for the role: \n \n Has 3-7 years of  full-stack  development experience, with knowledge of or excitement to learn Ha",
+    "posted": "Thu, 03 Dec 2026 18:32:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:48:20.056787+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics",
+    "source": "WeWorkRemotely",
+    "title": "GitLab: Data Scientist, Enterprise Analytics",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-data-scientist-enterprise-analytics",
+    "description": "Headquarters:  Remote, United Kingdom\n \n\n GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster. \n The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values\u00a0and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems.  Co-create the future with us  as we build technology that transforms how the world develops software. \n * Fortune 500\u00ae is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab. An Overview of this role \n As a Data Scientist at GitLab on the Enterprise Analytics team,\u00a0 you\u2019ll be a trusted analytical partner to Sales, Revenue Operations, and Finance, helping define how we measure go-to-market performance and where we invest to grow. This is a strategic and hands-on role. You\u2019ll apply statistical, experimentation, and machine learning methods to forecast outcomes, explain what drives activation, conversion, expansion, and retention, and size opportunities. You\u2019ll also support the company-level reporting and GTM performance views that executives use to run the busi",
+    "posted": "Thu, 03 Dec 2026 18:31:18 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:48:20.193190+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail",
+    "source": "WeWorkRemotely",
+    "title": "Databricks: Solutions Architect - Retail",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-retail",
+    "description": "Headquarters:  Chicago, Illinois; Florida; Northeast - United States; Remote - Georgia; Remote - Massachusetts; Remote - New York; Southeast - United States; Tennessee\n \n\n Solutions Architect (L5) \n FEQ128R146 \n The Role \n As a Solutions Architect, you will lead the technical strategy for your customers \u2014 owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers\u2019 data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain. \n The Impact You Will Have \n \n Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth \n Lead complex architecture discussions \u2014 designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics \n Serve as a trusted technical advisor to customer architects, engineering leads, and Directors \n Drive technical wins in competitive scenarios by demonstrating Databricks\u2019 differentiation through custom-built solutions \n Develop and declare an emerging technical specialization (archetype) \u2014 becoming a go-to resource for your team in that domain \n Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs \n Influence product direction by providing structured feedback on customer requirements and competitive gaps \n \n What We Look For \n \n 6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role \n Strong coding proficiency in Python and SQL \u2014 you must demonstrate live coding, debugging, and solution-building skills \n Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns, a",
+    "posted": "Thu, 03 Dec 2026 18:30:56 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:48:20.354517+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-pre-sales-kansai-region": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-pre-sales-kansai-region",
+    "source": "WeWorkRemotely",
+    "title": "Databricks: Solutions Architect (Pre-sales) - Kansai Region",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-pre-sales-kansai-region",
+    "description": "Headquarters:  Remote - Japan\n \n\n Location:  Osaka, Japan Req ID:  FEQ427R278 Reporting to:  Manager, Field Engineering Language requirements:  Fluent level Japanese required; low business-level English preferred \n The Role \n As a Solutions Architect, you will lead the technical strategy for your customers \u2014 owning architecture discussions, driving platform adoption, and serving as a trusted advisor to customer technical leads and architects. You combine deep technical expertise with strategic thinking to position Databricks as the foundation of your customers\u2019 data and AI strategy. You are developing a technical specialization (archetype) and are recognized within your team for depth in a specific domain. \n The Impact You Will Have \n \n Own the end-to-end technical strategy for your accounts, from initial discovery through production deployment and consumption growth \n Lead complex architecture discussions \u2014 designing scalable, production-grade solutions spanning data engineering, ML/AI, and real-time analytics \n Serve as a trusted technical advisor to customer architects, engineering leads, and Directors \n Drive technical wins in competitive scenarios by demonstrating Databricks\u2019 differentiation through custom-built solutions \n Develop and declare an emerging technical specialization (archetype) \u2014 becoming a go-to resource for your team in that domain \n Orchestrate cross-functional resources (DSAs, SSAs, Partners) to deliver comprehensive solutions for complex customer needs \n Influence product direction by providing structured feedback on customer requirements and competitive gaps \n \n What We Look For \n \n 6+ years in solutions architecture, data engineering, technical pre-sales, or a senior hands-on technical role \n Strong coding proficiency in Python and SQL \u2014 you must demonstrate live coding, debugging, and solution-building skills \n Deep expertise in distributed data systems architecture: designing scalable pipelines, streaming architectures, lakehouse patterns",
+    "posted": "Thu, 03 Dec 2026 18:30:51 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:05.478544+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
+    "source": "WeWorkRemotely",
+    "title": "Kit: Senior Software Engineer II, Agentic Apps",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
+    "description": "Headquarters:  Remote\n \n\n Kit  is the email marketing platform experts choose to grow their audience, deepen their relationships, and build a business around the work they love. For coaches, YouTubers, authors, podcasters, and other creatives, there isn't a better marketing hub to rely on to grow audiences, automate email marketing, and sell digital products \u2014 all within one platform.  More importantly, there isn't a team more committed to helping creators earn a living. We're on a mission to help creators earn $1 billion using our creator marketing platform. We have always been 100% independent and 100% remote. We are proud to have built a product that our customers love, and we look for people who have enthusiasm and belief in our mission, vision, and values to join our team. We're also embracing AI thoughtfully \u2014 both in how we build and how we hire to ensure our team is adaptable, innovative, and ready for what's next. The role Creators use Kit's  first-party apps and integrations  to connect Kit to the rest of their business. Today we build and maintain these apps by hand, with help from an agency partner. That doesn't scale. We're looking for a Senior Software Engineer II to own app delivery and maintenance end to end, so a small team can support creators of every size. You'll be the first engineer on the Apps squad. Your focus is shipping high quality apps at a high pace, and maintaining them to an industry-best standard. To get there, you'll take a systems-level view and build on Kit's coding agent. You'll work closely with our AI Developer Experience squad, which builds the coding agent. You'll own the creator experience of every app you build, and you're free to improve Kit's platform when that makes those apps better. This is a full-time IC role for an AI-first, product-minded, full-stack engineer who has shipped agent workflows to production and judges them by reliable outcomes, not lines of code. You combine technical depth with leadership and extreme o",
+    "posted": "Thu, 03 Dec 2026 16:20:33 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:05.647449+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks",
+    "source": "WeWorkRemotely",
+    "title": "TRM Labs: Threat Intelligence Analyst, Money Laundering Networks",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/trm-labs-threat-intelligence-analyst-money-laundering-networks",
+    "description": "Headquarters:  United States\n \n\n Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. About the Role Professional money laundering networks move the proceeds of drug trafficking, fraud and scams across borders for a fee, and they increasingly settle in fiat, stablecoins but also they are connected to real world assets. You will own TRM's coverage of these networks end to end: who they are, how to detect them at scale, and how to turn what we know into actions that freeze funds and disrupt operations. As a  Senior Threat Intelligence Analyst , you will run your own investigations, build the AI-assisted collection and detection that scales them, and be the expert our law-enforcement and public-sector partners call on. We align on the outcome; the approach is yours. The impact you will have: Map the networks.  Identify the brokers, banks, real asset world, cash-pickup operators, OTC desks and money-mule collectors behind professional laundering, and connect their accounts (on-chain and fiat) as well as their assets to the people and companies that run them. Turn intelligence into action.  Build packages that law enforcement and partners can act on: who holds the funds, where, and what it takes to freeze them. Build the machine with AI.  Build the agents and heuristics that surface new operators across languages and chains, with human quality control over every output. Make coverage measurable.  Define how TRM labels and counts this threat, and report progress against clear targets. Be the expert.  Brief investigators, customers and the public on how these networks work, and publish analysis that makes TRM the first source cited. What we're looking for: 5",
+    "posted": "Thu, 03 Dec 2026 15:20:05 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:05.798158+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Docker: Senior Principal Forward Deployed Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/docker-senior-principal-forward-deployed-engineer",
+    "description": "Headquarters:  United States\n \n\n About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era.  Docker Hardened Images  form the foundation agentic code is built on, local and cloud  Docker Sandboxes  isolate where agents run, and  Docker AI Governance  sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control.  _______________________________________________________________________ About the Role Docker Forward Deployed Engineers (FDE) embed directly with our most strategic customers to solve important, complex technical problems and turn ambitious ideas into production outcomes. FDEs take on the most challenging technical problems using existing Docker products and patterns when possible, and work across customer, Docker Product and Engineering teams to realize new approaches when required. The Sr. Principal FDE is a rare, deeply specialized role at the frontier of the practice, whose expertise shapes Docker's long-term direction. You are accountable for outcomes that are strategic, cross-functional, and often company-defining: the customer relationships, technical patterns, and product capabilities that determine how the world's largest organizations adopt agentic AI on Docker. You work as a trusted advisor and partner to executive leadership, both at Docker and at our most strategic customers, and you are recognized internally and externally as a leader in the field. You take on the most consequential customer challenges, often with no established playbook, and own the technical journey from discovery and architecture through production rollout. More importantly, you turn what you learn into an advantag",
+    "posted": "Thu, 03 Dec 2026 15:00:44 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:05.935078+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india",
+    "source": "WeWorkRemotely",
+    "title": "Juniper Square: Principal Engineer - India",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/juniper-square-principal-engineer-india",
+    "description": "Headquarters:  India\n \n\n About Juniper Square Private markets are one of the largest, most complex, and most underserved corners of global finance. Our mission at Juniper Square is to unlock their full potential. We\u2019re the Operations Partner trusted by 2,300+ GPs, unifying technology, data, and fund administration services into a single platform that helps GPs move faster, make better decisions, and scale with precision. With $300B+ under administration and 700,000+ LPs on platform, we\u2019ve built the scale to match our ambition. And with JunieAI, our purpose-built AI platform, we\u2019re reimagining how private markets operate, embedding intelligence across every workflow. Founder-led since 2014, backed by $350M+ in funding, and now 1,000+ employees strong, we\u2019re building a company designed to shape the future of private markets for decades to come. Our culture is built for people who want to do ambitious, meaningful work alongside exceptionally talented teammates. We think like owners, move with urgency, and take pride in solving hard problems that truly matter to our customers and the future of private markets. We believe the best ideas come from open debate, deep collaboration, and diverse perspectives, which is why we believe transparency is the default and feedback makes us stronger. If you\u2019re energized by high standards, rapid growth, and the opportunity to help define a category at a pivotal moment, come join us! Juniper Square offers employees a variety of ways to work, ranging from a fully remote experience to working full-time in one of our physical offices. We invest heavily in  digital-first  operations, allowing our teams to collaborate effectively across 27 U.S. states, 2 Canadian Provinces, India, Luxembourg, and England. We also have physical offices in San Francisco, New York City, Mumbai and Bangalore for employees who prefer to work in an office some or all of the time. About your role As a  Principal Engineer , you will drive the team\u2019s technical direct",
+    "posted": "Thu, 03 Dec 2026 14:40:16 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:51.103783+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer",
+    "source": "WeWorkRemotely",
+    "title": "SentiLink: Founding Mobile Software Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer",
+    "description": "Headquarters:  United States\n \n\n SentiLink  helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and solving them takes deep domain expertise, rigorous analysis, and a willingness to dig into the details. At SentiLink, you'll work alongside smart, highly collaborative colleagues who respect each other's time and judgment, take ownership, and follow through on their commitments. Together, we do truly meaningful work protecting the identities of innocent consumers and flagging the fraudsters attempting to exploit them. We're well capitalized and growing quickly. We already serve 13 of the top 15 U.S. banks, we're expanding into new markets, and we're backed by Craft Ventures, Andreessen Horowitz, NYCA, and Max Levchin. We've been named to the  Forbes Fintech 50  and as a  2026 FICO Industry Vanguard Decision Award Winner . We were also the  first company to go live  with the electronic Consent Based Social Security Number Verification (eCBSV) service, and we've  testified before the U.S. Congress  on the future of identity. We want SentiLink to be the best place you've ever worked. We offer generous benefits and support a range of working arrangements, from fully remote to in-office. We are a digital-first company with strong collaboration across the U.S. and India, and we meet in person regularly to build relationships. We have offices in Austin, San Francisco, New York City, Seattle (Bellevue), Los Angeles, and Chicago in the U.S., and in Gurugram (Delhi) and Bengaluru in India. Role: The Engineering team builds the systems and products that power SentiLink\u2019s fraud detection capabilities. For this role, you\u2019ll work closely with the NOVA squad across Product, Engineering, Data Science, Fraud Intelligence, and Sales to bring mobile device intelligence into SentiLink\u2019s products and de",
+    "posted": "Thu, 03 Dec 2026 14:00:27 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:51.278174+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/duckduckgo-senior-legal-counsel-privacy": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/duckduckgo-senior-legal-counsel-privacy",
+    "source": "WeWorkRemotely",
+    "title": "DuckDuckGo: Senior Legal Counsel, Privacy",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/duckduckgo-senior-legal-counsel-privacy",
+    "description": "Headquarters:  United States (Remote)\n \n\n Who We Are Hi, we're DuckDuckGo, the online protection company and remote-first team of 400+ on a mission to raise the standard of trust online. Founded in 2008 and profitable since 2014, our annual revenue is in the hundreds of millions USD and millions use our browser on  Mac ,  Windows ,  iOS , and  Android , our  search engine , and the  DuckDuckGo subscription . We also offer private, useful, and optional AI, including  Duck.ai , which lets you chat privately with ChatGPT, Claude, and other AIs, all in one place.  \u00a0 Our  culture  of trust, inclusivity, and empowered project management underpins everything we do, where each team member takes full ownership of their projects, from scoping and execution to postmortem. If you're seeking end-to-end ownership of your work, you've come to the right place! Your Team and Role  Working on the Law & Policy Team, you'll help DuckDuckGo deliver privacy in practice by partnering with engineering, product, security, partnerships, and other teams to embed legal thinking into day-to-day decisions, and work on related projects. \u00a0 Recent projects include: Advising on privacy for products including Duck.ai and Sync & Backup. Guiding teams through privacy considerations when deploying our internal AI tools. Refreshing our Data Processing Agreement templates. As Senior Legal Counsel, Privacy, you'll be our second privacy lawyer, advising on product features, data use, transparency, consent, and international data transfers. You'll build privacy and AI templates and playbooks, lead negotiation of privacy and data use terms in vendor agreements, and support review of related licensing terms. You'll also maintain governance policies and training, and track global privacy, data protection, and AI developments, turning them into practical guidance that helps teams move quickly and confidently. About You 7+ years of legal experience with a substantial focus on privacy and data protection, includin",
+    "posted": "Thu, 03 Dec 2026 13:40:44 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:51.442090+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/docker-manager-engineering-infrastructure-platform-west-coast-preferred": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/docker-manager-engineering-infrastructure-platform-west-coast-preferred",
+    "source": "WeWorkRemotely",
+    "title": "Docker: Manager, Engineering, Infrastructure & Platform (West Coast Preferred)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/docker-manager-engineering-infrastructure-platform-west-coast-preferred",
+    "description": "Headquarters:  Canada\n \n\n About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across any environment. Today, Docker extends that same trust to the AI era.  Docker Hardened Images  form the foundation agentic code is built on, local and cloud  Docker Sandboxes  isolate where agents run, and  Docker AI Governance  sets enterprise-wide policy. Together, they give builders and organizations the confidence to adopt any model, tool, or agent without compromising security, governance, or control.  _______________________________________________________________________ The Role We're hiring an Engineering Manager to lead our Infrastructure & Platform team, the group that runs the cloud foundations and internal platform every Docker engineer builds and ships on. You'll manage a team of senior engineers, set technical direction, and make sure the systems behind our products are reliable, secure, and a pleasure to build on. This is a hands-on leadership role: you'll stay close enough to the technology to make sound architectural calls, while growing people and partnering with product, security, and engineering leaders across the company. About the team Infrastructure & Platform owns Docker's cloud foundations (compute, networking, observability) and the platform on top of them: a standardized software delivery lifecycle with defined golden paths, centralized CI/CD, clear code and service ownership, and strong secrets and artifact security. You will lead the team in transitioning from responding to requests to operating as a platform: starting from the customer problem, setting baselines, and shipping pluggable capabilities that other teams can adopt incrementally at near-zero cost. We are distributed across US and European time zones and share on-call duties on a rotation. ______________________________",
+    "posted": "Thu, 03 Dec 2026 13:20:25 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:51.564128+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card",
+    "source": "WeWorkRemotely",
+    "title": "Tilt: Senior Credit Manager, US Card",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/tilt-senior-credit-manager-us-card",
+    "description": "Headquarters:  Remote - US\n \n\n Join the Tilt team At Tilt, we see a side of people that traditional lenders miss. Our mobile-first products and machine learning-powered credit models look beyond credit scores, using over 250 real-time financial signals to recognize real potential. With millions of customers worldwide ,  we're not just changing how people access financial products \u2014 we're creating a new credit system that backs the working, whatever they're working toward. The Opportunity: Senior Credit Manager, US Card Tilt is looking for a Senior Credit Manager to join our Card Customer Management team, focused on Line Management. Our existing line increase programs are healthy, but there's significant untapped opportunity beyond them: recovering spend, unlocking underutilized usage, and building the next generation of line management programs. This role exists to find and build that opportunity. You'll work at the intersection of credit policy, quantitative analysis, and program design, partnering closely with Data Science and Product while independently owning the analytical work behind new program ideas \u2014 from identifying the opportunity, to designing and testing a policy, to scaling what works. This is an individual-contributor role with outsized visibility: you won't manage a team, but you will regularly partner with and influence senior leaders and cross-functional stakeholders across the business. This role is a great fit for someone who wants deep ownership of high-impact analytical work and who's energized by taking a loosely-defined problem space and independently driving it to a tested, scalable solution \u2014 without waiting to be told what to build. How You'll Make an Impact Ideate and build new line management programs:  Independently identify, design, and test new programs and policies that complement our existing line management programs \u2014 for example, over-limit policies, dynamic or instant line increases, or incentive-based credit line increases. Own ",
+    "posted": "Thu, 03 Dec 2026 13:00:26 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:49:51.710578+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/snowflake-solution-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/snowflake-solution-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Snowflake: Solution Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/snowflake-solution-engineer",
+    "description": "Headquarters:  AR-Argentina-Remote\n \n\n At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset \u2014 who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. We are looking for a Solution Engineer who is accustomed to solving customers\u2019 most complex problems, closing large deals, and positioning organizations to enable Analytics and AI adoption quickly and easily. In this role, you will work directly with the sales team and channel partners to understand the needs of our customers, strategize on how to navigate winning sales cycles, provide compelling value-based demonstrations, product fit conversations, and support enterprise Proof of Concepts. As a Snowflake Solution Engineer, you must share our passion for reinventing the data landscape. You should have a proven track record of helping customers modernize their data stack to unlock Analytics/AI/ML capabilities. You are equally comfortable in both a business and technical context, interacting with executives about Data, Analytics & AI strategies and \"talking shop\" with technical audiences about implementation. \u00a0 Location:  Must be located in Argentina. \u00a0 IN THIS ROLE YOU WILL GET TO: Present Snowflake technology and vision to executives and technical contributors, specifically focusing on how Snowflake serves as the engine for rapid AI innovation. Work hands-on with prospects to demonstrate the value of Snowflake throughout the sales cyc",
+    "posted": "Thu, 03 Dec 2026 12:40:25 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:50:36.807071+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Bounteous: Lead Forward Deployed Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+    "description": "Headquarters:  Frisco, TX\n \n\n Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With more than 5,000 team members worldwide, Bounteous delivers AI that sticks, powering adoption and outcomes that move organizations from experimentation to true transformation. Bounteous is backed by New Mountain Capital, a New York-based growth-oriented investment firm that emphasizes business building. \n The\u00a0Lead\u00a0Forward\u00a0Deployed\u00a0Engineer\u00a0(FDE)\u00a0is\u00a0the\u00a0senior\u00a0technical\u00a0anchor\u00a0for\u00a0Bounteous\u00a0client\u00a0engagements\u00a0built\u00a0on\u00a0Claude.\u00a0You\u00a0embed\u00a0with\u00a0client\u00a0teams,\u00a0find\u00a0the\u00a0workflows\u00a0where\u00a0agents\u00a0change\u00a0business\u00a0outcomes,\u00a0and\u00a0ship\u00a0governed,\u00a0production-grade\u00a0agentic\u00a0systems\u00a0on\u00a0Anthropic's\u00a0stack.\u00a0The\u00a0role\u00a0combines\u00a0hands-on\u00a0engineering,\u00a0solution\u00a0architecture,\u00a0and\u00a0client\u00a0leadership.\u00a0You\u00a0are\u00a0the\u00a0person\u00a0a\u00a0client's\u00a0engineering\u00a0leadership\u00a0calls\u00a0when\u00a0an\u00a0agent\u00a0has\u00a0to\u00a0work\u00a0in\u00a0production,\u00a0not\u00a0just\u00a0in\u00a0a\u00a0demo. \n You\u00a0will\u00a0lead\u00a0integrated\u00a0squads\u00a0using\u00a0Bounteous\u00a0Arc,\u00a0our\u00a0framework\u00a0for\u00a0running\u00a0a\u00a0hardened,\u00a0repeatable,\u00a0governable\u00a0agentic\u00a0development\u00a0lifecycle\u00a0with\u00a0Claude\u00a0Code.\u00a0You\u00a0will\u00a0also\u00a0turn\u00a0what\u00a0you\u00a0learn\u00a0in\u00a0the\u00a0field\u00a0into\u00a0reusable\u00a0patterns\u00a0for\u00a0every\u00a0engagement\u00a0that\u00a0follows. \n \u00a0 \n Key\u00a0Responsibilities \n \u00a0 \n Technical\u00a0Leadership\u00a0&\u00a0Architecture \n \n Own\u00a0the\u00a0end-to-end\u00a0technical\u00a0design\u00a0of\u00a0agentic\u00a0solutions\u00a0on\u00a0Claude,\u00a0from\u00a0discovery\u00a0and\u00a0workflow\u00a0mapping\u00a0through\u00a0production\u00a0rollout\u00a0and\u00a0continuous\u00a0improvement. \n Match\u00a0autonomy\u00a0to\u00a0the\u00a0use\u00a0case\u00a0using\u00a0Anthropic's\u00a0agent\u00a0design\u00a0patterns:\u00a0start\u00a0with\u00a0the\u00a0simplest\u00a0composable\u00a0workflow\u00a0(prompt\u00a0chaining,\u00a0routing,\u00a0parallelization)\u00a0and\u00a0move\u00a0to\u00a0orchestrator-subagent\u00a0or\u00a0evaluator-optimizer\u00a0designs\u00a0only\u00a0when\u00a0the\u00a0task\u00a0requires\u00a0it. \n Select\u00a0the\u00a0right\u00a0runtime\u00a0for\u00a0each\u00a0workload:\u00a0the\u00a0Claude\u00a0Agent\u00a0SDK\u00a0for\u00a0agents\u00a0embedded\u00a0in\u00a0client\u00a0applications,\u00a0Claude\u00a0Managed\u00a0Agents\u00a0for\u00a0long-running\u00a0hosted\u00a0a",
+    "posted": "Thu, 03 Dec 2026 10:20:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:50:36.943859+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering",
+    "source": "WeWorkRemotely",
+    "title": "Revelation Pharma: Vice President of Engineering",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/revelation-pharma-vice-president-of-engineering",
+    "description": "Headquarters:  United States\n     URL:   https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2 \n \n\n Overview The VP of Engineering is the first leadership hire on the Evergreen Telehealth engineering team and serves as the CTO's operational counterpart. This person owns engineering execution across all workstreams \u2014 managing the vendor partnerships, onboarding and leading internal hires, and establishing the engineering culture, processes, and cadences that will carry the company from beta through scale. They must be equally comfortable reviewing a FHIR resource model, running a sprint retro with an offshore team, and presenting a technical roadmap to the board. Job Activities and Responsibilities : The responsibilities listed below are subject to change.\u00a0 Own day-to-day engineering execution across internal team and vendor partner engagement, including sprint planning, capacity allocation, and delivery accountability Establish engineering processes, CI/CD standards, code review culture, and release management cadences from scratch Serve as the primary technical liaison to KMS \u2014 translating architecture decisions into workable sprint commitments and ensuring quality, velocity, and knowledge transfer Hire, onboard, and manage the initial engineering team (DevOps/AgentOps, Full-Stack, Backend, Integration engineers) Partner with CTO on architecture decisions and own the translation of architecture briefs into implementation plans Coordinate with clinical/pharmacy stakeholders to ensure product requirements are accurately reflected in technical deliverables Build and maintain the engineering roadmap, surfacing risks and tradeoffs to executive stakeholders proactively Own technical debt tracking, security remediation prioritization, and HIPAA compliance at the engineering process level Required Qualifications 12+ years in healthcare technology with 5+ years in engineering leadership (Di",
+    "posted": "Thu, 03 Dec 2026 09:00:11 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:50:37.083434+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+    "source": "WeWorkRemotely",
+    "title": "HYERTEK INC: Engineering Lead \u2013 Cloud & Software (Active Secret)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/hyertek-inc-engineering-lead-cloud-software-active-secret",
+    "description": "Headquarters:  United States\n     URL:   https://www.hyertek.com \n \n\n Description HyerTek is a federal technology consulting firm delivering secure enterprise applications, data analytics, cloud infrastructure, and modernization solutions to federal government agencies. HyerTek is seeking an Engineering Lead who is equally comfortable in a code review and a customer status meeting. You will lead a small team of developers and engineers on federal contracts, guide technical and design decisions, stay hands-on with the technology, and keep delivery on track: priorities, schedules, and customer expectations. The ideal candidate is a cloud or software engineer who has started leading teams and wants to grow as a technical leader. You thrive in a growing company, are eager to learn new technologies, and want to grow professionally alongside HyerTek. This is a fully remote position. Responsibilities Technical Leadership \u2022 Serve as the technical lead for a team of developers and engineers, guiding architecture, design, and implementation decisions. \u2022 Stay hands-on: contribute code, build proofs of concept, and help the team solve complex technical problems. \u2022 Conduct code and design reviews and set technical standards for quality, security, and maintainability. \u2022 Guide solution design across cloud (Azure/AWS), application development, data, and integration work. \u2022 Own engineering practices: source control and branching in GitHub, CI/CD pipelines, automated testing, and release management. \u2022 Ensure solutions meet DoW security and compliance requirements, including RMF/ATO support, STIGs, and secure coding practices. Team Leadership & Delivery \u2022 Lead small technical teams (typically 3\u20138 developers and engineers), including work assignments, mentoring, and input on performance and development. \u2022 Plan and track sprints, backlogs, user stories, and acceptance criteria with the team and Government stakeholders. \u2022 Facilitate Agile ceremonies, sprint planning, and status reviews. ",
+    "posted": "Thu, 03 Dec 2026 08:40:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T07:50:38.726494+00:00"
   }
 }
