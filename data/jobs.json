@@ -18602,5 +18602,229 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-04T07:50:38.726494+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments",
+    "source": "WeWorkRemotely",
+    "title": "Airbnb: Senior Software Engineer, Payments",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-software-engineer-payments",
+    "description": "Headquarters:  Remote, USA \n \n\n Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The Community You Will Join:  \n The AirCover Insurance Platform team builds the systems behind AirCover, which includes Host liability insurance, Experiences liability insurance and Host damage protection. We are expanding insurance products across global markets and building the experimentation capabilities that help us understand and increase the share of Hosts and guests who are covered. You will join a fast-growing team with greenfield opportunities and a multi-year platform roadmap. \n The Difference You Will Make: \n \n Build and own backend services and APIs for policy, coverage, enrollment and regional rules that scale to new markets. \n Translate regional regulatory and product requirements into configurable, reusable platform capabilities. \n Implement experimentation hooks, logging and metrics so Product and Data Science can test offers and measure attach rate with confidence. \n Partner with Product, Design, Data Science, Legal and other engineering teams to prioritize the highest-impact work. \n Use data to find gaps in conversion and reliability, and drive fixes and improvements. \n Mentor engineers and champion best practices in code quality, testing and operational excellence. \n \n A Typical Day:\u00a0 \n \n Design, build and operate distributed backend services in a service-oriented architecture, with reliable monitoring, logging and alerting. \n Write and review code and technical designs, and make sound architectural trade-offs. \n Build data pipelines and events that support analytics and experiments. \n Collaborate with infrastructure, security and privacy teams to meet high st",
+    "posted": "Fri, 04 Dec 2026 18:34:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:35:54.453839+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-sr-devops-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/beyondtrust-sr-devops-engineer",
+    "source": "WeWorkRemotely",
+    "title": "BeyondTrust: Sr DevOps Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-devops-engineer",
+    "description": "Headquarters:  Remote Canada\n \n\n BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cybersecurity SaaS portfolio. \n Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who challenge, support, and inspire you to be the best version of yourself. \n The Role \n As a Sr DevOps Engineer in our Software Engineering department, you will collaborate with our Engineering and Technical Support teams. We are looking for a passionate and motivated Senior Dev Ops Engineer who enjoys the challenge of solving tough problems in a dynamic environment. This individual thrives at problem solving, getting to the root cause within software or the environment in which it runs, and is motivated by doing what is right for our products and our customers. \n What You\u2019ll Do \n \n Work directly with the engineering team, quality assurance, and operations professionals to determine requirements and implement solutions to maintain the operations of cloud products. \n Continually maintain detailed tracking of work activities, risk, and future work for planning purposes. \n You live and breathe product reliability, uptime, and pride yourself on proactively anticipating issues, creating solutions, and solving problems before they are reported by the customer. \n \n What You\u2019ll Bring \n \n 5+ Years\u2019 experience in the design and maintenance of Continuous Integration (CI) and Continuous Deployment (CD) systems to support critical cloud services in Microsoft Azure or other cloud services provider. \n Demonstrated experience in the maintenance of cloud services and deployments. \n Experience developing and deploying solutions using Azure AZDO build pipelines. \n Experience using Terraform to deploy solutions in Microsoft Azure. \n Outstanding critical thinking and problem-solving skills, willing and eager to dig in",
+    "posted": "Fri, 04 Dec 2026 18:32:57 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:37:24.530237+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida",
+    "source": "WeWorkRemotely",
+    "title": "OfferUp: Engineering Manager, Quality (Hybrid @ Bellevue or Remote @ Florida)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/offerup-engineering-manager-quality-hybrid-bellevue-or-remote-florida",
+    "description": "Headquarters:  Hybrid @ Bellevue or Remote @ Florida\n \n\n About the role \n OfferUp is building with AI at every layer: engineers ship with AI coding agents, AI writes and reviews code, and AI powers features our buyers and sellers use every day. That changes what quality means and how it gets done. \n We're hiring an Engineering Manager, Quality, reporting to the SVP of Engineering, to lead that shift. Your mission: let engineering move faster without breaking things. You'll turn QA from a gate at the end of the pipeline into a platform that's built into how we ship. \n You'll own OfferUp's quality strategy end to end: AI-assisted and automated testing, tooling, test environments, release practices, and the metrics that show whether it's working. You'll lead and grow a team of SDETs (Software Development Engineers in Test), and partner closely with Engineering, Product, and Cloud Engineering. \n This role fits a hands-on leader who uses AI tools daily, has built high-performing QA teams before, and thrives in a fast-moving environment. \n What you'll do \n Set an AI-first quality strategy \n \n Define and run OfferUp's quality strategy across Web, iOS, Android, Admin, and backend services \n Move quality \"left\": embed testing into development through AI-generated tests, AI code review, and contract and unit coverage \n Decide where AI belongs in testing (test generation, triage, flaky-test detection, exploratory testing, visual regression) and where human judgment stays essential \n \n Build quality into the pipeline \n \n Own test automation frameworks, CI/CD quality gates, and test environments with Cloud Engineering \n Use AI agents to generate, maintain, and self-heal test suites, and cut manual regression time \n Drive smarter release practices: risk-based testing, feature flags, canary releases, and fast rollback \n Own release management across web, iOS, Android, and backend: release cadence, go/no-go decisions, app store submissions, hotfix process, post-release health monit",
+    "posted": "Fri, 04 Dec 2026 18:32:43 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:38:15.426506+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/legion-consultant": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/legion-consultant",
+    "source": "WeWorkRemotely",
+    "title": "Legion: Consultant",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/legion-consultant",
+    "description": "Headquarters:  Remote, United States\n \n\n As a Consultant you will place the customer at the center of everything we do, making their journey simple, valuable, and delightful. This is an individual contributor role that is focused on helping the customer implement well designed workforce management solutions that streamline operational efficiency. During implementation, you will be configuring, testing, delivering the system and supporting customer training. \n Role & Responsibilities:\u00a0 \n \n Ensure a smooth implementation and adoption of the Legion platform, providing a seamless journey and business results that drive customer success \n Facilitate thorough discovery and data gathering sessions with customers\u00a0 \n Work with the Sr. Consultants and Solution Architects to build a Solution Blueprint based on the data gathering for best possible design \n Define, manage, and deliver on customer expectations throughout the implementation process \n Configure Legion products according to the solution blueprint, updating design documents as-needed \n Thoroughly test configured system via both unit testing and end to end system testing prior to delivering \n \n Customer Centric Consulting \n \n Provide configuration reviews and configuration knowledge transfers to customer \n Deliver live customer training for areas such as train the trainer for administrators and store managers\u00a0 \n Advocate customer needs within Legion to ensure the product continues to improve on behalf of your customer \n Assist customers with software testing along with roll out activities such as data loads and system initialization\u00a0 \n Develops long lasting relationships \n Actively set and manage expectations \n Continually acquires knowledge about our customers and solutions to grow adoption \n With occasional guidance, communicates well in demanding situations internally and externally to all levels of individuals in ways that support troubleshooting and problem solving\u00a0 \n Be familiar with compliance and labor laws an",
+    "posted": "Fri, 04 Dec 2026 18:32:20 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:39:02.877308+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/celonis-lead-project-manager-public-sector": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/celonis-lead-project-manager-public-sector",
+    "source": "WeWorkRemotely",
+    "title": "Celonis: Lead Project Manager - Public Sector",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/celonis-lead-project-manager-public-sector",
+    "description": "Headquarters:  Remote, US, Washington DC\n \n\n Celonis is the trusted platform to industrialize Enterprise AI. At our core is the Celonis Context Model \u2014 which combines process data, business knowledge, and intelligence into a living digital twin of the enterprise that AI can actually understand, turning AI's operational blind spots into operational clarity. World's leading companies trust Celonis and its global ecosystem of partners to make their AI agents, people, systems, and processes work together, achieving transformational outcomes. We believe there's a massive opportunity to unlock global productivity and sustainability by giving AI the context to understand how every business process really works. Join our mission to make processes work for people, companies, and the planet. \n The Team \n Celonis Services is the delivery engine of our Celonis Customer Organization, responsible for turning the Celonis platform into measurable, business-critical outcomes for our customers. In the AI era, our role has elevated: as AI agents like our own Apollo take on more of the technical build, our people focus on the work that drives real impact\u2014understanding our customers' business-critical problems, designing the solutions that solve them, and quantifying the value delivered.\u00a0 \n Our Deployment Engineers and Deployment Architects pair deep domain and industry expertise with serious platform mastery and AI-augmented delivery, directing agentic systems while owning the judgment, architecture, and customer relationships that AI cannot replace. We deliver faster and smarter than ever, and we own the outcome: solution go-live, solution adoption, initial value realization support and the long-term success of our customers. \n The Role: As a  Lead Project Manager , you will support end-to-end implementations of Celonis\u2019 technology across our largest and most strategic customers. You will articulate Celonis\u2019 product positioning to customers and collaborate with Sales, Partners and Val",
+    "posted": "Fri, 04 Dec 2026 18:32:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:40:33.012562+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Climavision: Data Platform Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer",
+    "description": "Headquarters:  United States\n \n\n Data Platform Engineer   Remote | United States   About Climavision   At Climavision, we\u2019re rebuilding climate technology from the ground up and changing the way we see weather. We merge the power of a proprietary, high-resolution weather radar network with advanced weather prediction modeling and decades of industry expertise to reduce existing coverage gaps and drastically improve forecasting ability. Our revolutionary new approach to climate technology weather solutions is poised to help reduce the economic risks of climate change on companies, governments, and societies alike. We are backed by The Rise Fund, the world\u2019s largest global impact platform committed to achieving measurable, positive social and environmental outcomes alongside competitive financial returns. Climavision is headquartered in Louisville, KY, with research and development operations in Raleigh, NC.   The Work   Climavision\u2019s Data Platforms team builds the systems that deliver our weather data to customers and to the teams across the company who rely on it.   We are hiring a Data Platform Engineer to build and improve that platform. You will own features from start to finish, work alongside experienced engineers, and grow your skills on data and API systems that support real customers and real weather events.   Responsibilities   Develop and maintain backend services, APIs, and data platform components in C# / .NET and Python.   Build and maintain Data Lakes using EQ Parquet with Delta or Iceberg   Design and implement data models optimized for the storage, processing, and retrieval of time series data.   Build and maintain the services that ingest, transform, store, and serve weather data, including radar data, station observations, model output, and derived products, through Aries.   Store data with point-in-time correctness: record when each forecast, observation and data revision became available, so backtests and historical queries return only what was k",
+    "posted": "Fri, 04 Dec 2026 16:20:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:41:23.201745+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Localize: Senior Full Stack Product Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/localize-senior-full-stack-product-engineer",
+    "description": "Headquarters:  United States\n \n\n Localize  is seeking an energetic, growth-minded  Senior Full Stack Product Engineer  to join our US-based remote team. As a Senior Full Stack Product Engineer at Localize, you'll build what our customers and our business need. You'll measure your work by its effect on customers, revenue and the product, not by how interesting the technical solution is. That means starting with the problem, choosing the simplest approach that solves it well, and avoiding over-engineering or changes that don't clearly benefit customers or the business. When you push for a refactor or a new pattern, you can explain what it does for customers or for the team's ability to deliver. Day to day, you'll ship features across our core products. That includes the Localize Dashboard, a React single-page app customers use to manage their localization, and the Node.js/TypeScript services behind it, including our Public REST API. It also includes the Localize Library (SDK), a lightweight JavaScript snippet installed on customer websites that collects phrases and translates the page in place. As a key member of our remote engineering team, you'll lead high-impact product work from start to finish. We're looking for a strong full-stack engineer who works well in a small team and wants a direct impact on the customer experience. You won't own infrastructure, but you'll understand how your code is built, deployed and observed in production, and you'll work closely with our Platform Engineer on anything that touches the platform. Responsibilities Build and maintain features across all Localize products: the Dashboard, the Localize Library (SDK), the On-Page Editor, and supporting internal tools. Develop and maintain the backend services and APIs that power these products: the Dashboard API, the Library and translation-delivery APIs, the email service, and the Public REST API. Build and maintain background jobs and queue-driven workflows (BullMQ), including moving older ",
+    "posted": "Fri, 04 Dec 2026 15:40:05 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:42:53.296008+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+    "source": "WeWorkRemotely",
+    "title": "Lemon.io: Senior .NET Developer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-net-developer",
+    "description": "Headquarters:  New York, NY\n     URL:   https://lemon.io \n \n\n Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We\u2019ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n New roles for Senior .NET Developers come in all the time, and several are open right now. \n Two ways to work with clients \n \n Contract:  most roles are contract-based. You join the client\u2019s team and work as part of it. \n Direct hire:  some clients hire engineers full-time, and we support you through the process. \n \n Because companies trust our vetting, applying through  Lemon.io  is often a shortcut. You get to the client faster than going through their full hiring process on your own. \n What you get \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team\u2019s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n Who we\u2019re looking for \n Senior React & .NET Developers with: \n \n 3+ years of commercial experience with React.js \n 3+ years of commercial experience with .NET \n Experience with TypeScript is required \n \n Senior Vue.js & .NET Developers with: \n \n Relevant commercial experience that meets one of the following combinations: 5+ years of commercial experience with .NET & 3+ years with Vue.js 3+ years of commercial experience with .NET & 5+ years with Vue.js \n Experience with TypeScript is required \n \n Senior Angular & .NET Developers with: \n \n Relevant commercial experience that meets one of the following combinations: 5+ years of commercial experience with .NET & 3+ years with Angular 3+ years of comm",
+    "posted": "Fri, 04 Dec 2026 12:49:47 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:43:45.071162+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer",
+    "source": "WeWorkRemotely",
+    "title": "ClickHouse: Langfuse - Product Designer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-langfuse-product-designer",
+    "description": "Headquarters:  Germany\n \n\n Why Design at Langfuse Your work will shape how engineers build with AI. Langfuse is often the primary interface engineers use to debug, evaluate, and improve their LLM applications. The designs you ship will be used for hours each day by thousands of developers and non-developers. They'll tell you about it in GitHub issues, on X, and in our community Slack channels. Everything we build is open source (MIT-licensed) and immediately visible. The design challenges here are genuinely hard. You're designing for technical users and business users alike who care about information density, speed, and precision. Traces contain dozens of nested LLM calls with massive prompts and completions. Users need to set up evaluators, manage prompt versions, configure integrations, and build monitoring dashboards before they even start analyzing results. You need to make both the setup and the daily use feel intuitive and easy. You will also have direct exposure to how cutting-edge LLM applications are built. Deeply understanding the problems our users solve will make you a better designer and along the way makes you an expert on LLM engineering yourself. You will grow at Langfuse by Owning our product design end-to-end.  You'll be the first dedicated designer at Langfuse. Today, our engineers design as they build, which has gotten us far, but we need someone who can elevate the entire experience. You'll own the design system, and visual language across the product. You'll set the standard for how Langfuse looks and feels. Making data-dense interfaces intuitive.  Langfuse surfaces traces, scores, costs, latencies, token counts, prompt versions, and evaluation results. You'll figure out how to present complex, nested data in ways that help engineers find what they need fast. Simplifying complex workflows.  Our users run evaluations across datasets, compare experiment results, manage prompt versions, and set up monitoring. You'll map these workflows, identify f",
+    "posted": "Fri, 04 Dec 2026 10:20:23 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:44:35.715217+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem",
+    "source": "WeWorkRemotely",
+    "title": "ClickHouse: Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-software-engineer-data-warehousing-transformation-ecosystem",
+    "description": "Headquarters:  New York\n \n\n About the team The Connectors team is the bridge between ClickHouse and the broader data ecosystem. We build and maintain the integrations that make ClickHouse accessible to millions of developers, data practitioners and AI agents worldwide: data visualization plugins (Tableau, Power BI, Superset, Metabase), connectors for data frameworks (Apache Spark, Flink, Kafka Connect, Beam, Fivetran), transformation and orchestration tooling (dbt, Airflow, Dagster), and AI tooling. Our work directly shapes how companies process massive datasets: real-time analytics platforms ingesting millions of events per second, observability systems monitoring global infrastructure, and the data warehouses and AI-powered applications redefining how teams work with data. We collaborate closely with the open-source community, internal teams, and enterprise users to ensure ClickHouse integrations set the standard for performance, reliability, and developer experience. About the role As a Senior Software Engineer focused on the data warehousing ecosystem, you will own how ClickHouse plugs into the modern analytics-engineering toolchain. This role sits at the intersection of high-performance database engineering, developer experience, and production operations. You will build the integrations that let data teams use ClickHouse as the warehouse behind the tools they already run, and you will own how those integrations are deployed and operated at scale. You will drive architecture, performance, and feature direction across four areas: Transformation:  dbt, across both the Python-based v1 adapter and the Rust-based v2 (Fusion) engine; SQLMesh Semantic layer:  dbt Semantic Layer / MetricFlow, Cube, Apache Ossie (formerly Open Semantic Interchange) Schema and metadata management:  schema evolution, model contracts, migration tooling, catalog integration Orchestration:  Apache Airflow, Dagster, Prefect, Temporal, and how transformation jobs run inside them (Astronomer Co",
+    "posted": "Fri, 04 Dec 2026 10:00:05 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:45:24.999997+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform",
+    "source": "WeWorkRemotely",
+    "title": "ClickHouse: Sr. Software Engineer - Control Plane Platform",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-sr-software-engineer-control-plane-platform",
+    "description": "Headquarters:  United States\n \n\n About the team The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability. About the role We\u2019re looking for a platform software engineer that will work on developing the shared services and core of the platform. This is a high-impact, technical role at the center of our Cloud product, combining technical direction, scalability mindset, and operational ownership while maintaining the reliability customers expect. You\u2019ll work hand-in-hand with Product, Infrastructure, Security, and engineering teams across ClickHouse. This role goes beyond engineering. As part of the platform team, you\u2019ll help shape how new products and teams will integrate and deploy their applications in ClickHouse Cloud. What You'll Do Build and evolve the core platform surface: shared platform services (event bus, notifications, feature flags, websockets, audit records, Customer Data Platform), internal tools, CI and testing, local developer experience, and the software factory. Build the Customer Data Platform that captures customer events from our web applications and APIs, and make that data reliably available to the teams and systems that depend on it. Own the integration points that let teams host and ship their code in our monorepo, so each team can own and deploy its product without rebuilding common plumbing. Treat integrating teams as your customers, and measure success by their delivery velocity and their adoption of the platform. Raise the bar on architecture and design through thoughtful",
+    "posted": "Fri, 04 Dec 2026 09:40:04 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:46:55.097206+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote",
+    "source": "WeWorkRemotely",
+    "title": "Reflect Health: Lead IT Systems Engineer - REMOTE",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/reflect-health-lead-it-systems-engineer-remote",
+    "description": "Headquarters:  Cincinnati, Ohio, United States\n     URL:   https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b6ae5f81-e403-49c5-8081-34d3dad5e298 \n \n\n Reflect Health  is the evolution of S&S Health, a trusted independent third-party administrator founded in 1994 to meet the growing need for access, simplified connectivity, and benefits administration. Headquartered in Mason, OH, we have built a reputation based on innovation, service excellence, and a deep understanding of how to drive better outcomes at lower cost. Over the years, we grew into a national presence serving employers, TPAs, health systems, and benefit consultants across all 50 states. We developed proprietary claims technology, expanded our offerings to include level-funded and fully funded programs, and delivered tangible savings and enhanced experiences for millions of members. We are seeking a  Lead IT Systems Engineer  to identify opportunities, architect and develop original solutions, integrate enterprise technologies, and solve complex technical challenges. Beyond administering existing platforms, this individual will take ownership of critical technology systems, establish engineering standards, and drive innovative solutions that improve operational efficiency, strengthen security, and enhance the employee experience. Responsibilities Engineering & Ownership:  Take ownership of key systems and platforms, driving their design, implementation, optimization, and ongoing improvement. Evaluate existing technologies, identify opportunities for improvement, and develop scalable solutions that support business needs and organizational growth. Identity & Access Management:  Design, implement, and manage automated identity lifecycle processes, including user provisioning, role changes, and deprovisioning across cloud and business applications. Develop role-based access controls, automate approval processes, enforce least-privilege access, and support periodic access revie",
+    "posted": "Fri, 04 Dec 2026 09:00:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:46:57.891383+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer",
+    "source": "WeWorkRemotely",
+    "title": "MANTECH: Principal Cyber Security Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mantech-principal-cyber-security-engineer",
+    "description": "Headquarters:  Chantilly, Virginia, United States\n     URL:   https://www.MANTECH.com \n \n\n\n                                                                    \n     \n         \n             \n                                    \n                \n                Description & Requirements\n             \n\n                     \n\n             \n\n                    \n                     \n                         \n                                                                                                 \n                                        \n                                         \n                                                                                             \nUnlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced solutions to government intelligence agencies. Since 1968, we\u2019ve been solving the toughest challenges with groundbreaking tech. Explore thrilling projects in Digital Transformation, Cybersecurity, IT, Data Analytics and Software Development. Elevate your career and make a difference. Your adventure begins now\u2014unleash your potential with MANTECH! \n \n \n                                                                                     \n                                     \n                                                                                                                                 \n                                        \n                                         \n                                                                                             MANTECH  seeks a motivated, career and customer-oriented  Principal Cyber Security Engineer  to join our team in  Chantilly, VA . The Principal Cyber Security Engineer will leverage their strong technical background and knowledge to support enterprise cybersecurity operations, engineering, and system administration across mission-critical networks. Responsibilities include but are not limited to: Coordi",
+    "posted": "Fri, 04 Dec 2026 08:40:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:47:48.427122+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst",
+    "source": "WeWorkRemotely",
+    "title": "Shadow Objects: Enterprise Tier 2 Service Ops & Data Analyst",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/shadow-objects-enterprise-tier-2-service-ops-data-analyst",
+    "description": "Headquarters:  \n     URL:   https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=933e9bf8-7451-4e68-ab70-c2e8647fcda5 \n \n\n Enterprise Tier 2 Service Operations & Data Analyst \u2013\u00a0 Multiple Experience Levels Junior, Journeyman, and Senior Employment Type:  Full Time Work Location:  Remote Clearance Requirement:  Active DoD SECRET Clearance Customer:  Department of the Navy Salary Range: \u00a0Junior: $50,000\u2013$90,000 annually \u00a0Journeyman: $90,000\u2013$140,000 annually \u00a0Senior: $140,000\u2013$190,000 annually Travel:  Occasional travel may be required Placement within each salary range is based on job-related experience, skills, and functional or technical specialization. Position Summary ShadowObjects LLC is seeking  Enterprise Tier 2 Service Operations & Data Analysts  at the Junior, Journeyman, and Senior levels to support a Department of the Navy (DON) enterprise procurement and eBusiness support capability. This role sits at the intersection of service delivery, data analysis, and continuous improvement across the DON procurement and eBusiness ecosystem. The analyst will help the Tier 2 team understand what users are experiencing, where demand is coming from, which issues are recurring, how effectively cases are being resolved, and where systemic changes can reduce future support requirements. The position will work across interconnected procurement processes, data, and systems, including, as applicable,  ePS, AMS, Navy ERP, PIEE, SAM.gov, NECO, and other current or emerging DON and DoD procurement platforms and interfaces . Junior:  The successful candidate will demonstrate strong analytical aptitude, attention to detail, intellectual curiosity, and a willingness to develop an understanding of enterprise procurement systems and service operations. Working under the guidance of experienced analysts and subject matter experts, the candidate will help translate operational data into meaningful insights and actionable recommendations. Journeyman:  The suc",
+    "posted": "Fri, 04 Dec 2026 08:20:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-04T20:48:33.585273+00:00"
   }
 }
