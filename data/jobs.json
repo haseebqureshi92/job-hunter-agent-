@@ -19338,5 +19338,165 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-06T06:53:32.480472+00:00"
+  },
+  "remoteok-1138619": {
+    "id": "remoteok-1138619",
+    "source": "RemoteOK",
+    "title": "Senior Back-End Java Engineer (CX domain)",
+    "company": "Miratech",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+    "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven organization, and our culture of Relentless Performance has enabled over 99% of Miratech's engagements to succeed by meeting or exceeding our scope, schedule, and/or budget objectives since our inception in 1989. \nMiratech has coverage across \u00c2\u00a05 continents and operates in over 25 countries around the world. Miratech retains nearly 1000 full-time professionals, and our annual growth rate exceeds 25%.\u00c2\u00a0 Job Description We are looking for a  Senior Full-Stack Java Engineer  to help build a modern, AI-native contact-center platform for a global financial services client. You'll be part of a core engineering team that is moving routing, IVR workflows and contact-center logic out of vendor platforms and into custom-built services.\u00c2\u00a0 You will build backend services with Java and Spring Boot and user interfaces with React. We are looking for an engineer first: someone who writes and designs real code, not someone who mainly configures platforms. Experience with contact-center routing or telephony is a strong advantage. We can teach the rest of the domain to a strong developer. Responsibilities: Design and build contact-center services in Java and Spring Boot, following SOLID principles, sound design patterns and a modular architecture. Develop and extend the routing engine, including interaction distribution logic and the move toward multi-region resiliency. Build components for the IVR workflow designer and workflow execution engine. Implement integrations with the voice and telephony layer ",
+    "posted": "2026-12-05T12:20:04+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:11:55.013202+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance",
+    "source": "WeWorkRemotely",
+    "title": "Upstart: Senior Manager, Whole Loan Trading & First-Line Model Governance",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-manager-whole-loan-trading-first-line-model-governance?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States | Remote\n \n\n About Upstart \n At Upstart, we\u2019re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. \n As the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that\u2019s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress. \n We\u2019re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn\u2019t mean distant. We\u2019re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you\u2019ll have the support to work in the way that works best for you. \n If you\u2019re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we\u2019d love to hear from you. The Team \n Upstart\u2019s Secured Lending organization is building the first-line risk and control infrastructure that will support the next stage of growth across home equity line of credit, auto direct, and auto indirect dealer products. The team helps ensure secured lending products operate with clear governance, durable controls, high-quality execution, and readiness for bank partner and reg",
+    "posted": "Sun, 06 Dec 2026 18:35:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:13:25.136776+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/anthropic-research-operations-external-artifacts": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/anthropic-research-operations-external-artifacts",
+    "source": "WeWorkRemotely",
+    "title": "Anthropic: Research Operations, External Artifacts",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-research-operations-external-artifacts?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote-Friendly, United States\n \n\n About Anthropic \n Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role \n Every time Anthropic releases a model, we publish a system card: a long-form technical document that describes the model's capabilities, safety properties, evaluation results, and the reasoning behind our deployment decisions. System cards are some of the most consequential and widely read documents we produce, and they are one way we hold ourselves publicly accountable for the safety claims we make. \n We're hiring a Research Operations Specialist to help own system card production. You'll work embedded with research and safety teams through each launch, coordinating contributions from dozens of researchers, holding the schedule and the open-threads list, and making sure the document ships on time as a single, accurate, internally consistent whole. Along the way you'll do real editorial work: turning results and researcher notes into clear, honest prose and pushing back when an explanation doesn't hold together. \n System cards sit within a wider family of external safety artifacts, including risk reports and Responsible Scaling Policy (RSP) updates. Part of this role is keeping the system card consistent with those documents so that Anthropic's public safety story reads as one coherent account rather than several. \n This role sits in Research Operations and works closely with Alignment, Safeguards, Frontier Red Team, and capabilities research. The core of the job is part project management, part translation: keeping a complex, many-author, hard-deadline document on track while making frontier safety research legible to researchers, policymakers, journalists, and the ",
+    "posted": "Sun, 06 Dec 2026 18:32:09 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:14:14.151197+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react",
+    "source": "WeWorkRemotely",
+    "title": "Veriforce: Software Developer (.NETCore and React)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote, UK\n \n\n Veriforce is the fastest-growing SaaS-technology and services company in the global supply chain risk management market. We help industry-leading companies create and maintain operating cultures and work environments that optimize safety, promote sustainability, and foster collaboration across a broad spectrum of internal and external stakeholders. What separates Veriforce from the rest is our people. We hire growth-minded individuals that team well and continuously look for new, better ways of solving business challenges. If this sounds compelling, keep reading. The Role You'll Play Veriforce is looking for an experienced full stack developer to help design and build applications for our SaaS platform. You'll join a growing team of talented front-end, back-end and DevOps engineers and help expand our software-as-a-service offerings. This is a primarily remote role. You'll come to our London office once a month to meet the team in person, take part in planning and collaboration sessions, and build strong working relationships with colleagues across the business. What that means day-to-day: \u2022 Participate as a key member of a small, collaborative full-stack engineering team. \u2022 Develop, maintain, and enhance applications using C# (.NET Core and .NET Framework). \u2022 Design, develop, optimize, and support relational databases, including SQL Server, PostgreSQL, MySQL, and Azure SQL Database, ensuring scalability, performance, and reliability. \u2022 Collaborate with the team to build and enhance microservices and RESTful APIs using C# and .NET Core, and user interfaces using React, Redux, TypeScript, and/or React Native. \u2022 Utilize AI-assisted development tools, such as Microsoft Copilot and similar technologies, to improve development efficiency and code quality. \u2022 Work within a Docker-based containerized environment. \u2022 Embrace agile principles of transparency, collaboration, continuous improvement, and rapid iteration. \u2022 Break complex features into",
+    "posted": "Sun, 06 Dec 2026 14:20:05 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:15:13.591107+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/franklin-electric-technical-support-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/franklin-electric-technical-support-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Franklin Electric: Technical Support Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/franklin-electric-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US - Remote\n \n\n Join Franklin Electric on our mission to empower communities with sustainable water management solutions, where your expertise will play a vital role in shaping a better future for generations to come. The  Technical Support Engineer  is responsible for delivering advanced, second-tier technical support and product expertise to both internal and external customers. This role serves as a trusted advisor, diagnosing complex issues and recommending effective, customer-centric solutions. In addition, the Technical Support Engineer identifies opportunities to enhance the customer experience by thoughtfully introducing relevant products and services.  Candidates must be located in and work primarily within the PST or MST time zones. Franklin Electric is a diverse team of innovators making a positive global impact since 1944. We offer innovative water solutions, ensuring access, treatment, and efficient management of this vital resource. Our commitment to excellence is reflected in our innovative products, industry leading quality products, exceptional customer service, employee development, and passion for social responsibility.\u00a0 Join us to create a better future while growing professionally in a supportive environment! MOVE FORWARD WITH US What you will be doing: Advanced Troubleshooting:  Providing second-tier technical support via phone, email, and onsite visits to resolve complex product issues. Client Training:  Conducting onsite and web-based seminars to teach customers how to implement and use products correctly. Sales Integration:  Identifying opportunities for additional sales and service growth while interacting with clients. Case Management:  Tracking open customer issues, communicating status updates, and following up to ensure successful resolutions. Knowledge Development:  Creating technical bulletins, reviewing manuals, and assisting with new software deployment and training. Who we want: If you are a self-motivated and collab",
+    "posted": "Sun, 06 Dec 2026 14:00:12 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:16:01.617929+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Intermedia: Forward Deployed Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n \n\n About the Role Intermedia is looking for a Forward Deployed Engineer (FDE) to join our AI FDE team and help accelerate the adoption and business impact of AI across the organization. In this role, you will work directly with business and technical teams to identify high-value opportunities for AI, rapidly prototype solutions, and help move successful concepts into production. You will operate at the intersection of business problems, AI technology, software engineering, and process transformation\u2014turning ambiguous needs into practical solutions that deliver measurable value. Unlike a traditional software engineering role, you will spend significant time embedded with stakeholders, understanding workflows and business challenges before determining how technology should solve them. You will combine technical skills with strong business judgment, moving quickly from discovery and experimentation to working prototypes and scalable solutions. You will collaborate closely with AI Engineers, Data Scientists, Product, Security, Legal, IT, and operational leaders to ensure AI solutions are useful, scalable, secure, and aligned with Intermedia's standards for responsible AI. What you will be doing: Partner directly with business teams to understand workflows, pain points, and opportunities where AI can improve productivity, customer experience, decision-making, or operational effectiveness. Translate ambiguous business problems into clearly defined AI use cases, technical requirements, and executable solutions. Rapidly prototype and develop AI-powered applications, workflows, integrations, and automations. Build solutions using large language models (LLMs), APIs, prompt engineering, workflow automation, and lightweight software development. Develop working prototypes using technologies such as Python, JavaScript, PowerShell, APIs, ChatGPT, and automation platforms. Integrate AI capabilities with existing enterprise applications, data sources, ",
+    "posted": "Sun, 06 Dec 2026 13:40:04 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:16:52.979006+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer",
+    "source": "WeWorkRemotely",
+    "title": "Intermedia: Senior Fullstack Software Developer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Portugal\n \n\n About the Role \u00a0 Intermedia is looking for a talented  Fullstack Developer  to join our  DevEngineering  team. In this role you will deliver features end-to-end\u2014building backend services that compute and expose live operational metrics, and frontend experiences that visualize those metrics in real time for contact center supervisors and leaders. This is a great match if you are a motivated self-starter who\u2019s able to dig into complex code across the stack, collaborate closely with team members, and ship solutions that directly impact our business and its customers. While  primarily remote , this role requires occasional visits to the office in Coimbra or in Aveiro. We plan to open an office in Porto in the future. This approach gives team members the flexibility to work remotely while also coming together in the office for collaboration and teamwork. What You Will Be Doing: Develop high-quality code that is scalable, readable, and adheres to company standards.\u00a0 Build and evolve frontend dashboards and backend APIs/services that support live updates and near-real-time data. Analyze and improve the efficiency, scalability, and stability of existing systems.\u00a0 Collaborate with stakeholders to define system requirements, integrate business logic, and refine technical solutions.\u00a0 Troubleshoot, debug, and upgrade existing software.\u00a0 Document development processes, code changes and other technical information. What You Will Bring to the Role: Bachelor\u2019s Degree in Computer Science, or equivalent field and 7+ years of experience.\u00a0 Frontend experience with JavaScript/TypeScript technologies such as  NodeJS, Angular/AngularJS, React , etc.\u00a0 Backend experience with  .NET technologies , including  C#  and  ASP.NET / ASP.NET Core . Excellent communication, presentation and written skills.\u00a0 A working understanding of Agile and some of its frameworks such as Scrum/SaFE/LeSS. Passion for coaching those with less experience in areas of need and view that as ",
+    "posted": "Sun, 06 Dec 2026 13:20:05 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:17:40.089942+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/intermedia-senior-frontend-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/intermedia-senior-frontend-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Intermedia: Senior Frontend Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-frontend-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Portugal\n \n\n About Intermedia Are you looking for a company where YOUR VOICE is heard? Where can you MAKE A DIFFERENCE? Do you THRIVE in a FAST-PACED work environment? Do you wake every morning EXCITED to work with GREAT PEOPLE and create SUCCESS TOGETHER? Then Intermedia is the place for you. Intermedia has established itself as a leading provider of cloud communications and collaboration tech that allows companies to connect better. We have a strong track record of growth, profitability, and creating an environment where everyone matters. Everyone. While we are fast-paced and admittedly a bit intense, we promise that you won\u2019t be bored. You will find Intermedia is a place where you can indulge your passion for creating and supporting great cloud technology. What\u2019s more, we always look to promote from within and have many employees who have been with us 10, 15, and 20+ years! Culture at Intermedia is built on teamwork and transparency. We hold each other accountable and always have each other\u2019s back! While  primarily remote , this role requires occasional visits to the office in Coimbra or in Aveiro. We plan to open an office in Porto in the future. This approach gives team members the flexibility to work remotely while also coming together in the office for collaboration and teamwork. Are you ready to make your mark? \u00a0 About the Role \u00a0 In this role, you will solve challenging frontend engineering problems involving real-time conversations, dynamic interactions and embedded experiences.\u00a0 As a senior technical contributor, you will influence frontend architecture and technical direction, lead complex initiatives from design through production, and help establish engineering standards and patterns that can scale across Intermedia's digital channels. What You Will Be Doing \u2022 Design, develop, test, and maintain high-quality web applications and frontend capabilities that power interactions. \u2022 Develop reusable web components and frontend capabilities that",
+    "posted": "Sun, 06 Dec 2026 13:00:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:17:49.170255+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Portnox: Onboarding Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/portnox-onboarding-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Texas - Remote\n \n\n You were going to look at it for five minutes. Now you have a test environment, a packet capture, and an unreasonable amount of interest in why it works on one laptop but not the other.\u00a0 Portnox is hiring an  Onboarding Engineer  to lead customer deployments of our cloud-native network access control solutions. You\u2019ll learn the product deeply, understand each customer\u2019s environment, and take implementations from the post-sales handoff through production, administrator training, and transition to ongoing support.\u00a0 You\u2019ll work across networking, identity, and endpoint management, and help turn what you learn into better deployment practices.\u00a0 Key Responsibilities Discovery and planning:  Understand the customer\u2019s environment, confirm scope and prerequisites, and build a plan with owners, milestones, and acceptance criteria. Some customers arrive without a completed POC; establish what still needs validation.\u00a0 Customer leadership:  Lead technical working sessions, explain recommendations, and address blockers, scope changes, and unrealistic expectations early.\u00a0 Implementation:  Guide wired and wireless deployments involving 802.1X, RADIUS, certificates, identity integrations, device compliance, and access policies.\u00a0 Troubleshooting:  Use logs, packet captures, and controlled testing to isolate problems. \u201cNothing changed\u201d is useful context. You\u2019ll still check.\u00a0 Production rollout:  Plan pilots, phased deployment, validation, and rollback procedures with customer teams.\u00a0 Escalation and follow-through:  Bring Support, Engineering, and Product into issues with clear evidence. Keep customer communication and next steps owned.\u00a0 Training and transition:  Train administrators, document the deployed configuration, confirm agreed outcomes, and complete the handoff with outstanding work and receiving owners clearly recorded.\u00a0 Skills, Knowledge, and Expertise Technical foundation:  Strong understanding of TCP/IP, DNS, DHCP, VLANs, routing, switchi",
+    "posted": "Sun, 06 Dec 2026 12:40:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:18:20.988588+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nbcuniversal-staff-procedural-technical-artist": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nbcuniversal-staff-procedural-technical-artist",
+    "source": "WeWorkRemotely",
+    "title": "NBCUniversal: Staff Procedural Technical Artist",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nbcuniversal-staff-procedural-technical-artist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  New York, New York, United States\n     URL:   http://www.NBCUniversal.com \n \n\n Company Description NBCUniversal is one of the world's leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experiences. We own and operate leading entertainment and news brands, including NBC, NBC News, NBC Sports, Telemundo, NBC Local Stations, Bravo, and Peacock, our premium ad-supported streaming service. We produce and distribute premier filmed entertainment and programming through our powerhouse film and television studios, including Universal Pictures, DreamWorks Animation, and Focus Features, and the four global television studios under the Universal Studio Group banner, and operate industry-leading theme parks and experiences around the world through Universal Destinations & Experiences, including Universal Orlando Resort, home to Universal Epic Universe, and Universal Studios Hollywood. NBCUniversal is a subsidiary of Comcast Corporation. Visit www.nbcuniversal.com for more information. Our impact is rooted in improving the communities where our employees, customers, and audiences live and work. We have a rich tradition of giving back and ensuring our employees have the opportunity to serve their communities. We champion an inclusive culture and strive to attract and develop a talented workforce to create and deliver a wide range of content reflecting our world. Job Description In this role, you will take procedurally generated 3D environments and objects built from real-world data and bring them to life inside Unreal Engine. Instead of working from scratch, you will be building the materials, shaders, and Blueprint-driven systems that make the procedurally generated assets look realistic, optimized for performance on a variety of modern gaming hardware platforms, and production-ready",
+    "posted": "Sun, 06 Dec 2026 07:16:34 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-06T20:19:19.428432+00:00"
   }
 }
