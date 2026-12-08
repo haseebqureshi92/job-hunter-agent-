@@ -19879,5 +19879,245 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-08T01:52:03.146068+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/sgs-bids-and-proposals-specialist": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/sgs-bids-and-proposals-specialist",
+    "source": "WeWorkRemotely",
+    "title": "SGS: Bids and Proposals Specialist",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/sgs-bids-and-proposals-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  UK Field Based, , United Kingdom\n \n\n Company Description We are SGS \u2013 the world's leading testing,\u00a0inspection\u00a0and certification company. We are recognized as the global benchmark for sustainability,\u00a0quality\u00a0and integrity. Our\u00a099,600 employees\u00a0operate\u00a0a network of 2,600 offices and laboratories, working together to enable a better,\u00a0safer\u00a0and more interconnected world. Our brand promise \u2013 when you need to be sure \u2013 underscores our commitment to trust, integrity and reliability.\u00a0 Role:  Bids and Proposals Specialist Job Type:  Permanent Location:  UK Field based Hours:  37.5 Salary:  From \u00a342,000 plus benefits Job Description We are looking for an experienced and commercially minded  Bids and Proposals Specialist  to join our Commercial team at SGS. This is an exciting opportunity to take ownership of complex bids and proposals, supporting business growth across a diverse range of technical services. You'll manage the entire bidding process, from initial opportunity assessment through to final submission, creating compelling, client-focused proposals that help SGS secure new business and retain existing contracts. Working closely with technical experts, commercial teams and senior stakeholders, you'll play a key role in developing competitive proposals for both public and private sector clients. If you're passionate about persuasive writing, enjoy managing complex projects and thrive in a fast-paced commercial environment, we'd love to hear from you! What You'll Be Doing Managing end-to-end bids and proposals, from opportunity assessment and planning through to final submission. Writing compelling, technically accurate proposals, method statements and tender responses tailored to client requirements. Coordinating technical, commercial and operational stakeholders to gather information and develop competitive submissions. Developing bid strategies, win themes and value propositions to strengthen SGS's competitive positioning. Ensuring submissions meet cli",
+    "posted": "Tue, 08 Dec 2026 16:20:11 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T17:58:07.246228+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area",
+    "source": "WeWorkRemotely",
+    "title": "&Open: Enterprise Account Manager - Remote US - San Francisco Bay/New York Area",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/open-enterprise-account-manager-remote-us-san-francisco-bay-new-york-area?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote US\n \n\n About &Open We're the global gifting platform for companies that care. Our \u00a0 platform \u00a0sources and sends gifts globally at scale, while our team supports with taste, thought and attention to detail. From creative and sourcing, to logistics + fulfilment, buying and sending - the &Open platform and integrations takes care of it all.\u00a0 As a B Corp, we're all about less but better gifting. At the end of the day, it's not how much you send, it's how you make people feel that matters. Our customers include OpenAI, HubSpot, Stripe, Notion, Canva, Clay and many more. About the team &Open\u2019s Account Management team is growing. We work closely with clients every step of the way. From platform onboarding, expansion & renewals (and all the little details in between), we ensure that desired goals are achieved and clients are happy. What we love most: creating strong relationships that lead to lasting partnerships. This is only made possible through constant collaboration and communication across all &Open teams. About the role We\u2019re seeking an experienced Enterprise Account Manager in either the \u00a0San Francisco Bay or New York Metropolitan area \u00a0to represent &Open to our clients. &Open is a B2B platform that helps global brands build connections with their communities, and we\u2019re looking for a commercial thinker and a passionate, helpful and charismatic communicator to fuel our revenue growth and success. This role requires strong collaboration skills in constructive client engagement and a passion for working with internal partners to achieve designated objectives. The ideal candidate must excel at confident communication, have excellent sales experience and be a star at developing and maintaining client relationships. The role may also require some flexible working hours to support clients in different timezones.\u00a0 What you'll do? Manage client accounts Be the primary POC. Act as the main point of contact for enterprise clients. Continuously seek opport",
+    "posted": "Tue, 08 Dec 2026 12:20:19 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T17:58:41.173062+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai",
+    "source": "WeWorkRemotely",
+    "title": "Seeq: Senior Backend Software Engineer - AI",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/seeq-senior-backend-software-engineer-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n \n\n Seeq builds advanced analytics software for customers in process manufacturing industries such as pharmaceuticals, mining, renewables, and energy \u2014 organizations with massive amounts of time-series and event data from industrial operations. We are a fully remote company that has operated this way from the start, using tools like Zoom, Slack, and our homegrown Qube virtual office to collaborate as if we were in the same building. Our teams iterate using agile practices and care deeply about clear communication, shared learning, and delivering software that exceeds customer expectations. Role Overview The Senior Backend Software Engineer - AI is a hands-on engineer who helps design, build, and scale the backend platforms and AI systems supporting Seeq\u2019s intelligent applications. You will work on complex technical challenges involving production AI systems, agentic workflows, distributed systems, and backend platforms and agentic systems, helping establish the shared infrastructure, services, APIs, and engineering patterns that allow AI-enabled capabilities to operate reliably and safely at scale across Seeq. This is a deeply hands-on role. You will combine experience building AI systems with strong backend and distributed systems expertise, and continued involvement in designing, coding, debugging, and shipping production software. A Senior Software Engineer at Seeq is a highly independent and productive engineer who owns complex work, contributes to technical decisions, and begins taking on broader leadership and mentorship responsibilities. Primarily operates within their team while collaborating effectively with other teams. Key Responsibilities Design and build backend and AI platform capabilities:  Contribute to architecture, patterns, and technical approaches for scalable systems supporting AI and agentic applications. Deliver high-impact AI and platform initiatives:  Own complex, ambiguous projects from concept through productio",
+    "posted": "Tue, 08 Dec 2026 10:20:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T17:58:44.264826+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/miratech-genesys-cloud-architect": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/miratech-genesys-cloud-architect",
+    "source": "WeWorkRemotely",
+    "title": "Miratech: Genesys Cloud Architect",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/miratech-genesys-cloud-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  New York, NY, United States\n \n\n Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven\u00a0organization\u00a0and our culture of Relentless Performance has enabled over 99% of\u00a0Miratech's\u00a0engagements to succeed by meeting or exceeding our scope, schedule, and/or budget\u00a0objectives\u00a0since our\u00a0inception\u00a0in 1989.\u00a0 \nMiratech has coverage across 5 continents and\u00a0operates\u00a0in over 25 countries around the world. Miratech retains\u00a0nearly 1000\u00a0full-time professionals, and our annual growth rate exceeds 25%. Job Description We are looking for an experienced \u00a0Genesys Cloud Architect \u00a0to lead the design, architecture, and evolution of cloud-based contact center solutions. In this role, you will be responsible for defining the technical vision, designing scalable and resilient architectures, and ensuring alignment with business objectives and enterprise technology strategy. You will act as a key technical leader, working closely with business stakeholders, product owners, and cross-functional engineering teams to deliver integrated, future-ready customer experience solutions built on the Genesys Cloud CX platform. Responsibilities: Lead the end-to-end architecture and design of Genesys Cloud CX solutions Translate business requirements into scalable, secure, and high-performing technical designs Define and drive the technical roadmap for contact center and CX platforms Collaborate with enterprise architects and other technology teams to ensure seamless integration across systems Provide hands-on technical leadership across solution design, development,",
+    "posted": "Tue, 08 Dec 2026 10:00:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T17:58:45.237304+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical",
+    "source": "WeWorkRemotely",
+    "title": "ECP: Lead Software Engineer, Clinical",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/ecp-lead-software-engineer-clinical?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Chicago, Illinois, United States\n \n\n About ECP\u00a0 ECP is a market-leading SaaS solution that enables senior living communities to better care for their residents. ECP is used in over 8,000 communities. We're looking to further expand by increasing the number of customers that use our software and increasing the scope of how we serve our customers by developing and releasing new products.\u00a0 Senior living is deeply under-penetrated with software and ECP is one of the largest and fastest-growing software companies in the industry. We recently raised a growth round of equity to reinvest in our product, technology, and go-to-market. Our mission is to build world-class software that improves the quality of life for seniors and improves clinical, business, compliance, and operational performance for our customers.\u00a0 The Role\u00a0 The clinical product is ECP's flagship, and caregivers are in it every shift. When a nurse documents a medication administration or a care aide records an overnight observation, that's our software.\u00a0 You will report to the Senior Engineering Manager for Clinical, as the tech lead on a team of four engineers with a dedicated product manager. You will develop new features and make our application easier to use for our caregivers, enabling them to spend more time with the residents in their communities. You will also drive adoption of our AI-DLC within the team, coaching them on how to use our tooling and pipelines to rapidly deliver high quality software. The stack: React, Node, TypeScript on AWS, with domain-driven design and an event bus between the products. Data is SQL Server on a single-tenant database model, one per community.\u00a0 Requirements Required\u00a0 You have prior success as the technical lead of an AI-enabled software delivery pod.\u00a0 You've shipped and stayed accountable for customer-facing features across the whole stack, from the data model through the API to the UI. React/Node/Typescript is our preferred stack, but any polyglot engi",
+    "posted": "Tue, 08 Dec 2026 09:40:09 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T17:58:48.311265+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering",
+    "source": "WeWorkRemotely",
+    "title": "Twilio: Architect, Software Engineering",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/twilio-architect-software-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - US\n \n\n Who we are\u00a0 \n At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to \u00a0hundreds of thousands of businesses\u00a0 and empower millions of developers worldwide to craft personalized customer experiences. \n Our dedication to  remote-first work , and strong culture of connection and global inclusion means that no matter your location, you\u2019re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u2019re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands. . \n Hiring and how we work \n We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\u00a0 \n Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings. .   See yourself at Twilio \n Join the team as Twilio\u2019s next Architect on our Data Substrate team \n \u00a0 \n About the job \n Twilio runs on data, and the platform underneath it is entering a major shift. Open table formats, the convergence of lakes and warehouses, tightening privacy regulation, and AI workloads are all changing what a data platform has to do. We\u2019re hiring an Architect to set our direction through that shift and to make sure the systems we build over the next 3-5 years are the right ones. \n \u00a0 \n You\u2019ll own the technical strategy for our data platform, spanning storage, lake and lakehouse architecture, catalog and governance, and privacy-by-design. You\u2019ll work across org boundaries, setting standards that dozens of teams build on and raising the technical bar for the engineers around you. \n \u00a0 \n Responsibilities \n In this role, you\u2019ll: \n \n Own the architecture and multi-year technical strategy for the data platform, including the lake/lakehouse, ClickHo",
+    "posted": "Tue, 08 Dec 2026 06:03:51 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T17:58:48.483089+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team-1": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team-1",
+    "source": "WeWorkRemotely",
+    "title": "Instacart: Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Canada - Remote (ON, AB, BC, or NS Only)\n \n\n We're transforming the grocery industry \n At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. \n Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. \n Instacart is a Flex First team  \n There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events.  Learn more about our flexible approach to where we work. Overview \n Instacart\u2019s Data Infrastructure organization builds and operates the systems that power our company\u2019s data ecosystem, including a modern open data lakehouse on Apache Iceberg, a multi-engine compute platform for stream and analytical workloads, and self-serve tooling that helps Product, Data Science, ML, Ads, Finance, and engineering teams move fast with data. \n We\u2019re looking for an Engineering Manager, Data Infrastructure to lead one of our Data Foundations or Data Governance teams. In this role, you\u2019ll own the people, strategy, and delivery for a team responsible for our open lakehouse foundation, governance and access patterns, and multi-engine compute platform\u2014balancing today\u2019s reliability with the next three to five years of scale, maturity, and cost efficiency. \n You\u2019ll partner c",
+    "posted": "Tue, 08 Dec 2026 06:03:44 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:00:18.629579+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team",
+    "source": "WeWorkRemotely",
+    "title": "Instacart: Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/instacart-engineering-manager-data-infrastructure-data-foundations-data-governance-team?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States - Remote\n \n\n We're transforming the grocery industry \n At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. \n Instacart has become a lifeline for millions of people, and we\u2019re building the team to help push our shopping cart forward. If you\u2019re ready to do the best work of your life, come join our table. \n Instacart is a Flex First team  \n There\u2019s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work\u2014whether it\u2019s from home, an office, or your favorite coffee shop\u2014while staying connected and building community through regular in-person events.  Learn more about our flexible approach to where we work. Overview \n Instacart\u2019s Data Infrastructure organization builds and operates the systems that power our company\u2019s data ecosystem, including a modern open data lakehouse on Apache Iceberg, a multi-engine compute platform for stream and analytical workloads, and self-serve tooling that helps Product, Data Science, ML, Ads, Finance, and engineering teams move fast with data. \n We\u2019re looking for an Engineering Manager, Data Infrastructure to lead one of our Data Foundations or Data Governance teams. In this role, you\u2019ll own the people, strategy, and delivery for a team responsible for our open lakehouse foundation, governance and access patterns, and multi-engine compute platform\u2014balancing today\u2019s reliability with the next three to five years of scale, maturity, and cost efficiency. \n You\u2019ll partner closely with Staff ",
+    "posted": "Tue, 08 Dec 2026 06:03:31 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:00:23.196523+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency",
+    "source": "WeWorkRemotely",
+    "title": "Reddit: Senior Machine Learning Engineer, Ads ML Efficiency",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-ml-efficiency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n \n \n \n \n \n Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit  www.redditinc.com . \n \n \n \n \n Location:  Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remotely from anywhere in the US or Canada. \n About the Team \n Reddit's Ads ML Efficiency team is focused on making machine learning workloads faster, more scalable, and more cost-efficient, enabling our Ads ML teams to develop, launch, and scale increasingly sophisticated models. \n This role sits at the intersection of ML workloads, execution systems, and engineering leverage. The engineer will partner closely with ranking teams, serving owners, and ML Platform to identify important bottlenecks, implement targeted improvements, and connect execution and systems improvements to measurable end-to-end outcomes. \n What you\u2019ll do \n \n Own end-to-end performance optimization initiatives for high-impact production ML workloads, from bottleneck identification and implementation through validation and production rollout. \n Profile and diagnose ML performance bottlenecks across model execution, frameworks, runtimes, memory, CPU/GPU utilization, and infrastructure using rigorous benchmarking and measurement. \n Design and implement performance improvements involving inference execution, runtime behavior, batching, memory management, precision, compiler integration, custom operators, kernels, or other relevant techniques. \n Improve ML training and serving efficiency and scalability, optimizing latency, throughput, hardware utilization, and cost while maintaining model q",
+    "posted": "Tue, 08 Dec 2026 06:03:23 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:01:16.449414+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios",
+    "source": "WeWorkRemotely",
+    "title": "Reddit: Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-engineer-ads-forecasting-scenarios?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n \n \n \n \n \n Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit  www.redditinc.com . \n \n \n \n \n The opportunity \n Build the machine learning capabilities that help advertisers understand what they could achieve on Reddit and make better investment decisions. \n On the Forecasting team, you will develop models that estimate how campaign outcomes could change with different budgets, bids, audiences, creative performance, or objectives. Your work will connect supply and demand forecasting, audience availability, and response prediction to help advertisers compare alternatives and identify valuable opportunities. \n This is a hands-on role with end-to-end ownership of forecasting models and production capabilities. You will drive projects from problem formulation and technical design through evaluation, deployment, and iteration, working closely with engineers and cross-functional partners. \n What you\u2019ll do \n \n Own forecasting and scenario modeling projects.  Translate advertiser questions into modeling problems involving delivery, reach, performance, and investment tradeoffs. Develop technical approaches, make practical tradeoffs, and drive execution. \n Connect inventory, demand, and response.  Use signals about available advertising opportunities, audience activity, marketplace competition, and predicted response to improve estimates of achievable campaign outcomes. \n Model outcomes under alternative choices.  Build and improve models that estimate the effects of changes in budget, bid, audience, or optimization objective, accounting for relevant auction d",
+    "posted": "Tue, 08 Dec 2026 06:03:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:01:22.054251+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/coinbase-senior-accountant": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/coinbase-senior-accountant",
+    "source": "WeWorkRemotely",
+    "title": "Coinbase: Senior Accountant",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - UAE\n \n\n Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. \n What you\u2019ll do:\u00a0 \n \n Own key activities in the monthly and quarterly close, including reconciliations, journal entries, balance-sheet analysis, reporting, and resolution of breaks or unusual activity. \n Support the preparation, review, and submission of VARA regulatory reporting, including data-quality checks, reconciliations, reporting controls, and audit trails. \n Execute and strengthen SOX controls, maintain process documentation and evidence, and support Internal Audit and external-audit requests and remediation. \n Partner with cross-functional teams on new product launches and business initiatives, ensuring accounting and regulatory readiness from inception. \n Review flow of funds, legal-entity impacts, posting rules, ledger and subledger design, reconciliations, testing, and launch readiness for new products. \n Identify and implement opportunities to automate and scale accounting operations through technology and process improvement. \n Identify accounting, reporting, regulatory, and operational risks early and drive issues to resolution. \n \n Required Skills and Experience: \n \n Bachelor\u2019s degree in Accounting, Finance, or a related field; CPA, CA, ACCA, or equivalent qualification preferred. \n 5+ years of progressive exp",
+    "posted": "Tue, 08 Dec 2026 06:03:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:01:24.194486+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes",
+    "source": "WeWorkRemotely",
+    "title": "Stripe: GTM Program Manager, Pricing & Product Changes",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/stripe-gtm-program-manager-pricing-product-changes?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote US\n \n\n Who we are  \n About Stripe \n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n About the team \n The Go-to-Market (GTM) Strategic Programs team brings Stripe\u2019s GTM strategy to life by building and running programs that require teams across Stripe to work together. We bring rigorous thinking, a user-first approach to problem solving, and hands-on program management to work that spans Product, GTM, Marketing and operational teams. \n What you\u2019ll do \n Own Stripe\u2019s recurring repricing program and quarterly process for rolling out material product changes to existing customers, including changes enabled by default-on and product deprecations. You\u2019ll own the end-to-end program across proposal development, through overseeing execution of user communications, billing implementation, field readiness, and post-launch retrospectives. You will play a pivotal role in executing these changes while safeguarding user trust and ensuring our customer-facing teams are fully prepared. \n In this role, you will partner cross-functionally with Product, Product Marketing, Pricing, Billing, Data Science, Legal, Sales and Support.\u00a0 You\u2019ll also improve how each cycle runs: fewer manual handoffs and last-minute exceptions, clearer next steps for account teams, and fewer surprises for customers. \n Responsibilities \n \n Run the repricing calendar and program end-to-end.  Manage the repricing calendar from proposal readiness and approvals through field readiness, user notifications, billing implementation, and post-launch follo",
+    "posted": "Tue, 08 Dec 2026 06:02:57 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:02:09.376945+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Senior Software Engineer - SRE",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-sre?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n When the Tarr Steps, a footbridge assembled of heavy stones in Exmoor National Park in England, washed away in a flood in 1942, the Royal Engineers rebuilt it. Then it washed away again in 1952. So the Royal Engineers heaved in more stones: on and on, like a Sisyphean lesson in absurdity. \n Of course, they do this because the Tarr Steps are a historical monument, believed to be built during the Bronze Age. Modern bridge building looks a lot different and generally requires less upkeep. While we appreciate the charm of ancient things, Mercury is engineering the future of banking*. \"Quaint\" and \"archaic\" are not values we seek in our systems. Rebooting a tumbling server and hoping a flood of requests doesn't wash it away can be an emergency tactic, but we actively seek out durable solutions over monotonous ops work. You'll bring this ethos and teach others how to live it too. \n Up to this point, the Stability team at Mercury has primarily built platform-level constructs that product teams adopt. However, those teams are asking for us to work more closely with them to mature their implementations and practices. We are creating an SRE team that will rotate through product teams. You will understand the team's domain, identify opportunities for improvements in reliability/observability/performance/preparedness and create self-reinforcing, virtuous cycles. \n As part of this role, you will: \n \n Embed with product teams, helping them improve their operational maturity by setting up and refining practices around on-call, monitoring, alerting, and run books \n Run regular game day exercises with product teams, helping them feel more prepared to investigate and quickly remediate incidents \n Jump into application code written in Haskell & TypeScript and implement reliability techniques such as retries, better error handling, better logging, circuit breaking, etc \n Steer SLO",
+    "posted": "Tue, 08 Dec 2026 06:02:57 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:02:10.450859+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Senior Software Engineer - Investments",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-investments?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n During the Renaissance in Florence, affluent merchants sought a way to protect their gold while ensuring it remained productive. The Medici family introduced a groundbreaking solution: by depositing assets with them, wealth remained secure and earned steady returns while staying liquid. This marked the birth of intelligent wealth management. Today, that same drive for financial ingenuity and innovation is reflected in the modern startup ecosystem. \n Mercury captures this innovative spirit to provide an exceptional banking* experience for everyone. Our Investments Team develops innovative solutions for founders deciding how to utilize idle capital. We have built a financial platform that enables startups to deploy their cash effectively, merging maximizing yield with capital preservation in a streamlined interface. It is institutional-level cash management specifically designed for high-growth startups. \n The Investments Team consists of backend and frontend engineers dedicated to crafting sophisticated products that oversee billions in customer assets as Mercury expands. We maintain a high standard of precision and excellence, recognizing that modern startups need solutions that surpass traditional expectations. \n As a  Senior Software Engineer  on the  Investments   Team , you\u2019ll play a key role as a technical leader and hands-on engineer in building scaled, novel, and compliant Trading & Custody systems. These systems power our Treasury and Invest products and empower our internal Investment Operations team with robust and efficient tools. You will showcase a strong sense of ownership in a collaborative, cross-functional environment while bringing the entire engineering team along with you as a leader. \n As part of this role, you will: \n \n Lead high-impact, cross-functional projects across the Investments space. \n Architect, build, and scale brokerage trading",
+    "posted": "Tue, 08 Dec 2026 06:02:57 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:02:10.630481+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors",
+    "source": "WeWorkRemotely",
+    "title": "Datadog: Senior Sales Engineer - Majors",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Mexico, Remote\n \n\n As a Senior Enterprise Sales Engineer, you\u2019ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You\u2019ll lead complex technical evaluations, align solutions to business outcomes, and help shape deal strategy in high-impact opportunities. \n This role goes beyond delivering demos - you\u2019ll own the evaluation experience end-to-end, influence key stakeholders, and help drive successful outcomes across enterprise accounts. \n What You\u2019ll Do: \n \n Own the technical strategy across your accounts as a peer to the Account Executive - a standing weekly 1:1 with each AE you support, and a standing weekly account team call with the full ecosystem where you carry POV status, technical blockers, and the explanation behind any usage movement. \n Own the technical explanation behind consumption movement in your accounts. Work with the CSM and TAM to separate legitimate growth from misconfiguration, make sure legitimate growth gets quantified before renewal, and flag forward-looking usage the customer has signalled rather than explaining it backwards a month later. \n Lead discovery in every meeting, not only in discovery meetings - including meetings where you were invited to present. Leave each meeting knowing something about their business you did not know going in. \n Deliver engaging product demos, technical presentations, solution workshops, etc. that connect platform capabilities to customer outcomes for diverse stakeholder audiences including executives\u00a0 \n Full ownership of the technical evaluations (POVs) end-to-end: scoping use cases and requirements, defining competitive success criteria, building a project plan with clear timelines, and holding all participants accountable to the process \n Identify, develop, and leverage technical champions across multi-stakeholder environments, building a structured plan for champion cultivation and influence throughout the deal cycle and beyond \n Contribute to product dire",
+    "posted": "Tue, 08 Dec 2026 06:01:18 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-08T18:02:55.757941+00:00"
   }
 }
