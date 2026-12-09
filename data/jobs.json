@@ -20119,5 +20119,117 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-08T18:02:55.757941+00:00"
+  },
+  "remoteok-1138728": {
+    "id": "remoteok-1138728",
+    "source": "RemoteOK",
+    "title": "Full Stack Java Engineer",
+    "company": "Miratech",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+    "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create technology that helps our clients further enhance their business. We are a values-driven\u00c2\u00a0organization\u00c2\u00a0and our culture of Relentless Performance has enabled over 99% of\u00c2\u00a0Miratech's\u00c2\u00a0engagements to succeed by meeting or exceeding our scope, schedule, and/or budget\u00c2\u00a0objectives\u00c2\u00a0since our\u00c2\u00a0inception\u00c2\u00a0in 1989.\u00c2\u00a0 \nMiratech has coverage across 5 continents and\u00c2\u00a0operates\u00c2\u00a0in over 25 countries around the world. Miratech retains\u00c2\u00a0nearly 1000\u00c2\u00a0full-time professionals, and our annual growth rate exceeds 25%. Job Description We are looking for a  Full Stack Engineer  to design, develop, and support scalable cloud-native applications that power Workforce Management (WFM), Customer Experience (CX), and operational business processes. You will use Java and Spring Boot to develop scalable backend services, React with TypeScript to create responsive user experiences, and Node.js where appropriate for supporting components. The role suits a hands-on engineer with strong software development fundamentals who can take features from technical design through implementation, testing, deployment, and production support. Experience with Workforce Management (WFM), Customer Experience (CX), or contact center solutions is an advantage Responsibilities: Design, develop, test, and maintain scalable backend services using Java, Spring Boot, and established software engineering practices. Build modern web applications using React, TypeScript, reusable components, responsive layouts, and accessible interaction patterns. Develop and consume REST APIs using an API-first approach; maintain clear OpenAPI/Sw",
+    "posted": "2026-12-07T19:20:08+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-09T03:35:17.026267+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch",
+    "source": "WeWorkRemotely",
+    "title": "Productive Playhouse: KI-Produkttester / AI Product Evaluator (Deutsch)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/productive-playhouse-ki-produkttester-ai-product-evaluator-deutsch?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  \n     URL:   http://www.productiveplayhouse.com \n \n\n German AI Product Evaluator/  KI-Produkttester / AI Product Evaluator (Deutsch)   The Project Productive Playhouse is building a talent pool of German  speakers for an upcoming project testing and evaluating leading AI chatbots. The objective is to enhance response quality through direct user interaction with the various AI models. \u00a0 Open to freelancers based outside the U.S.\u00a0\u00a0 \u00a0 This is more than one job. Apply once, and we'll keep you in mind for this project \u2014 and future ones that need your language skills. The Details We\u2019re looking for independent contractor engagement (task-based - project-based). Pay Rate: $20.00 USD per hour 100% remote You choose which tasks to take, set your own hours, and are free to work with other clients any time. You can stay flexible as the project evolves.\u00a0 This is an iterative project, work arrives in batches (there may be pauses between them).\u00a0 What You\u2019ll Do\u00a0 As an AI Evaluator, you'll play a critical role in shaping and improving the next generation of Generative AI. You'll participate in structured, hands-on evaluations by interacting directly with various AI models to assess their capabilities, safety, and helpfulness. Your insights and data will directly inform model development and optimization. \u00a0 Exact tasks vary by project and will be spelled out in that project's Statement of Work (SOW) before you start. Depending on the role, your work may include: \u00a0 Testing and evaluating AI chatbots or language models through structured conversations, using assigned goals and prompts. Voice-based interactions with AI models \u2014 for projects that involve this, sessions are recorded, and audio may be shared with the client as part of the evaluation deliverable. Submitting deliverables (write-ups, ratings, screenshots, or recordings) in the format each task specifies. What We're Looking For Native or expert-level fluency in German , as spoken in Germany. Strong English readi",
+    "posted": "Wed, 09 Dec 2026 00:20:20 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-09T03:35:17.222313+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/snowflake-senior-solution-engineer-public-sector": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/snowflake-senior-solution-engineer-public-sector",
+    "source": "WeWorkRemotely",
+    "title": "Snowflake: Senior Solution Engineer, Public Sector",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/snowflake-senior-solution-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US-DC-Remote\n \n\n At Snowflake, we are powering the era of the agentic enterprise. To usher in this new era, we seek AI-native thinkers across every function who are energized by the opportunity to reinvent how they work. You don\u2019t just use tools; you possess an innate curiosity, treating AI as a high-trust collaborator that is core to how you solve problems and accelerate your impact. We look for low-ego individuals who thrive in dynamic and fast-moving environments and move with an experimental mindset \u2014 who rapidly test emerging capabilities to discover simpler, more powerful ways to deliver results. At Snowflake, your role isn't just to execute a function, but to help redefine the future of how work gets done. We are looking for a  Senior Solution Engineer  who is accustomed to solving customer\u2019s most complex problems and closing large deals. In this role you will work directly with the sales team and channel partners to understand the needs of our customers, strategize on how to navigate winning sales cycles, provide compelling value-based demonstrations, support enterprise Proof of Concepts, and ultimately close business. As a Snowflake Solution Engineer you must share our passion about reinventing the database space, thrive in a dynamic environment and have the flexibility and willingness to jump in and get things done. You are equally comfortable in both a business and technical context, interacting with executives and talking shop with technical audiences. IN THIS ROLE YOU WILL GET TO: Present Snowflake technology and vision to executives and technical contributors at prospects and customers Work hands-on with prospects and customers to demonstrate and communicate the value of Snowflake technology throughout the sales cycle, from demo to proof of concept to design and implementation Immerse yourself in the ever-evolving industry, maintaining a deep understanding of competitive and complementary technologies and vendors and how to position Snow",
+    "posted": "Tue, 08 Dec 2026 22:20:17 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-09T03:36:02.491652+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/sonatype-payroll-manager-united-states-and-canada": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/sonatype-payroll-manager-united-states-and-canada",
+    "source": "WeWorkRemotely",
+    "title": "Sonatype: Payroll Manager - United States and Canada",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/sonatype-payroll-manager-united-states-and-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Canada - Remote\n \n\n Sonatype is the company helping enterprises build with confidence in the AI era. Trusted by thousands of enterprises and millions of developers, Sonatype gives organizations the intelligence and automated governance to manage the open source, AI-generated, and third-party components that power modern software. \n \u00a0 \n As the steward of Maven Central and the company behind Nexus Repository, Sonatype provides visibility into how software is built, consumed, and secured, helping teams accelerate development, reduce risk, and deliver secure software at AI scale. To learn more about Sonatype, please visit   www.sonatype.com . \n We are seeking an experienced Payroll Manager to own and oversee payroll operations for employees across Canada and the United States. This role is responsible for delivering accurate, timely, and compliant payroll while building, optimizing, and owning scalable payroll processes from end to end. \n This is a hands-on role for someone equally comfortable managing day-to-day payroll execution and identifying opportunities to improve how payroll operates. The Payroll Manager will help evolve our payroll infrastructure, strengthen controls, streamline workflows, and introduce greater automation as the organization scales. \n A key component of the role will be identifying opportunities to improve data flow between payroll and other systems. The Payroll Manager will recommend and implement Electronic Data Interchange (EDI) solutions for new and existing payroll processes, partnering with internal teams and external vendors to reduce manual intervention and improve data accuracy and efficiency. \n The role will partner closely with People Operations, Finance, Accounting, Total Rewards, Technology, and external payroll providers and may also support payroll reporting, analytics, and data insights. \n What You Will Do Payroll Operations & Ownership \n\n \n Own end-to-end payroll operations for employees across the United States ",
+    "posted": "Tue, 08 Dec 2026 19:40:18 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-09T03:36:02.682702+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform",
+    "source": "WeWorkRemotely",
+    "title": "Coinbase: Senior Data Scientist, Platform",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/coinbase-senior-data-scientist-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - USA\n \n\n Ready to do the most impactful work of your career?  Coinbase  is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complacency. It\u2019s a place to be pushed past your perceived limits and do the best work of your career. If you\u2019re ready to build the future of finance with a championship team who refuse to settle for \u201cgood enough,\u201d you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions. \n Data Science is an integral component of Coinbase\u2019s product and decision making process: we work in partnership with Product, Engineering and Design to influence the roadmap and better understand our users. With a deep expertise in experimentation, analytics and advanced modeling, we produce insights which directly move the company\u2019s bottom line. \n What you'll be doing: \n \n Conduct analysis and deep dives on ambiguous problems for our business. Your work will result in insights and recommendations that guide the team\u2019s decision making. \n Build, tune, or measure the performance of online and offline ML models and AI systems used across Coinbase. \n Act as owner for a broad scope of data and metrics, from definitions and core logging to presentation of data visualizations.\u00a0 \n Guide code reviews, provide SQL and Python expertise, and create well-maintained ETL jobs.\u00a0 \n Maintain a high bar for statistical rigor on your team. Design, execute, and uplevel\u00a0 experimentation and causal analyses that build confidence with your stakeholders. \n \n What we look for in you: \n \n A BA/BS in a quantitative field (ex Math, Stats, Physics, or Computer Science) with \u22655+ years of relevant experience or a PhD in a quantitative field with with \u22653+ ye",
+    "posted": "Tue, 08 Dec 2026 18:33:03 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-09T03:36:02.843006+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury",
+    "source": "WeWorkRemotely",
+    "title": "Mercury: Senior Software Engineer - Treasury",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mercury-senior-software-engineer-treasury?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States\n \n\n In Renaissance Florence, wealthy merchants faced a dilemma: where could they safely store their gold without it sitting idle. The Medici family offered a radical alternative. They invited individuals to deposit their gold and other assets with their institution, promising not only secure storage but also active deployment in trade and finance and accessible when needed. This groundbreaking approach allowed depositors to earn tangible returns on their wealth, offering a sophisticated alternative to traditional, static storage. The spirit of innovation and financial ingenuity that defined Renaissance Florence finds a powerful echo in the modern startup world.\u00a0 \n Mercury brings that same spirit to building an exceptional banking* experience for all. We\u2019ve created an investment platform that helps startups put idle cash to work by combining safety and yield in one elegant package. Think of it as institutional-grade cash management reimagined for ambitious startups. \n Treasury is a team of full-stack engineers that are building the end to end onboarding, portfolio recommendation, dashboard, and tooling experiences that manage billions in customer funds. We operate with a high degree of quality and care because we understand that today's startups, like their historical counterparts, require solutions that go beyond.\u00a0 \n *Mercury is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC. \n As part of this role, you will: \n \n Lead high-impact, cross-functional, customer facing projects that touch Treasury engineering, operations, compliance, banking, and risk teams \n Define the technical architecture and experience of the Treasury product \n Collaborate with product, design, and operations to ship thoughtful features for our customers and internal users \n Own and actively take responsibility for",
+    "posted": "Tue, 08 Dec 2026 18:32:16 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-09T03:36:03.008496+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/tailscale-release-manager": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/tailscale-release-manager",
+    "source": "WeWorkRemotely",
+    "title": "Tailscale: Release Manager",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/tailscale-release-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote (Canada)\n \n\n Thank you for considering Tailscale. If this job description resonates with you, please apply.\u00a0 Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications.  We encourage you to help us break that statistic! \n About Tailscale\u00a0 \n Tailscale is making safe connection effortless by delivering software that makes it easy to securely interconnect people and their devices, no matter where they are. From hobbyists to multinational corporations, teams of every size use Tailscale each day to protect their networks, share access to internal tools, and more. We're building a future for the Internet that's easy, sensible, and safe, like it used to be. Founded in 2019 and fully distributed, we're backed by Accel, CRV, Insight, Heavybit, and Uncork Capital. About the Role \n We\u2019re looking for a Release Manager to own how Tailscale ships our product, both internally and to customers. You\u2019ll build and run our release coordination process and create the operational practices that coordinate product and engineering. \n You\u2019ll work closely with engineering leads, product managers, TPMs and support. At first you\u2019ll focus on building release management from the ground up: setting the release cadence, defining roles, building tooling, and agreeing on norms with the teams involved in releases. Later, it will grow into creating processes around other parts of how product and engineering collaborate, like operational metrics. \n You should understand how software gets shipped, including branching strategies, build pipelines, feature flags, and rollout mechanics. Your technical aptitude will allow you to design release processes that engineers trust and use. \n Tailscale moves fast and your processes should help us maintain our speed. When a process works well, it is nearly invisible - it keeps the right people informed, stays out of engineers\u2019 way, and g",
+    "posted": "Tue, 08 Dec 2026 18:31:59 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 4,
+    "pitch": "Hi Tailscale team, I saw your opening for a Release Manager and wanted to reach out. As a full-stack and mobile engineer, I have hands-on experience coordinating end-to-end releases across multi-platform ecosystems, including Android, iOS, desktop clients, and backend services. I understand the complexities of shipping reliable networking tools\u2014from automated CI/CD pipelines, staged rollouts, and multi-store submissions to cross-functional alignment between engineering, QA, and support. I can build release tooling from the ground up to establish reliable, automated cadences that eliminate delivery friction. I\u2019d love to discuss how I can help streamline Tailscale\u2019s release operations.",
+    "status": "new",
+    "found_at": "2026-12-09T03:37:18.425206+00:00"
   }
 }
