@@ -21481,5 +21481,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-12T21:58:34.830008+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nelson-education-ltd-data-analyst": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nelson-education-ltd-data-analyst",
+    "source": "WeWorkRemotely",
+    "title": "Nelson Education LTD: Data Analyst",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nelson-education-ltd-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Los Angeles, California, United States\n     URL:   https://jobs.workable.com/company/2xDxEgxj1zWMCJGksy7XNi/jobs-at-nelson-education-ltd \n \n\nJob Title: Data AnalystDescription We are seeking a detail-oriented and analytical Data Analyst to collect, process, analyze, and interpret data to support business decision-making. The ideal candidate will be responsible for transforming raw data into meaningful insights, identifying trends, preparing reports, and developing dashboards that help improve organizational performance. The successful candidate should have strong analytical and problem-solving skills, attention to detail, and the ability to communicate complex findings clearly. Responsibilities: Collect, clean, organize, and analyze data from multiple sources. Identify trends, patterns, and opportunities through data analysis. Create reports, dashboards, and visualizations. Use SQL to retrieve, filter, and manipulate datasets. Analyze business performance and key performance indicators (KPIs). Ensure data accuracy, consistency, and integrity. Present findings and recommendations to management and stakeholders. Maintain organized records and analytical documentation. Support business decisions through data-driven insights. \nRequirements Bachelor's degree in Data Analytics, Statistics, Mathematics, Computer Science, Business Analytics, or a related field (or equivalent practical experience). Knowledge of Microsoft Excel, including formulas, PivotTables, and data analysis. Understanding of SQL and database management. Familiarity with Power BI or Tableau for data visualization. Basic knowledge of Python or R is an advantage. Strong analytical and problem-solving abilities. Excellent attention to detail and organizational skills. Ability to interpret data and communicate findings effectively. Good written and verbal communication skills. Ability to work independently and collaboratively as part of a team. Willingness to learn new analytical tools and tech",
+    "posted": "Sun, 13 Dec 2026 01:20:09 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 4,
+    "pitch": "I saw your opening for a Data Analyst at Nelson Education LTD and would love to help turn your raw data into clear, actionable business insights. With a strong engineering background in Python and complex SQL, I specialize in building reliable data pipelines, automated reporting workflows, and interactive analytical dashboards. Beyond basic querying and Excel modeling, I leverage statistical analysis and AI-driven data processing to surface trends and ensure high data integrity across multi-source datasets. I can quickly establish clean data architectures and deliver intuitive KPI tracking to support your leadership team's strategic decisions.",
+    "status": "new",
+    "found_at": "2026-12-13T12:48:13.243223+00:00"
   }
 }
