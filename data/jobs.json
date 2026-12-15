@@ -21625,5 +21625,58 @@
     "pitch": "I specialize in bridging advanced AI/ML systems with robust full-stack applications to deliver production-ready solutions directly to clients. Having architected end-to-end data pipelines, custom web interfaces, and deployed ML workflows on cloud infrastructure, I align well with the Forward Deployed Engineer mission at Databricks. I focus on translating complex customer challenges into reliable, scalable architectures while keeping business impact front and center. My hands-on experience spans building data ingestion pipelines, integrating enterprise APIs, and driving customer-facing technical delivery. I would welcome the opportunity to discuss how my technical depth across AI and full-stack development can support your enterprise customers.",
     "status": "new",
     "found_at": "2026-12-14T07:36:21.425091+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems",
+    "source": "WeWorkRemotely",
+    "title": "NVIDIA: Senior Software Architect - Data Center Systems",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-architect-data-center-systems?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US, CA, Santa Clara\n \n\n We are building innovative server systems for GPU accelerated applications, such as Deep Learning. Data Center SW team architects and develops the end to end software and firmware stack for these systems. We are looking for a Senior Software Architect who has deep expertise in designing server platforms and has added understanding of application use cases in Deep Learning workloads. You will work with world class engineering teams, product management, Operations and Customer support to build systems that will truly delight our customers. What you\u2019ll be doing: You will lead software activities for NVIDIA's deep learning server platforms, from design through production; collaborating with teams across company to deliver software solutions Drive the system architecture for a complex server platform in a multi-functional environment. Partner across application software, libraries, system software and firmware teams to design complete software solutions for new server platforms Work directly with major customers to understand their requirements and work to align their roadmap with NVIDIA\u2019s roadmap. Work with business partners and vendors to shape their products to meet NVIDIA\u2019s needs. Develop a roadmap of new technologies and protocols and drive their design and adoption. Mentor architects and engineering teams to grow them into future leaders. Make key technical decisions for designs involving complex inter-component dependencies. What we need to see: Deep experience in designing architecture for scalable and performant server systems, particularly at the SW/HW interface. Understanding of HPC or Deep learning workloads and use of accelerated computing platforms. Expertise in Out of Band and In-band management architectures. Knowledge of server system architecture and implications of architecture decisions on overall performance of end applications. Demonstrable experience in implementing left shift strategy to de-risk program execu",
+    "posted": "Tue, 15 Dec 2026 09:40:23 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-15T09:54:23.434237+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection",
+    "source": "WeWorkRemotely",
+    "title": "Vultr: Senior Network Engineer - Peering & Interconnection",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world\u2019s largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance premiums for employee medical, dental and vision plans. 401(k) plan that matches 100% up to 4%, with immediate vesting Professional Development Reimbursement of $2,500 each year 11 Holidays + Paid Time Off Accrual + Rollover Plan Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year $500 stipend for remote office setup in first year + $400 each following year Internet reimbursement up to $75 per month Gym membership reimbursement up to $50 per month Company paid Wellable subscription Join Vultr Vultr is seeking a highly skilled and experienced Senior Network Engineer - Peering & Interconnection to lead our global peering and transit strategy, optimizing cost, performance, and resilience across our 33+ global data center locations. The ideal candidate is a deep BGP expert with a strong understanding of the global transit provider landscape, IXP economics, and traffic engineering. This role will own relationships with transit providers, internet exchange points, and direct peering partners \u2014 negotiating contracts, analyzing peering opportunities via PeeringDB, and making data-driven decisions on when to peer vs. purchase transit. Reporting directly to the Senior Man",
+    "posted": "Mon, 14 Dec 2026 16:20:21 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-15T09:55:53.560798+00:00"
+  },
+  "workingnomads-https://www.workingnomads.com/job/go/2099805/": {
+    "id": "workingnomads-https://www.workingnomads.com/job/go/2099805/",
+    "source": "WorkingNomads",
+    "title": "Senior React Full-stack Developer",
+    "company": "lemon.io",
+    "url": "https://www.workingnomads.com/job/go/2099805/",
+    "description": "Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We\u2019ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. \n Two ways to work with clients \n \n Contract:  most roles are contract-based. You join the client\u2019s team and work as part of it. \n Direct hire:  some clients hire engineers full-time, and we support you through the process. \n \n Because companies trust our vetting, applying through  Lemon.io  is often a shortcut. You get to the client faster than going through their full hiring process on your own. \n What you get \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team\u2019s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n Who we\u2019re looking for Senior React & Python Developers with: \n \n 5+ years of software development experience. \n Relevant commercial experience, meeting one of these combinations: React.js 3+ years & Python 3+ years React.js 2+ years & Python 5+ years React.js 5+ years & Python 2+ years \n Experience with AWS, GCP, or Azure is required. \n \n Senior Node & React Developers with: \n \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-assisted coding is a must. \n \n Senior Golang & React Developers with: \n \n 4+ years of software deve",
+    "posted": "2026-12-15T04:40:35-05:00",
+    "tags": [
+      "react",
+      "python",
+      "nodejs",
+      "golang",
+      "typescript",
+      "Development"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-15T09:55:55.852556+00:00"
   }
 }
