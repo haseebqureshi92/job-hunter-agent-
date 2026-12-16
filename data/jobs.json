@@ -21806,5 +21806,37 @@
     "pitch": "I am an engineer with deep experience building resilient cloud microservices and high-throughput AI pipelines. With a strong foundation in distributed backend systems and scalable data infrastructure, I specialize in designing performant APIs and optimizing compute-heavy workloads across heterogeneous CPU and GPU environments. I have architected systems handling data pre-processing, checkpointing, and model inference for complex ML models, aligning well with your cloud scientific computing initiatives. I would welcome the opportunity to discuss how my systems engineering and deep learning workflow experience can support your team in scaling NVIDIA's simulation platform.",
     "status": "new",
     "found_at": "2026-12-16T05:52:21.669058+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/paynada-ai-data-analyst-merchant-acquisition": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/paynada-ai-data-analyst-merchant-acquisition",
+    "source": "WeWorkRemotely",
+    "title": "Paynada: AI Data Analyst - Merchant Acquisition",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/paynada-ai-data-analyst-merchant-acquisition?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n     URL:   https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d9cf2d59-980c-434c-821b-ab1dfe1b6f67 \n \n\n About Us We are an established Independent Sales Organization with seven years of experience in the credit-card-processing and merchant-services industry. We understand how merchants evaluate processors, why they consider switching, the objections they raise and the factors that ultimately drive conversion. We are building a proprietary, AI-driven lead-intelligence platform to identify and prioritize merchants most likely to become customers. Our goal is to combine our industry knowledge, current sales-call recordings, operational information and external business data into a system that makes prospecting more scientific, targeted and measurable. We are seeking an entrepreneurial data-science leader to design and lead this initiative from research and prototype development through prospective testing and commercialization. The Opportunity This is not a conventional data-science position in which a completed dataset and predefined model are handed to you. You will help determine what data matters, how it should be collected and labeled, and how qualitative sales intelligence can be transformed into quantitative predictions. Because our historical labeled data is limited, the initial work will include analyzing current sales-call recordings, interviewing members of our sales organization and identifying the characteristics, circumstances and behaviors associated with merchants who are receptive to switching processors. The successful candidate will build an initial lead-scoring methodology, test it against real-world sales results and continuously improve it as new outcome data is generated. This is a founding-level opportunity with salary and equity participation in the resulting platform. The right candidate will have substantial autonomy and the opportunity to create a potentially valuable commercial pro",
+    "posted": "Wed, 16 Dec 2026 08:40:21 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-16T16:56:25.812528+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/openrxiv-scientific-screening-specialist": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/openrxiv-scientific-screening-specialist",
+    "source": "WeWorkRemotely",
+    "title": "openRxiv: Scientific Screening Specialist",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/openrxiv-scientific-screening-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  \n \n\n Summary openRxiv is hiring Scientific Screening Specialists to review manuscripts submitted to bioRxiv and medRxiv, the leading preprint servers for the biological and health sciences. We're looking for scientists who care about open, high-quality research and want to help new findings reach the world quickly. This is a fully remote role, open to part-time or full-time candidates. About openRxiv\u00a0 openRxiv is a nonprofit launched in March 2025 to oversee bioRxiv and medRxiv and to broaden access to scientific communication. bioRxiv and medRxiv post more than 62,000 preprints a year and have transformed how scientific discoveries are shared, enabling researchers worldwide to share their findings rapidly and openly. Why join openRxiv?  Every day, researchers around the world share new findings through bioRxiv and medRxiv, and our screening team is the first to see them. This small, highly effective team has kept pace as submissions have grown dramatically, keeping new research moving quickly while upholding the standards the research community relies on. As openRxiv grows, so does the opportunity to shape how preprints are screened. As our Scientific Screening Specialist, you'll review manuscripts submitted to our servers as part of a fully remote team. You'll also help improve how we work: refining screening workflows, sharing feedback that shapes our tools, and contributing to how our policies evolve. About The Role Daily assessment of bioRxiv and/ or medRxiv submissions based on detailed instructions and policy documentation. Make decisions relating to policy violations or inappropriate content, and document those decisions with clear rationales. Take full ownership of your daily screening of bioRxiv and/or medRxiv submissions, conducting high-quality screening of assigned submissions while meeting established productivity, accuracy, and turnaround standards. Monitor user emails related to submissions being screened and communicate with authors e",
+    "posted": "Wed, 16 Dec 2026 08:20:09 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-16T16:56:41.291921+00:00"
   }
 }
