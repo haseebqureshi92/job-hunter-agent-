@@ -21838,5 +21838,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-16T16:56:41.291921+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote",
+    "source": "WeWorkRemotely",
+    "title": "M3USA: Software Engineer (Remote)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Creve Coeur, MO, United States\n \n\n Company Description About M3: \u00a0A Japanese global leader in the provision of ground-breaking and innovative technological and research solutions to the healthcare industry. The M3 Group operates in the US, Asia, and Europe with over 5.8 million physician members globally via its physician websites which include mdlinx.com, m3.com, research.m3.com, Doctors.net.uk, medigate.net, and medlive.cn. M3 Inc. is a publicly traded company on the Tokyo Stock Exchange (jp:2413, NIKKEI 225) with subsidiaries in major markets including the US, UK, Japan, South Korea, and China, and in 2020 was ranked in Forbes\u2019 Global 2000 list. The M3 Group provides services to healthcare and the life science industry. In addition to market research, these services include medical education, ethical drug promotion, clinical development, job recruitment, and clinic appointment services. M3 has offices in Japan, UK, France, Germany, Brazil, Sweden, China, USA, and South Korea, as well as India. Due to our continued growth, we are hiring for a\u00a0 Software Engineer \u00a0 to join  PracticeMatch,\u00a0 an M3 Company. About the Business Unit: PracticeMatch is the industry leader in providing practicing physician and resident/fellow data and services to in-house physician staffing professionals and offers a continuum of services designed to provide a clear competitive hiring advantage to health organizations. As the physician recruiting industry evolves, PracticeMatch continues to innovate with new solutions for physician sourcing, developing sourcing solutions enhanced with the power of PracticeMatch databases. With an in-house staff of experts, telemarketing, email marketing, and direct marketing, PracticeMatch offers healthcare sourcing solutions and customer service unsurpassed in the industry. Job Description Design and implement features for PracticeMatch products that drive impact for the business and its customers.\u00a0 Contribute to the design of software syste",
+    "posted": "Wed, 16 Dec 2026 17:20:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 7,
+    "pitch": "I saw your opening for a Software Engineer at PracticeMatch and wanted to connect. As a full-stack engineer with extensive experience building scalable, data-intensive web platforms and healthcare-adjacent tooling, I can quickly contribute to your physician recruitment suite. My background includes designing performant backends, intuitive user interfaces, and robust APIs that handle sensitive professional data reliably. Whether you are modernizing your recruitment workflows, enhancing candidate matching, or building out physician data services, I bring the end-to-end engineering discipline needed to ship clean, maintainable code rapidly. Let's schedule a brief conversation to discuss how my full-stack background aligns with PracticeMatch's technical goals.",
+    "status": "new",
+    "found_at": "2026-12-16T23:54:11.396929+00:00"
   }
 }
