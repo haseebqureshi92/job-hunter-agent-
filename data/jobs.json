@@ -21918,5 +21918,69 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-17T12:45:08.964957+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization",
+    "source": "WeWorkRemotely",
+    "title": "Hopper: Staff Machine Learning Engineer, Pricing and Customization",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/hopper-staff-machine-learning-engineer-pricing-and-customization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Spain - Remote\n \n\n About the Role As a Staff Machine Learning Engineer on Hopper's Pricing and Customization team, you'll build and improve the ML pricing and sort models behind travel products used by millions of travelers worldwide, owning them from development through real-time production deployment. Pricing and sort shape what travelers see first and what they pay, so your work moves conversion and revenue directly. The role goes well beyond the model: you'll challenge how products are built and presented, make data-backed cases for better alternatives, and take your results to executive stakeholders. What would your day-to-day look like Implement automated, reusable ML training pipelines that power consistent, scalable model delivery across the partner portfolio Develop and deploy real-time ML pricing solutions to production, owning the full path from model to live environment Challenge existing product construction and UX, building data-backed business cases to ship alternatives that improve the customer experience Build ETL pipelines with thoughtful feature engineering so pricing models get clean, reliable inputs Contribute to the development and management of the data pipelines that power our decision-making Measure business performance by identifying and refining KPIs and creating reporting frameworks that monitor them continuously Find new opportunities for revenue growth by becoming the expert on our data and customers An ideal candidate has Deep understanding of ML algorithms and when to apply them to pricing, sort, or similar commercial problems A track record of designing, implementing, and deploying pricing models into production using modern technologies Proficiency in Python, an object-oriented language, and SQL, applied to production ML systems rather than exploratory work Experience with data modeling, software architecture, and distributed data processing frameworks at scale, along with the data engineering practices needed to run ",
+    "posted": "Thu, 17 Dec 2026 20:20:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-17T21:56:43.999945+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nielseniq-deployment-lead-eu-cps": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nielseniq-deployment-lead-eu-cps",
+    "source": "WeWorkRemotely",
+    "title": "NielsenIQ: Deployment Lead - EU CPS",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nielseniq-deployment-lead-eu-cps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  London, POST-LON, United Kingdom\n \n\n Job Description The Deployment Lead is responsible for leading complex client onboarding and deployment initiatives across NIQ products, with a strong emphasis on change management, cross-functional coordination, and client readiness. This role serves as the primary client-facing deployment and onboarding owner for new clients, ensuring successful product deployment, effective client adoption, and a smooth transition to account teams for ongoing client management.\u00a0 The Deployment Lead partners closely with Product, Operations, Sales, and Client Success / Insights teams to translate contractual scope and product changes into clear, actionable deployment plans that balance client needs with operational realities, mitigate client risk, and drive long-term client health.\u00a0 Salary: 65100 GBP to 89500 GBP gross per year. Placement within the range will depend on objective criteria including experience, skills, and internal equity\u00a0considerations. We are committed to equal pay and pay transparency. Remuneration decisions are made using gender-neutral and objective criteria.\u200b\u200b Key Responsibilities\u00a0\u00a0 Own end-to-end client deployment execution from kickoff through go-live and post-launch transition, setting and managing client expectations in alignment with contractual scope, milestones, and client readiness.\u00a0\u00a0 Develop and lead integrated Deployment and Change Management plans that align to the client\u2019s business needs and ways of working, driving successful product adoption while mitigating client and operational risk.\u00a0\u00a0 Serve as the primary client-facing deployment owner during onboarding, building trusted relationships quickly, providing clear communication, accountability, and proactive issue management.\u00a0 Partner cross-functionally with Product, Operations, Sales, Account Leads, and Client Success / Insights to translate scope into executable plans, holding partners accountable to commitments without direct authority.\u00a0\u00a0 Lea",
+    "posted": "Thu, 17 Dec 2026 17:20:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-17T21:57:30.333904+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clickhouse-engineering-manager": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-engineering-manager",
+    "source": "WeWorkRemotely",
+    "title": "ClickHouse: Engineering Manager",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-engineering-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  The Netherlands\n \n\n About ClickPipes ClickPipes is ClickHouse's managed ingestion platform. It makes it seamless for customers to bring data from the systems they rely on directly into ClickHouse, whether that's streaming data, files landing in object storage, or a database kept in sync with change data capture. It handles both continuous ingestion and one-time loads across a wide range of sources. Scale:  Petabyte scale, with tens of thousands of ingestion workloads running every day. Why it matters:  ClickPipes helps customers onboard their data into ClickHouse and powers the real-time applications they build on ClickHouse. It is critical to company growth and customer success. About the team ClickPipes is built by several engineering teams. Connector teams own individual integrations, such as streaming, object storage, and database CDC, and the source-specific logic for moving data into ClickHouse. The ClickPipes Platform team builds and operates the infrastructure and shared systems that make ClickPipes secure, reliable, and straightforward to develop and run across clouds and regions. It gives connector teams a consistent foundation for provisioning, connectivity, identity, durable state, telemetry, and releases. When a customer's data shows up in ClickHouse, this is the team that made it possible. About the role We're looking for an Engineering Manager to lead the ClickPipes Platform team. This is a high-impact, high-trust role at the center of our growth story, combining deep technical leadership, customer empathy, and a founder-like mindset. You'll work hand-in-hand with Product and partner engineering teams to shape roadmaps, make trade-offs with business impact in mind, and complement product vision with strong technical execution. What You'll Do Own the ClickPipes platform end to end: development, reliability, and support for the shared services and infrastructure that every ClickPipe runs on. Expand ClickPipes to new regions and cloud prov",
+    "posted": "Thu, 17 Dec 2026 16:20:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-17T21:58:17.108930+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-applied-research-scientist-ai-native-numerical-methods": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-applied-research-scientist-ai-native-numerical-methods",
+    "source": "WeWorkRemotely",
+    "title": "NVIDIA: Senior Applied Research Scientist \u2013 AI Native Numerical Methods",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-applied-research-scientist-ai-native-numerical-methods?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US, CA, Remote\n \n\n At NVIDIA, we are using accelerated computing and machine learning to create a new generation of AI-native scientific, engineering, and industrial simulation. We are seeking an applied researcher who can connect machine learning with numerical algorithms to make solvers faster, more reliable, and more efficient. This work focuses on ML methods inside and around numerical solvers, including AI-guided multigrid, solver-in-the-loop learning, differentiable simulation integrated with AI algorithms, and hybrid numerical / ML methods. We work across NVIDIA solver, simulation, and computational engineering platforms, with collaborators NVIDIA Research, universities, and industrial simulation teams. The primary focus of this role is to invent AI-native numerical algorithms that combine machine learning with classical scientific and engineering solvers on modern GPU architectures. \u00a0 What you'll be doing: Research AI-assisted numerical methods that improve convergence, stability, accuracy, robustness, and wall-clock performance for large-scale scientific, engineering, and industrial simulations. Invent learned coarse spaces, learned preconditioners, AI-guided multigrid methods, sequence-aware solver strategies, solver-control policies, differentiable solver components, and hybrid numerical / ML algorithms. Build solver-in-the-loop pipelines using residual histories, discretized operators, meshes, geometry, simulation outputs, performance counters, and physics constraints. Define evaluation methods that measure numerical impact, including convergence rate, failure rate, conservation, memory footprint, correctness, and end-to-end speedup. Collaborate with teams across numerical methods, CUDA-X, Warp, PhysicsNeMo, NVIDIA Research, CAE, EDA, semiconductor, electronics, thermal-fluid, electromagnetics, and digital twin workflows. Help define NVIDIA's applied research agenda for AI-native numerical methods and solver intelligence. What we need to s",
+    "posted": "Thu, 17 Dec 2026 13:20:08 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 2,
+    "pitch": "I am an AI and systems engineer with deep experience implementing machine learning architectures, high-performance computing pipelines, and scalable backend platforms. While my background spans full-stack engineering and AI integration, I have strong competencies in CUDA acceleration, PyTorch-based differentiable pipelines, and optimizing tensor operations for modern GPU architectures. I am particularly interested in your work integrating ML within numerical solvers, such as AI-guided multigrid methods and learned preconditioners. I can contribute rigorous software engineering practices to bridge experimental ML simulation models with robust, production-grade GPU performance. Let us connect to discuss how my AI systems background aligns with NVIDIA's simulation platform goals.",
+    "status": "new",
+    "found_at": "2026-12-17T21:58:47.533950+00:00"
   }
 }
