@@ -21982,5 +21982,69 @@
     "pitch": "I am an AI and systems engineer with deep experience implementing machine learning architectures, high-performance computing pipelines, and scalable backend platforms. While my background spans full-stack engineering and AI integration, I have strong competencies in CUDA acceleration, PyTorch-based differentiable pipelines, and optimizing tensor operations for modern GPU architectures. I am particularly interested in your work integrating ML within numerical solvers, such as AI-guided multigrid methods and learned preconditioners. I can contribute rigorous software engineering practices to bridge experimental ML simulation models with robust, production-grade GPU performance. Let us connect to discuss how my AI systems background aligns with NVIDIA's simulation platform goals.",
     "status": "new",
     "found_at": "2026-12-17T21:58:47.533950+00:00"
+  },
+  "remoteok-1139093": {
+    "id": "remoteok-1139093",
+    "source": "RemoteOK",
+    "title": "Staff Software Engineer, Full Stack",
+    "company": "NVIDIA",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+    "description": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It\u00e2\u0080\u0099s a unique legacy of innovation that\u00e2\u0080\u0099s fueled by great technology\u00e2\u0080\u0094and amazing people. Today, we\u00e2\u0080\u0099re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what\u00e2\u0080\u0099s never been done before takes vision, innovation, and the world\u00e2\u0080\u0099s best talent. As an NVIDIAN, you\u00e2\u0080\u0099ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. We are looking for a Staff Software Engineer focused on data engineering to join NVIDIA\u00e2\u0080\u0099s FinOps team. What you will be doing: Design and deliver scalable web applications spanning frontend, backend, service provisioning, and integration with internal and external services using diverse authentication methods, supported by high-performance databases and data lakes with clearly defined reliability and performance targets (SLOs/SLAs). Own features end to end: design reviews, implementation, phased rollouts, and measurable impact on product and business outcomes. Contribute to engineering standards, reusable components, and service patterns that reduce complexity and long-term tech debt. Improve code quality, testing, security, and observability through code reviews and pairing; help onboard and support other engineers. Partner with product, design, data, and security to deliver roadmap items and de-risk launches. Build workflows that turn FinOps insights into action, including budgets, alerts, anomaly follow-up, optimization tracking, and savings capture. Partner with Finance, infrastructure, and service owners to translate cost allocation and governance requirements into scalable product and platform capabilities. Build and implement AI optimizations within software",
+    "posted": "2026-12-17T09:00:08+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 8,
+    "pitch": "I saw your opening for a Staff Full Stack Engineer on NVIDIA's FinOps team and wanted to reach out. I specialize in architecting resilient, end-to-end full-stack web applications backed by high-throughput data pipelines and high-performance databases. My background includes building scalable frontends and secure backends integrated with diverse auth systems, meeting rigorous enterprise SLAs/SLOs. Given NVIDIA's AI-driven ecosystem, my experience designing modular services, driving observability, and translating complex data into reliable internal platforms aligns directly with your technical standards. I would welcome the opportunity to discuss how my full-stack and distributed systems experience can help scale your FinOps engineering initiatives.",
+    "status": "new",
+    "found_at": "2026-12-18T12:20:56.243707+00:00"
+  },
+  "remoteok-1139081": {
+    "id": "remoteok-1139081",
+    "source": "RemoteOK",
+    "title": "Senior Frontend Engineer (React",
+    "company": "FinStrat Management",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+    "description": "About FinStrat Management FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds. We are developing  FinStrat OS , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights. The Role We are seeking a highly experienced Senior Frontend Engineer with  strong React expertise, UI/UX   design skills, and experience leveraging AI to build enterprise frontend solutions. The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences. Responsibilities Design, develop, and maintain scalable frontend applications using React and TypeScript. Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications. Build interactive dashboards, chart-heavy interfaces, and financial data visualizations. Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery. Translate complex business requirements into intuitive and functional user experiences. Develop reusable UI components and maintain scalable design systems. Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs. Optimize frontend performance, accessibility, responsiveness, and usability. Take ownership of frontend development from initial design through production deployment. Job Requirements Technical Qualifications 8+ years of professional experience  in frontend engineering or UI/UX-focused software development. Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS. Strong UI/UX design skill",
+    "posted": "2026-12-17T05:00:08+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 7,
+    "pitch": "I can help build FinStrat OS into an intuitive, high-performance financial platform. With extensive experience in React, TypeScript, and modern design systems, I specialize in transforming complex data workflows into sleek, chart-heavy dashboards and data visualizations. Beyond standard frontend delivery, my full-stack background ensures smooth API integration with backend services, while my experience building AI-driven interfaces allows me to effectively implement agentic features and intelligent prototyping directly into the client experience. I am ready to take ownership of your design system and ship enterprise-grade interfaces quickly. Let's discuss how I can accelerate your product roadmap.",
+    "status": "new",
+    "found_at": "2026-12-18T12:21:31.477945+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/vultr-senior-compliance-analyst": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/vultr-senior-compliance-analyst",
+    "source": "WeWorkRemotely",
+    "title": "Vultr: Senior Compliance Analyst",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/vultr-senior-compliance-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world\u2019s largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance premiums for employee medical, dental and vision plans. 401(k) plan that matches 100% up to 4%, with immediate vesting Professional Development Reimbursement of $2,500 each year 11 Holidays + Paid Time Off Accrual + Rollover Plan  Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year $500 stipend for remote office setup in first year + $400 each following year Internet reimbursement up to $75 per month Gym membership reimbursement up to $50 per month Company paid Wellable subscription Join Vultr Vultr's compliance team is expanding, and we're hiring a Senior Compliance Analyst to join as our fourth compliance hire, reporting directly to the Technical Program Manager, Compliance. The ideal candidate blends hands-on SOC 2 and ISO audit experience with genuine curiosity about where Vultr's compliance program is headed next. You'll partner closely with the Technical Program Manager to keep the SOC 2 Type II and ISO 27001/27017/27018 audit cycles moving day to day, and you'll help scope and pursue new frameworks, starting with NIST 800 53 and the NIST AI RMF, as Vultr brings them into the program. You'll join an existing team of two ICs, a Compliance Analyst and a GRC ",
+    "posted": "Fri, 18 Dec 2026 10:40:06 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-18T12:23:01.571203+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent",
+    "source": "WeWorkRemotely",
+    "title": "TRM Labs: Senior AI Automation Engineer - Talent",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-ai-automation-engineer-talent?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n \n\n Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Opportunity What if AI agents could run the entire operational engine behind recruiting, giving humans more time to do what they do best: build relationships, exercise judgment, and inspire exceptional people to join them? At TRM Labs, we're building toward that future. You'll architect an ecosystem of autonomous, interconnected AI agents that own recruiting operations end to end, from launching a search and building qualified talent pipelines to orchestrating interviews and delivering an exceptional candidate experience. You'll tackle complex engineering challenges spanning multi-agent orchestration, persistent memory, autonomous planning, continuous learning, and human oversight. With direct access to the people operating your systems, you'll see your work translate into measurable business outcomes. This is an opportunity to pioneer a new model for how humans and AI work together, while accelerating TRM's ability to build the teams advancing our mission to build a safer financial system. The impact you will have: Architect and build autonomous, goal-oriented Job Agents that develop search strategies, orchestrate specialized agents, monitor performance, diagnose bottlenecks, and adapt their execution to achieve hiring outcomes. Develop specialized agents that own complex recruiting workflows across talent research, sourcing, personalized candidate engagement, interview coordination, search intelligence, and candidate support. Build the foundational infrastructure for a multi-agent ecosystem, including persistent memory, shared intelligence, context management, ",
+    "posted": "Fri, 18 Dec 2026 10:20:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-18T12:23:51.494072+00:00"
   }
 }
