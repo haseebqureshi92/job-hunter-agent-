@@ -22194,5 +22194,53 @@
     "pitch": "Hi Cribl team, I\u2019m a full-stack and systems-focused engineer with deep experience in distributed data querying, performance optimization, and AI tooling. Cribl Search's decentralized approach to querying observability data directly at the edge aligns with my background in architecting high-throughput data processing pipelines and performant backend services. I have built complex search and retrieval interfaces that interact with federated data stores, optimizing execution plans and query latency for analytical workloads. I can help scale your distributed query engines, streamline telemetry pipelines for downstream AI agents, and build robust web interfaces to visualize operational data efficiently. Let\u2019s connect to discuss how I can contribute.",
     "status": "new",
     "found_at": "2026-12-19T11:51:13.226551+00:00"
+  },
+  "remoteok-1139237": {
+    "id": "remoteok-1139237",
+    "source": "RemoteOK",
+    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+    "company": "CrowdStrike",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u00e2\u0080\u0099re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike is hiring a Sr. Software Engineer on the Infrastructure team to help grow our global team of engineers focused on developing tools to build, deploy, observe, and maintain a first class, highly available cloud platform at massive scale. This is a software development role where candidates with a strong background in full stack development, DevOps, and Golang will shine. The Infrastructure team is responsible for building and operating CrowdStrike's internal cloud management platform.  We build and operate the tools that enable other CrowdStrikers to confidently ship code. We're a small, remote-first team of full stack engineers building APIs and UIs in Go and TypeScr",
+    "posted": "2026-12-18T14:00:12+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-19T16:50:21.769125+00:00"
+  },
+  "remoteok-1139236": {
+    "id": "remoteok-1139236",
+    "source": "RemoteOK",
+    "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+    "company": "Motorola Solutions",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+    "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We\u00e2\u0080\u0099re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that\u00e2\u0080\u0099s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI. Job Description We're looking for two Senior Full Stack Engineers to build features end to end across our Angular frontend, .NET backend and data layer. A large part of our roadmap is the AI Chat, so you'll also work on LLM-powered features: grounding the model in our data, tool calling, accuracy and explainability. You'll work closely with our Data Engineers, our SDET and the other Full Stack Engineers who build the AI Chat. LLM experience isn't required. If you're a strong full stack engineer who is curious about AI and wants to grow in it, we'd like to hear from you. Key Responsibilities Full stack features: Design, build and ship features across an Angular (NgRx) frontend and .NET REST APIs, from UI to database. AI Chat: Extend our natural-language-to-SQL assistant: prompt and system-instruction tuning, schema/ontology grounding, retrieval (R",
+    "posted": "2026-12-18T13:40:09+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-19T16:50:27.912496+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency",
+    "source": "WeWorkRemotely",
+    "title": "EVERSANA: VP, Product Design \u2013 AI Agency",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Chicago, IL, United States\n \n\n Company Description EVERSANA INTOUCH\u00ae\u202fis a global, full-service marketing agency network serving the life sciences industry, and is the first \u2013 and only \u2013 agency network to be part of a fully integrated commercialization platform through EVERSANA\u00ae. We provide next-generation creative and media services, enterprise solutions and data analytics services for clients.\u00a0 We get fired up when people talk about getting\u2014and staying\u2014healthy. That\u2019s where we find our inspiration: in the very human experiences of patients, doctors, and even each other. Then, we collaborate on ways to make caring for one\u2019s health more achievable, connecting patients and physicians with the information and tools they need.\u00a0 We embrace diversity in backgrounds and experiences. Improving patient lives around the world is a priority, and we need people from all backgrounds and swaths of life to help build the future of the healthcare and the life sciences industry. We believe our people make all the difference in cultivating an inclusive culture that embraces our cultural beliefs.\u202f\u00a0 Job Description The VP, Product Design \u2013 AI Agency will define and deliver the user experience for EVERSANA\u2019s AI Agency Platform. This role will be responsible for designing intuitive, compliant, and scalable user interfaces for both internal EVERSANA users and external pharmaceutical brand teams. The ideal candidate combines enterprise UX design expertise with an understanding of AI workflows and human-in-the-loop (HITL) interactions to create experiences that are both intelligent and trustworthy. ESSENTIAL DUTIES AND RESPONSIBILITIES: \nOur employees are tasked with delivering excellent business results through the efforts of their teams.\u00a0 These results are achieved by: User Experience & Interface Design Design and deliver end-to-end UX flows for the AI Agency Platform \u2014 from internal operators and reviewers to client-side brand teams. Create user journeys, wireframes, proto",
+    "posted": "Sat, 19 Dec 2026 12:40:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-19T16:50:33.935141+00:00"
   }
 }
