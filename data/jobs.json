@@ -22292,5 +22292,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-20T11:52:20.235835+00:00"
+  },
+  "remoteok-1139306": {
+    "id": "remoteok-1139306",
+    "source": "RemoteOK",
+    "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
+    "company": "NVIDIA",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
+    "description": "We are looking for a  Senior Software Engineer  to become part of our storage management plane team. The management plane is a web-based application crafted to provide our storage customers the capabilities to handle and supervise our distributed storage infrastructure. Our team is continually dedicated to acquiring and implementing ground breaking technologies to overcome obstacles and innovate solutions for improving our ability to handle large clusters of machines efficiently. What You Will Be Doing: Maintain and develop Kubernetes operators and our Container Storage Interface (CSI) plugin. Develop a web-based solution that manages, operates and monitors our distributed storage. Work closely with other teams to define and implement new APIs. What We Need to See: B.Sc., M.Sc. or Ph.D. in Computer Science, or related discipline, or equivalent experience. 8+ years of experience in web development ( both client and server ) Proven experience with Kubernetes (K8s), including developing or maintaining operators and/or CSI plugins. Experience scripting with  Python, Bash  or similar.  Experience with nodejs is a must At least 5 years of experience working in a  Linux OS  environment You\u00e2\u0080\u0099re smart and a quick learner You do what it takes to get the job done Passionate about coding and big challenges Ways to stand out from the crowd: NodeJS  for the server side: dominant modules are async & express . Kafka, MongoDB, K8s JavaScript  frameworks:  React, jQuery, c3j HTML5, CSS3, Bootstrap and Websockets;  Scripting ( Python and Bash) as well as Git and Linux NVIDIA has continuously reinvented itself over two decades. NVIDIA\u00e2\u0080\u0099s invention of the GPU in 1999 sparked the growth of the PC gaming market, redefined modern computer graphics, and revolutionized parallel computing. More recently, GPU deep learning ignited modern AI \u00e2\u0080\u0094 the next era of computing \u00e2\u0080\u0094 with the GPU acting as the brain of computers, robots, and self-driving cars that can perceive and understand the world",
+    "posted": "2026-12-20T04:00:08+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-21T04:55:11.401050+00:00"
   }
 }
