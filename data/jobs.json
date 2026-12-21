@@ -22308,5 +22308,69 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-21T04:55:11.401050+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai",
+    "source": "WeWorkRemotely",
+    "title": "Thomson Reuters: Director, Solution Architect, Marketing AI",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-director-solution-architect-marketing-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States of America, Eagan, Minnesota\n \n\n Job Description This Director sets the technical architecture that lets Marketing and Communications use AI across the board. The strategy and priorities are set; this role makes sure what we build fits together, meets enterprise standards, and does not have to be rebuilt in a year.\u00a0 You own the solution architecture for marketing AI across the martech, analytics, creative and digital environment. You work with Engineering, Analytics, and other stakeholders across Marketing and technology so that what marketing builds aligns with the broader enterprise architecture. You work hand in hand with program management to understand what marketers need, Forward Engineering to decide what comes next for the AI platform and technical program management to implement it. You are the person who brings these pieces into one coherent picture and gets the teams that own them to build to it.\u00a0 This is a senior technical leadership role. You are accountable for architecture direction and decisions at Director level, you represent marketing in enterprise architecture forums, and you stay close enough to the technology to review designs and prototype when it matters. Much of the work depends on teams you do not own, so influence and clear interfaces matter as much as technical depth.\u00a0 Success is a documented target architecture that teams actually build to, integrations that hold up in production, no late surprises from enterprise architecture and security reviews, and a shared AI platform roadmap that marketing and Forward Engineering both stand behind.\u00a0 Key Responsibilities\u00a0 Architect AI across martech, analytics creative and digital environment \u00a0 Define and own the target-state solution architecture for AI across the martech, analytics, creative and digital environment: how AI skills, agents, data, and martech platforms connect end to end.\u00a0 Map the current martech, analytics, creative and digital stack, decide where AI plu",
+    "posted": "Mon, 21 Dec 2026 12:05:00 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-21T14:44:08.532876+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-business-data-analyst": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-business-data-analyst",
+    "source": "WeWorkRemotely",
+    "title": "Thomson Reuters: Business & Data Analyst",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-business-data-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States of America, Eagan, Minnesota\n \n\n Job Description I n the role of  Scaled Customer Success Analytics Manager,  you will own the measurement and analytics framework for scaled customer-success programs, connecting customer engagement, product adoption, retention, growth, and business outcomes. You will define standardized metrics and data sources, build dashboards and reporting tools, and use cohort, funnel, segmentation, attribution, and control-group analyses to measure the impact of onboarding, lifecycle campaigns, webinars, training, and other digital customer programs. Key Responsibilities Own the outcome framework for Scaled Customer Success, linking engagement, adoption, growth, and retention, and maintain a metric dictionary with definitions, sources, owners, and measurement periods. Set and document the standard data source for each metric, drive resolution of data gaps between sources, and validate AI-assisted analyses against source data before they are shared. Design and run control-group and matched-cohort analyses so every reported outcome includes a comparison baseline. Produce monthly and quarterly performance tracking, reusable templates, dashboards, and interactive analysis artifacts that give leaders a consistent view across key metrics, connecting the data to business outcomes. Develop attribution models that connect scaled strategies, such as lifecycle campaigns, onboarding, webinars, and training, NPS, customer health, adoption, retention, lead conversion, and expansion. Quantify the impact of Scaled Customer Success programs. Build segmentation, journey and funnel views, and program effectiveness analysis, including cohort and exception-based views that help leaders prioritize where to act. Partner cross-functionally with Customer Success, Revenue Operations, Data & Analytics, Marketing Technology, Product, and Finance to source and deliver the data and insights critical to outcomes, document tables and joins across ",
+    "posted": "Mon, 21 Dec 2026 12:04:20 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-21T14:44:10.581938+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing",
+    "source": "WeWorkRemotely",
+    "title": "NVIDIA: Senior Software Engineer, Fault Tolerant Quantum Computing",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-fault-tolerant-quantum-computing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US, CA, Remote\n \n\n NVIDIA\u2019s CUDA-Q Architecture and FTQC Development team is looking for a Senior Software Engineer to shape how we build and validate software for fault-tolerant quantum computing. We\u2019re seeking strong C++ and Python skills, experience architecting complex software systems, and a research background in quantum error correction (QEC). You\u2019ll be accountable for core components of the CUDA-Q fault-tolerant software platform from design through deployment. We\u2019ll work with researchers and hardware partners to make QEC methods usable in simulation and on quantum systems. You\u2019ll explore how AI models and agents can help us prototype and test software, and design representations that make QEC protocols easier to implement and verify. Where could new development tools help us move faster, and how would you test whether they improve the result? We\u2019d love to hear from you! What You\u2019ll Be Doing: Be accountable for bringing C++ and Python components through design, implementation, integration, release, and deployment. Diagnose and resolve issues in the workflows that use them. Design APIs and representations that capture the details of QEC codes and protocols needed for simulation, hardware execution, and automated verification. Explore how AI models and agents can help us prototype components, generate tests, and compare designs. Use independent checks to evaluate their outputs before we rely on them. Work with researchers, compiler and runtime engineers, and hardware partners to validate implementations against reference models, simulations, or experimental data. Build reproducible benchmarks and end-to-end tests to measure logical error rates, latency, and throughput. What we need to see: 8+ years of experience in software engineering, with strong C++ and Python skills and hands-on experience designing, developing, and supporting software libraries or systems. Strong software architecture and engineering skills, including modular design, API de",
+    "posted": "Mon, 21 Dec 2026 12:01:44 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-21T14:44:11.431266+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse",
+    "source": "WeWorkRemotely",
+    "title": "ACT Education Corp.: Lead Software Engineer - Data Warehouse",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/act-education-corp-lead-software-engineer-data-warehouse?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Iowa City, Iowa, United States\n     URL:   https://act.org \n \n\n At ACT, Your Work Makes a Difference \n\n Education has power \u2013 a power that changes lives forever. It creates opportunities that lift up individuals, their families, and sparks societal change that echoes through generations to come. From our grassroots we have fought the good fight for inclusivity in education, and we remain devoted to helping anyone who struggles to access that power. This is what matters to us and we must do better -- we\u2019ve never been more sure of our purpose. \n\n ACT team members are part of an organization dedicated to a mission that has never been more important: Helping people achieve education and workplace success. Advancing that mission within our organization, by helping our team members achieve education and workplace success of their own, is core to our values. ACT values a diverse workplace and is committed to fostering an inclusive, equitable environment in which every team member has an equal opportunity to grow. \n\n We want our team members to have the well-being and confidence they need to do their best work, in an environment where both they and ACT thrive. To support this, our total rewards include company paid life insurance, medical, dental, vision, flexible health and dependent spending accounts, 401(k) retirement savings with company match, paid holidays, paid time off, and so much more. You can find a comprehensive list of our benefits  here . \n\n We are seeking a  Lead Software Engineer - Data Warehouse  to help us fulfill that mission. \n\n The Lead Software Engineer for the Data Warehouse team is responsible for the design, development and support of the enterprise-wide Snowflake data warehouse and the web applications, APIs, and AWS serverless functions built around it. The job includes development in DBT, Airflow (using Cosmos), Python, Streamlit, REST APIs, and AWS Lambda, with Bitbucket for source control and Jenkins for builds. This role will pa",
+    "posted": "Mon, 21 Dec 2026 11:48:00 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-21T14:44:12.197393+00:00"
   }
 }
