@@ -22484,5 +22484,53 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-22T13:46:58.905279+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9",
+    "source": "WeWorkRemotely",
+    "title": "Lemon.io: Senior React Full-stack Developer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  New York, NY\n     URL:   https://lemon.io \n \n\n Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We\u2019ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. \n Two ways to work with clients \n \n Contract:  most roles are contract-based. You join the client\u2019s team and work as part of it. \n Direct hire:  some clients hire engineers full-time, and we support you through the process. \n \n Because companies trust our vetting, applying through  Lemon.io  is often a shortcut. You get to the client faster than going through their full hiring process on your own. \n What you get \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team\u2019s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n Who we\u2019re looking for Senior React & Python Developers with: \n \n 5+ years of software development experience. \n Relevant commercial experience, meeting one of these combinations: React.js 3+ years & Python 3+ years React.js 2+ years & Python 5+ years React.js 5+ years & Python 2+ years \n Experience with AWS, GCP, or Azure is required. \n \n Apply  here \n Senior Node & React Developers with: \n \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-ass",
+    "posted": "Tue, 22 Dec 2026 18:58:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-22T22:52:28.396248+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/vultr-manager-forward-deployed-engineering-operations": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/vultr-manager-forward-deployed-engineering-operations",
+    "source": "WeWorkRemotely",
+    "title": "Vultr: Manager, Forward Deployed Engineering Operations",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/vultr-manager-forward-deployed-engineering-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world\u2019s largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance premiums for employee medical, dental and vision plans. 401(k) plan that matches 100% up to 4%, with immediate vesting Professional Development Reimbursement of $2,500 each year 11 Holidays + Paid Time Off Accrual + Rollover Plan Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year $500 stipend for remote office setup in first year + $400 each following year Internet reimbursement up to $75 per month Gym membership reimbursement up to $50 per month Company paid Wellable subscription Join Vultr Vultr is seeking a highly skilled and experienced Manager, Forward Deployed Engineering Operations to lead the 24/7 engineering team behind our largest AI infrastructure customers.  The ideal candidate is a hands-on infrastructure leader who has run shift-based, around-the-clock engineering or operations teams and can troubleshoot GPU, bare metal, and high-performance networking issues alongside them.  This is a highly visible role in a high-growth technology company, which will require deep technical credibility, calm leadership during live incidents, and a talent for building teams that perform as well at 3 a.m. as at noon.  This is your opportunity to join our fast growi",
+    "posted": "Tue, 22 Dec 2026 19:00:21 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-22T22:52:28.985379+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist",
+    "source": "WeWorkRemotely",
+    "title": "Hopper: Senior IT Operations Specialist",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/hopper-senior-it-operations-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  India - Remote\n \n\n About the Role Customer advocacy is at the heart of Hopper, and customer service is an important driver of core business metrics, in particular retention and lifetime customer value.  As a Senior IT Operations Specialist, you will be vital in ensuring that Hopper's customer service tools are optimized from a process, maintenance and operational perspective, so the needs of our service delivery teams and our fast-paced business are met.  You will join our CS Systems team under the CS Enablement group, owning and managing all aspects of the maintenance and continuous improvement of a customer service technology stack of over 50 platforms and partner portals. \u00a0 What would your day-to-day look like Build strong partnerships with different teams across the organization in order to contextualize the product, technical and service delivery groups in their mission to provide excellent service to Hopper users across all verticals Manage Level 2 support, which involves third-party coordination and communication Manage user access across CS platforms, including onboarding, role changes, offboarding and periodic access reviews Manage cases end to end, from routine requests to complex or out-of-playbook situations Review pull requests to CS systems repositories from engineers and teammates: assess impact and risk, give feedback, and approve, request changes or decline Manage and consistently update Systems Team playbook and standard SOP documentation Own device and password management across the CS technology stack Manage installations, upgrades and configurations of CS platforms, both by troubleshooting and by assisting in the development of departmental policies and best practices Monitor, review and consistently optimize processes and platform settings, including both CRM integrations and in-house automation Assist in the maintenance of documentation related to tool settings, troubleshooting steps and escalation points for all platforms, in o",
+    "posted": "Tue, 22 Dec 2026 18:20:20 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-22T22:52:29.599766+00:00"
   }
 }
