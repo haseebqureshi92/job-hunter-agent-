@@ -22436,5 +22436,53 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-22T00:21:42.912262+00:00"
+  },
+  "remoteok-1139350": {
+    "id": "remoteok-1139350",
+    "source": "RemoteOK",
+    "title": "Full Stack Engineer II - Infrastructure Team (Remote)",
+    "company": "CrowdStrike",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-ii-infrastructure-team-remote-crowdstrike-1139350",
+    "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn\u00e2\u0080\u0099t changed \u00e2\u0080\u0094 we\u00e2\u0080\u0099re here to stop breaches, and we\u00e2\u0080\u0099ve redefined modern security with the world\u00e2\u0080\u0099s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We\u00e2\u0080\u0099re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike is hiring a Software Engineer on the Infrastructure team to help grow our global team of engineers focused on developing tools to build, deploy, observe, and maintain a first class, highly available cloud platform at massive scale. This is a software development role where candidates with a strong background in full stack development, DevOps, and Golang will shine. The Infrastructure team is responsible for building and operating CrowdStrike's internal cloud management platform. We build and operate the tools that enable other CrowdStrikers to confidently ship code. We're a small, remote-first team of full stack engineers building APIs and UIs in Go and TypeScript. ",
+    "posted": "2026-12-21T02:20:09+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-22T13:45:25.535720+00:00"
+  },
+  "remoteok-1139344": {
+    "id": "remoteok-1139344",
+    "source": "RemoteOK",
+    "title": "Sr. Machine Learning Scientist (R14403)",
+    "company": "Oportun",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-machine-learning-scientist-r14403-oportun-1139344",
+    "description": "Who We Are \n Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually. The Opportunity  \n We\u00e2\u0080\u0099re looking for a Senior Machine Learning Scientist to lead scientifically complex initiatives where the business problem, data requirements, or solution approach may initially be unclear. \n In this role, you\u00e2\u0080\u0099ll determine the scientific strategy for complex initiatives, establish the path from ambiguity to evidence, guide delivery, and help develop the capabilities of other scientists. You\u00e2\u0080\u0099ll remain directly involved in modeling, experimentation, code, and the interpretation of results while providing technical leadership across the work. \n This is a senior individual contributor role for someone who is comfortable solving consequential problems where the right analytical or machine learning approach is not obvious at the outset. You\u00e2\u0080\u0099ll help determine when machine learning is appropriate, when simpler analytical methods are more effective, and when additional data or experimentation is needed before moving forward. \n At Oportun, we move fast and we hold each other to a high bar. If you care about doing your best work while actually moving the needle for real people, you'll fit right in. \n What You'll Do  \n Your day-to-day \n \n You\u00e2\u0080\u0099ll work with stakeholders to frame ambiguous business problems and determine whether machine learning, a simpler analytical approach, or additional data collection is the right path. \n You\u00e2\u0080\u0099ll establish the scientific approach, sequence of experiments, success criteria, and major technical milestones",
+    "posted": "2026-12-21T00:20:07+00:00",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-22T13:46:55.648202+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract",
+    "source": "WeWorkRemotely",
+    "title": "NetworkTigers, Inc.: Senior PHP Developer, AI-assisted (part-time contract)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  San Mateo, California, USA\n     URL:   http://www.networktigers.com \n \n\n About us \n NetworkTigers was founded in 1996 and is based in San Mateo, California. We sell new and refurbished enterprise networking equipment (Cisco, Meraki, Juniper, Aruba, Fortinet) through our own Shopify store, Amazon and eBay. Our business runs on Rastro, an in-house PHP system that handles inventory, listings, sales, purchasing, shipping and accounting. It is ours, it works, and it needs someone who wants to make it better. \n The role \n You will maintain and extend Rastro: fixing bugs, building new features, and keeping our marketplace and carrier connections working. You work directly with our lead developer and the owner. You will mostly work on your own, so you need to be able to take a task, ask the right questions and finish it without being chased. \n We work with AI every day, and so should you. We want someone who uses tools like Claude Code to read unfamiliar code fast, write tests and ship clean changes, and who checks the AI's work instead of trusting it. \n What you'll work on \n \n Plain PHP (no framework) with mysqli, on Linux and Apache \n MariaDB, about 500 tables, with real business data in them \n JSON and REST integrations: Shopify, Amazon, eBay (including the move to eBay's new Listing API), FedEx and UPS \n JavaScript, HTML and CSS on the front end \n Cron jobs, scripts and database migrations \n GitHub for code, Taiga for tasks \n \n You have \n \n Five or more years of professional PHP and SQL \n Experience working in a large codebase someone else wrote, and you like learning it \n Hands-on use of AI coding tools on real projects, with examples you can talk about \n Good habits around security, backups and testing before anything goes live \n Clear written English \n \n Hours and time zone \n We want coverage close to around the clock, so European hours are welcome, as are the Americas. You set fixed working hours, keep to them, and reply to messages within 2 hours whi",
+    "posted": "Tue, 22 Dec 2026 04:09:26 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-22T13:46:58.905279+00:00"
   }
 }
