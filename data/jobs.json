@@ -22609,5 +22609,69 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-23T13:29:16.659263+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-firmware-engineer-networking": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-firmware-engineer-networking",
+    "source": "WeWorkRemotely",
+    "title": "NVIDIA: Senior Firmware Engineer, Networking",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-firmware-engineer-networking?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US, CA, Santa Clara\n \n\n We are looking for an excellent Senior Firmware Engineer to join the Firmware team. The NVIDIA Firmware team develops groundbreaking networking features for AI, cloud, HPC and storage. We drive the data growth of the world\u2019s biggest companies. With many hardworking engineers around the globe, the work environment is complex, results-oriented and fast paced. You will learn how a big software project is operated, maintained, qualified and released, and how Hardware and Firmware are developed What you will be doing: Work closely with the architecture and different software and hardware design teams. Implement new features for NVIDIA NIC and Switch firmware. Develop verification tests for advanced features in a highly complex and sophisticated Firmware testing environment. Collaborate with multi-functional teams including chip design, board designers, Silicon, SW and program managers to debug any FW/validation issues. Heavily involved with the early modeling and simulation required to produce our outstanding products including schematic and layout reviews on next generation board designs. What we need to see: Bachelor's or master's Degree in Electrical/Computer Engineering, or equivalent experience. 8+ years of experience in Firmware. Strong C/C++ and OOP capabilities. Excellent Data analysis, debugging and problem-solving skills. Strong understanding of digital design, computer architecture, Linux, drivers and CPU/GPU/SOC architecture. Familiar with the fundamentals of Linux scripting languages and python hands-on. Strong analytical, debugging and problem solving skills. Motivated and independent with strong communication skills. Ways to stand out from the crowd: Coding and automation skills in scripting languages like Python. Experience with RISCV architecture and verification. Ability to multitask and prioritize in a fast paced environment. Strong interpersonal and communication skills and ability to work effectively across diff",
+    "posted": "Wed, 23 Dec 2026 18:20:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T22:44:14.316986+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Unisys: Monitoring and observability - US region - Software Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote, PA, United States of America\n \n\n What success looks like in this role:  Role summary We are looking for an Observability & Monitoring Engineer to help keep our clients\u2019 infrastructure, applications and cloud services healthy and visible. Working within the Monitoring and Event Management team, you will watch over enterprise environments using infrastructure monitoring tools such as SolarWinds and Nagios XI, together with modern observability platforms such as Datadog, LogicMonitor and Site24x7. You will respond to alerts, triage events, onboard new devices and services into monitoring, and help turn raw metrics, logs and traces into dashboards and insights that operations teams can act on. This is a learning-focused role for an early-career engineer. You will work under the guidance of senior engineers, follow established runbooks and standards, and build depth across multiple monitoring and observability toolsets. Key responsibilities Monitoring and event management Monitor the health, availability and performance of servers, network devices, storage, databases, applications and cloud resources through monitoring consoles and dashboards. Acknowledge, validate and triage alerts within defined SLAs; separate genuine incidents from false positives and noise. Create, update and route incidents in the ITSM tool (e.g., ServiceNow) with accurate priority, impact and diagnostic detail. Perform first-level troubleshooting using runbooks (connectivity checks, service status, resource utilization, log review) and escalate to L2/L3 resolver groups when needed. Support major incident bridges by providing real-time monitoring data, timelines and status updates. Tool administration and onboarding Onboard new devices, hosts, applications and cloud accounts into SolarWinds (NPM, SAM), Nagios XI and SaaS observability platforms; install and configure agents and collectors. Configure monitoring templates, thresholds, polling intervals, maintenance windows and a",
+    "posted": "Wed, 23 Dec 2026 17:40:21 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T22:45:35.636869+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/browserstack-lead-growth": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/browserstack-lead-growth",
+    "source": "WeWorkRemotely",
+    "title": "BrowserStack: Lead- Growth",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/browserstack-lead-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Mumbai Remote\n \n\n Who are we and what do we do? BrowserStack is the world\u2019s leading cloud-based software testing platform, empowering over 50,000 customers\u2014including Amazon, Microsoft, Meta, and Google\u2014to deliver high-quality software at speed. Founded in 2011 by Ritesh Arora and Nakul Aggarwal, the company has grown to support more than two million tests daily across 22 global data centers, providing instant access to 35,000+ real devices and browsers. With over 1,200 employees and a remote-first approach, BrowserStack operates at the intersection of scale, reliability, and innovation. Its suite of products spans manual and automated testing, visual regression, accessibility, and test management\u2014all designed to simplify the testing process for modern development teams. Behind the scenes, BrowserStack continues to push the boundaries with AI capabilities like smart test case generation and design, flakiness detection, auto-healing and more \u2014helping teams reduce maintenance overhead, debug faster, and catch issues earlier in the development lifecycle. Recognized for its innovation and growth, BrowserStack has been named to the Forbes Cloud 100 list for four consecutive years. With backing from investors like Accel, Bond, and Insight Partners, the company continues to expand its product offerings and global footprint. Joining BrowserStack means being part of a mission-driven team dedicated to shaping the future of software testing. Location:  This is a remote position; however, the role requires the candidate to be based in Mumbai. Role in a Nutshell: You will own the self-serve customer experience as well as key parts of the online sales funnel and self-serve revenue. A core focus of the role will be identifying high-intent users and building a scalable, qualified pipeline for the Sales team directly from the self-serve funnel. Desired Experience: Professional Experience:  4+ years of professional experience. We are looking for strong problem solvers w",
+    "posted": "Wed, 23 Dec 2026 17:20:25 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T22:46:10.378834+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us",
+    "source": "WeWorkRemotely",
+    "title": "M-Files: AI Solutions Engineer - US",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/m-files-ai-solutions-engineer-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Austin, Texas, United States\n \n\n APPLICATION WINDOW:  We encourage you to apply if interested. We will review applications on a rolling basis and keep candidates informed on next steps. Who We Are M-Files  is redefining how work gets done. Our context-first document management system offers purpose-built business use cases\u2014spanning universal and industry-specific workflows\u2014to enable secure collaboration, automate processes, and ensure governance. Unlike traditional systems, M-Files organizes content around the context of your business, connecting documents to related people, projects, and transactions. With our unique metadata-driven architecture, organizations can model content in line with their business processes, unify information across silos, and apply AI at scale. The result is greater productivity, reduced risk, and smarter, faster decisions for over 6,000 customers in 100+ countries.\u00a0 For more information, visit  www.m-files.com Summary of the Role  M-Files is building a company-wide capability to operationalize AI, turning promising LLM prototypes into secure, reliable, maintainable internal tools that materially improve how teams work.  As an  AI Solutions Engineer  in our  Internal AI Solution Development team , you'll be a hands-on builder, partnering with business leaders across Sales, Marketing, Revenue Operations, Customer Success, and other business functions to identify high-value workflows that can be accelerated with AI, reshape the underlying processes where needed, and build, deploy, and operate AI-enabled solutions end-to-end. This is  not  a traditional product software engineering role, nor is it a RevOps analytics role.  Instead, it is an execution-oriented AI engineering role embedded in the business. You\u2019ll move quickly from problem definition to production, building intelligent agents and workflow automations while applying the appropriate security, governance, risk controls, and compliance expectations required for intern",
+    "posted": "Wed, 23 Dec 2026 16:40:21 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T22:46:58.201941+00:00"
   }
 }
