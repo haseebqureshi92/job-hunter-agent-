@@ -22532,5 +22532,82 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-22T22:52:29.599766+00:00"
+  },
+  "remoteok-1139406": {
+    "id": "remoteok-1139406",
+    "source": "RemoteOK",
+    "title": "Business Finance Manager",
+    "company": "Lyzr Inc.",
+    "url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+    "description": "About Lyzr Lyzr is a Series A\u00e2\u0080\u0093backed enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into reliable, production-grade agentic workflows with strong controls around security, accuracy, and compliance. Recognized by Accenture and Harvard Business School\u00e2\u0080\u0093led innovation ecosystems, Lyzr works with global enterprises to reimagine complex workflows using agentic AI. We focus on making AI agents dependable at scale - so teams can replace fragmented tool stacks with a unified, governed intelligence layer. About the role The Finance team gives Lyzr's leaders a clear view of how the business is performing and where to invest next. As a Business Finance Manager, you own our business P&Ls, budgeting and forecasting, and unit economics, including inference and compute costs. You work directly with department heads and turn numbers into clear recommendations they can act on. This is a full-time role based in Bangalore. What you'll do Own the business P&Ls together with department heads Lead budgeting, forecasting, and variance analysis Track and explain unit economics, including inference and compute costs Build and maintain financial models in Excel or Google Sheets Report on SaaS and growth metrics such as ARR, NRR, cohort economics, gross margin, and CAC payback Partner with non-finance stakeholders and turn numbers into clear recommendations What we're looking for At least 4 years in business finance, FP&A, or corporate finance, ideally in a high-growth tech company Strong financial modelling skills in Excel or Google Sheets Experience with budgeting, forecasting, and variance analysis, and with owning P&Ls alongside department heads Solid grasp of SaaS and growth metrics: ARR, NRR, cohort economics, gross margin, and CAC payback Ability to partner with non-finance stakeholders and make clear recommendations from",
+    "posted": "2026-12-22T08:00:40+00:00",
+    "tags": [
+      "exec",
+      "design",
+      "saas",
+      "infosec",
+      "full stack",
+      "customer support",
+      "marketing",
+      "finance",
+      "c",
+      "cloud",
+      "excel",
+      "recruiter",
+      "full time",
+      "digital nomad"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T13:27:44.818121+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer",
+    "source": "WeWorkRemotely",
+    "title": "GliaCell Technologies: Junior Java Software Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Annapolis Junction, Maryland\n \n\n Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer who is ready for a\u00a0new challenge\u00a0that will\u00a0launch your career\u00a0to the next level?     Tired of being treated like a company drone?   Tired of promised adventures during the hiring phase, then dropped off on a remote contract and never seen or heard from the mothership again?   Our engineers were certainly tired of the same.\u00a0 \u00a0     At GliaCell our slogan is \u201cWe make It happen\u201d.     We will immerse you in the latest technologies.   We will develop and support your own\u00a0personalized training program to continue your individual growth.\u00a0   We will provide you with\u00a0work that matters\u00a0with our mission focused customers, and surround you with\u00a0a family of brilliant engineers.\u00a0       Culture isn\u2019t something you need to talk about\u2026if it just exists.\u00a0   If this\u00a0sounds interesting to you, then we\u2019d like to\u00a0have a discussion regarding your next adventure!\u00a0If you want to be a drone, this isn\u2019t the place for you.   We Make It Happen!   GliaCell Technologies focuses on Software & System Engineering in Enterprise and Cyber Security solution spaces. We excel at delivering stable and reliable software solutions using Agile Software Development principles. These provide us the capability to deliver a quick turn-around using interactive applications and the integration of industry standard software stacks.    GliaCell\u2019s Enterprise capabilities include Full-Stack Application Development, Big Data, Cloud Technologies, Analytics, Machine Learning, AI, and DevOps Containerization. We also provide customer solutions in the areas of CND, CNE, and CNO by providing our customers with assessments and solutions in Threat Mitigation, Vulnerability Exposure, Penetration Testing, Threat Hunting, and Preventing Advanced Persi",
+    "posted": "Wed, 23 Dec 2026 13:05:23 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T13:27:45.737815+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/vultr-forward-deployed-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/vultr-forward-deployed-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Vultr: Forward Deployed Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/vultr-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 countries for its flexible, scalable, global Cloud Compute, Cloud GPU, Bare Metal, and Cloud Storage solutions. In December 2024 Vultr announced an equity financing at a $3.5 billion valuation. Founded by David Aninowsky and self-funded for over a decade, Vultr has grown to become the world\u2019s largest privately-held cloud infrastructure company. Vultr Cares 100% company-paid insurance premiums for employee medical, dental and vision plans. 401(k) plan that matches 100% up to 4%, with immediate vesting Professional Development Reimbursement of $2,500 each year 11 Holidays + Paid Time Off Accrual + Rollover Plan Commitment matters to Vultr! Increased PTO at 3 year and 10 year anniversary + 1 month paid sabbatical every 5 years + Anniversary Bonus each year $500 stipend for remote office setup in first year + $400 each following year Internet reimbursement up to $75 per month Gym membership reimbursement up to $50 per month Company paid Wellable subscription Join Vultr Vultr is seeking a skilled Forward Deployed Engineer to give our largest AI infrastructure customers direct access to an empowered engineer within 5 minutes, at any hour.  The ideal candidate is an infrastructure or support engineer who enjoys working directly with customers and can troubleshoot GPU, bare metal, and networking issues quickly and methodically.  This is a highly visible role in a high-growth technology company, which will require strong technical fundamentals, clear communication under pressure, and a habit of owning problems until they are solved.  This is your opportunity to join our fast growing team and leave your mark on Vultr and the future of Cloud Inf",
+    "posted": "Wed, 23 Dec 2026 11:20:21 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T13:28:31.228482+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/tebra-senior-machine-learning-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/tebra-senior-machine-learning-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Tebra: Senior Machine Learning Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/tebra-senior-machine-learning-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States - Remote\n \n\n Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse.\u00a0We will only ask you to provide sensitive personal information through our official application portal \u2014 not via social media or text message. We do not conduct interviews via instant messaging. About the Role \n As a  Senior Machine Learning Engineer , you will build and improve the  machine learning models, AI agents, and reusable components  that power Tebra\u2019s platform across Care Delivery, Patient Experience, and Revenue Cycle Management.\u00a0 \n This is a  hands-on role  with end-to-end ownership of specific ML systems, from early experiments through deployment and ongoing improvement. You will use Tebra\u2019s healthcare data, feedback from practice staff, and real-world outcomes to help independent practices spend less time on manual work and make fewer errors. \n Your Area of Focus \n \n Partner with Product, Engineering, Data, and healthcare experts to  identify where automation can help , flag risks, and define how to measure success. \n Build and deploy models and AI agents  for healthcare workflows. Choose the simplest approach that works, using rules, predictive models, retrieval, or large language models (LLMs). \n Design experiments  that compare new approaches against a simple baseline. Test whether techniques such as supervised fine-tuning improve results enough to justify the added cost and complexity. \n Build data pipelines  that connect model decisions with human corrections and real-world outcomes. Check data quality and validate labels with domain experts before using them for training or evaluation. \n Evaluate model quality, agent behavior, and safety  before and after release. Track whether changes reduce errors, manual review, and time spent on each task. \n Write modular, maintainable code  with automated tests. Build reus",
+    "posted": "Wed, 23 Dec 2026 09:00:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-23T13:29:16.659263+00:00"
   }
 }
