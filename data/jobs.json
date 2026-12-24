@@ -22673,5 +22673,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-23T22:46:58.201941+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/sps-commerce-consultant-ii": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/sps-commerce-consultant-ii",
+    "source": "WeWorkRemotely",
+    "title": "SPS Commerce: Consultant II",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/sps-commerce-consultant-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Philippines\n     URL:   https://www.spscommerce.com \n \n\n Description: SPS Commerce is a leading provider of cloud-based supply chain management solutions, serving a global network of retail trading partners. We foster a collaborative and inclusive work environment where innovation and continuous improvement are highly valued. Join SPS Commerce and be part of a dynamic team that's transforming the global retail supply chain! Position Summary: Job Summary: The Consultant II works in a team of professionals responsible for developing standardized solutions for customers. This role will facilitate problem research, isolation, diagnosis, resolution and follow-up for customer change events, managing all escalated events appropriately, when necessary. Essential Responsibilities / Duties Execute installation, upgrades, testing, and system configuration as part of completing implementation project Perform post-sale initial technical implementation of technology products May consult with clients to analyze and verify operational needs, and to understand clients' business objectives and goals Inform customer and other stakeholders of project progress Conduct tasks and assignments as directed. Work under moderate supervision with some latitude for independent judgment Track progress of Implementation project(s). Ensure deadlines are met and scheduling issues resolved \u00a0 Minimum Requirements Bachelor's Degree with 2 years of related experience; or an advanced degree without experience; or equivalent experience Strong analytical, problem solving and troubleshooting skills Excellent organizational skills and ability to manage multiple projects concurrently Ability to apply, test, and re-configure data rules in order to produce desired results \u00a0 Preferred Experience 3-5 years professional business experience A balanced mix of skills: driver and facilitator, tactical leader and doer Familiarity with XML a plus Experience with text editing and data mapping tools In-dept",
+    "posted": "Thu, 24 Dec 2026 08:40:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-24T13:34:55.792389+00:00"
   }
 }
