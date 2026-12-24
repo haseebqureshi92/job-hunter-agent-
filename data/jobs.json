@@ -22689,5 +22689,37 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-24T13:34:55.792389+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana",
+    "source": "WeWorkRemotely",
+    "title": "Travoom: Principal Blockchain & Cryptocurrency Exchange Architect (Rust / Solana)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/travoom-principal-blockchain-cryptocurrency-exchange-architect-rust-solana?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Austin, TX, United States\n \n\n Company Description OleOle is building a global, football-first SuperApp that combines social networking, private messaging, digital payments, and a Mini Program ecosystem into one integrated platform. Inspired by the interconnected ecosystem pioneered by WeChat, OleOle is creating a digital home for football fans, clubs, national teams, creators, brands, and businesses worldwide. Football is our starting point, but our ambition extends well beyond sports content. We're building a platform where people can connect, communicate, discover, transact, and access services without leaving the OleOle ecosystem. Social Networking & Messaging At the center of OleOle is a global social network featuring microblogging, short-form video, personalized feeds, club and country communities, live scores, fixtures, standings, and real-time conversations. Our messaging platform includes private chat, voice and video communication, and AI-powered translation designed to eliminate language barriers between fans around the world. Wallet ID & Digital Identity Every registered user, team, and brand receives a unique internal Wallet ID that serves as the foundation of their identity across OleOle. This identity connects accounts, communities, Mini Programs, rewards, and financial services through a unified infrastructure. Wallet IDs are created automatically behind the scenes, allowing users to access the platform without needing to understand blockchain technology or manage cryptocurrency wallets. Payments, Stablecoins & Digital Assets OleOle is developing its own financial infrastructure, built around Rust microservices, digital wallets, transaction processing, and blockchain integration. Our long-term strategy includes peer-to-peer payments, merchant transactions, stablecoins, cross-border settlement, and cryptocurrency services. We're also creating two complementary tokens: OleX:  A Solana-based token intended for payments, purchases, merchan",
+    "posted": "Thu, 24 Dec 2026 19:00:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-24T22:39:06.473487+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp",
+    "source": "WeWorkRemotely",
+    "title": "Coupa: Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  San Francisco Bay Area, United States\n \n\n What You\u2019ll Do \u2022 \u00a0 \u00a0Collaborate with Product and Design teams to build new features. \u2022 \u00a0 \u00a0Find creative and elegant solutions to complex problems. \u2022 \u00a0 \u00a0Participate in code reviews to create a robust and maintainable codebase. \u2022 \u00a0 \u00a0Collaborate with Support and Professional Services teams to solve customer issues. \u2022 \u00a0 \u00a0Work in an agile environment where quick iterations and good feedback are a way of life. \u2022 \u00a0 \u00a0Help scale our platform as well as expand. \u2022 \u00a0 \u00a0Leverage AI-powered development tools aggressively to drive productivity as well as innovation. What You Will Bring to Coupa \n\n Minimum 5+ years of software development experience in Ruby on Rails or Java. \n Strong object-oriented design and analysis skills. \n Experience building REST APIs and micro-services. \n Solid understanding of commonly used design patterns. \n Experience working with React.js (or a similar JavaScript framework) and CSS. \n Experience working with databases such as MySQL, including a good understanding of performance and optimization. \n Hands-on experience with AI-assisted development tools, including Claude Code. \n Bachelor\u2019s degree (or above) in Computer Science Engineering or a related field. \n\n \n\n To apply:   https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "posted": "Thu, 24 Dec 2026 15:20:20 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-24T22:40:36.543340+00:00"
   }
 }
