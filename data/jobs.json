@@ -22721,5 +22721,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-24T22:40:36.543340+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor",
+    "source": "WeWorkRemotely",
+    "title": "Mindrift: Health Insurance Card Holder - Freelance AI Data Contributor",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mindrift-health-insurance-card-holder-freelance-ai-data-contributor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Sitka, Alaska, United States\n     URL:   https://jobs.workable.com/company/r7muFeAbcksMFWASJu45jA/jobs-at-mindrift \n \n\n Mindrift connects specialists with project-based AI opportunities for leading tech companies, focused on testing, evaluating, and improving AI systems.\u00a0Participation is project-based and is not an employment relationship. What this opportunity involves We're looking for contributors in the US to share redacted images of their own health insurance card. This project is about the card itself \u2014 its layout, fields, and design \u2014 not about your personal information. Personal details on the card \u2014 names (yours and any family members listed), member ID, date of birth, and your doctor's name \u2014 are covered automatically before anything is saved, and you check the result before you submit. The images help improve AI systems that read and understand documents. In this project, contributors may: Upload images of the front and back of their own US health insurance card: a photo of the physical card, or a screenshot of the digital card from their insurer's app or website; Check the preview of each card, where personal details are already covered, and decide whether to submit it; Add up to 4 different cards, one per task: for example, an older card or a card from a previous health plan; Submit clear images where the whole card is visible. If you have a US health insurance card and are comfortable sharing a redacted copy, apply to take part in this project. What we look for This opportunity is a good fit for people who have a US health insurance card and are open to a short-term, project-based collaboration. To take part, contributors will need: To be 18 or older and live in the US (no VPN while using Mindrift); A US health insurance card in their own name, current or expired, issued within the last 5 years; The physical card to photograph, or access to their digital card in their insurer's app or website. This opportunity is not suitable for cards i",
+    "posted": "Sat, 26 Dec 2026 00:40:20 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-26T05:23:05.960717+00:00"
   }
 }
