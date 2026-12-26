@@ -22785,5 +22785,37 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-26T12:47:16.039541+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588",
+    "source": "WeWorkRemotely",
+    "title": "Focused HR Solutions: A725-PeopleSoft Developer (100% Remote, EST Hours) - Job ID: 7588",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Atlanta, Georgia\n \n\n Job Description Job Description PeopleSoft Developer (100% Remote, EST Hours) \u2013 Job ID: 7588Location: 100% Remote (Must work EST time zone hours) Client Location:  Clemson, SC Duration:  Up to 12 months, with potential for extension. Our direct client is seeking a skilled PeopleSoft Developer to join their team for a fully remote opportunity. This role supports critical systems for a dynamic organization and requires expertise in PeopleSoft development and strong analytical skills. \u00a0 This job is w2 only no sub vendors are allowed. We can't work on a corp-to-corp basis; we will pay $5.00 an hour for the referral. Must be able to work on a W2 basis. No H1s or F1s are allowed, as we don't sponsor visas. Key Responsibilities Programming: Serve as an analyst for moderately complex or auxiliary systems. Design, code, test, document, implement, and troubleshoot moderately complex programs, modifications, or applications based on client specifications. Ensure all work is timely, accurate, and compliant with departmental or project standards. Application Analysis: Lead the analysis of business requirements to design technical solutions. Collaborate with users to gather requirements, coordinate testing, and migrate moderately complex applications to production. Provide customer training for implemented applications. Learn and apply business rules, technical design, and production requirements for complex subsystems under the direction of a lead analyst. Modify, test, and implement programs within subsystems as directed. Communication: Provide accurate resource estimates and progress updates to managers and clients. Required Skills (Ranked by Importance): PeopleTools Expertise: Proficient in App Designer, PeopleCode, Application Engine, SQR, Data Mover, and Security Setup. Experience with PeopleSoft Test Framework is a plus. Oracle SQL. PeopleSoft Reporting Tools: Skilled in Query and BI Publisher. PeopleSoft HR Experience: Extensive knowled",
+    "posted": "Sat, 26 Dec 2026 13:01:49 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-26T21:37:00.129398+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer",
+    "source": "WeWorkRemotely",
+    "title": "Focused HR Solutions: 8-11-.NET Developer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Denver, Colorado\n \n\n Job Description Job Description Remote - US Only, must be a Colorado resident to Apply. Our direct client has an opening for a .NET Developer\u00a0 62689 This position is up to 6 months with the option of extension, and the client is in\u00a0 Denver, CO \u00a0 2+ years of hands-on programming experience in application development. Education/Training: Undergraduate degree from an accredited college or university in information technology, computer science, or a related field. (Substitution of relevant experience for education is a possibility, at the hiring manager's discretion.) MINIMUM JOB  Functional/Technical  Knowledge & Skills: Minimum 2-years\u2019 experience with C#, .NET and SQL.\u00a0 Documented proficiency working on development platforms, using multiple programming languages. (Encourage applicant to provide copies of performance evaluations, letters of reference, etc.) Documented proficiency working collaboratively with teams across the software development life cycle. (Encourage applicant to provide copies of performance evaluations, letters of reference, etc.) Familiarity with delivering application prototypes and pilots in various project methodologies such as Agile and Waterfall. Familiarity with using Application Programming Interfaces to integrate systems or data sources. Proficiency in time and task management. Proficiency with Microsoft Office, Microsoft PowerPoint and Microsoft Excel. Licenses/Certifications  Required: No certifications are required; ITIL, Agile and DevOps are useful. By replying to this job advertisement, I agree I want to receive additional job advertisements from Focused HR Solutions, including email, phone and mail to the contact information I am submitting. I consent to Focused HR Solutions, its affiliates, third parties and partners processing my personal data for these purposes and as described in the Privacy Policy. I understand that I can withdraw my consent at anytime.\u00a0 FHR \n\n To apply:   https://weworkremote",
+    "posted": "Sat, 26 Dec 2026 13:00:53 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-26T21:37:49.970528+00:00"
   }
 }
