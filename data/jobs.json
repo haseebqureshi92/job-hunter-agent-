@@ -22817,5 +22817,59 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-26T21:37:49.970528+00:00"
+  },
+  "remoteok-1139531": {
+    "id": "remoteok-1139531",
+    "source": "RemoteOK",
+    "title": "Staff Machine Learning Scientist (R14406)",
+    "company": "Oportun",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+    "description": "Who We Are \n Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable credit, saved its members more than $2.5 billion in interest and fees, and helped its members set aside an average of more than $1,800 annually. The Opportunity  \n We\u00e2\u0080\u0099re looking for a Staff Machine Learning Scientist to provide scientific leadership across multiple teams, projects, and related technical domains at Oportun. \n In this role, you\u00e2\u0080\u0099ll identify recurring scientific challenges and develop shared methods, capabilities, and standards that improve the quality, speed, and consistency of machine learning delivery. You\u00e2\u0080\u0099ll partner with Product, Engineering, and Science leaders to establish scientific roadmaps, align technical approaches, and solve complex problems that individual teams cannot resolve independently. \n This is a hands-on individual contributor role that combines deep scientific expertise with cross-team technical leadership. You\u00e2\u0080\u0099ll remain directly involved in modeling, experimentation, prototyping, and technical reviews while mentoring experienced scientists and strengthening scientific practices across teams. \n Success in this role means increasing the adoption of reusable scientific methods, reducing duplicated effort, accelerating reliable ML delivery, and driving measurable improvements across multiple teams. \n At Oportun, we move fast and we hold each other to a high bar. If you care about doing your best work while actually moving the needle for real people, you'll fit right in. \n What You'll Do  \n Your day-to-day \n \n You\u00e2\u0080\u0099ll develop and drive a scientific roadmap for a shared problem area in partnership with Product, Engineering, and Science leaders. \n You\u00e2\u0080\u0099ll ident",
+    "posted": "2026-12-26T00:00:21+00:00",
+    "tags": [
+      "product"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-27T05:09:49.796759+00:00"
+  },
+  "remoteok-1139530": {
+    "id": "remoteok-1139530",
+    "source": "RemoteOK",
+    "title": "Full Stack Software Engineer",
+    "company": "SkyCell AG",
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+    "description": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely around the world, to ULD tracking for airlines. You'll own features from refinement to production, across backend and frontend, in a regulated environment where quality and reliability matter. \u00f0\u009f\u0093\u008d  Location:  We are open to candidates based anywhere within Poland, Spain and Romania, with  remote full working available within these countries .  Founded in Switzerland in 2012, SkyCell is transforming global pharmaceutical supply chains through a combination of advanced temperature-controlled containers, IoT connectivity, and digital solutions. Our integrated product ecosystem helps leading pharmaceutical companies reduce risk, improve operational efficiency, and ensure the safe delivery of life-saving medicines worldwide. Today, SkyCell operates at the intersection of hardware, software, data, and logistics - combining Swiss engineering excellence with a growing digital platform to shape the future of connected pharma supply chains. Why SkyCell? \u00f0\u009f\u008c\u00b1 Purpose-Driven Work: Make a real difference by contributing to a more sustainable future in global logistics and healthcare. \u00f0\u009f\u009a\u0080 Innovation at Heart: Work with cutting-edge technology and be at the forefront of supply chain innovation. \u00f0\u009f\u008c\u008e Stronger together: Join a supportive team of talented individuals from over 40 countries, where we work together every step of the way. \u00f0\u009f\u0092\u00a1 Growth Opportunities: We believe in investing in our people \u00e2\u0080\u0093 continuous learning and development are key pillars of SkyCell. \u00f0\u009f\u008f\u0086 Award-Winning Culture: Join a workplace recognized for its commitment to excellence with a \u00e2\u0080\u0098Great Place to work\u00e2\u0080\u0099 award, as well as a Platinum Ecovadis rating highlighting our sustainability and employee well-being. What You'll Do: You'll wo",
+    "posted": "2026-12-26T00:00:04+00:00",
+    "tags": [
+      "full stack",
+      "dev",
+      "design",
+      "react",
+      "front end",
+      "infosec",
+      "docker",
+      "technical",
+      "customer support",
+      "testing",
+      "marketing",
+      "quality assurance",
+      "finance",
+      "java",
+      "postgres",
+      "typescript",
+      "api",
+      "ops",
+      "sys admin",
+      "medical",
+      "engineer",
+      "backend",
+      "digital nomad"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-27T05:11:19.927753+00:00"
   }
 }
