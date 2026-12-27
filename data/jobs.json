@@ -22887,5 +22887,21 @@
     "pitch": "Hi VXForward team, I saw your need for an advanced Salesforce Agentforce developer to architect autonomous AI agents. As a full-stack and AI engineer, I specialize in building agentic workflows, custom prompt templates, and seamless API integrations that connect complex enterprise data layers to interactive systems. My background includes architecting secure backend services and integrating real-time context from systems like Data Cloud to drive reliable autonomous decision-making. I can step in immediately to design, test, and optimize your Agentforce implementations for high-throughput enterprise performance. Let's connect to discuss how I can help accelerate your deployment timeline.",
     "status": "new",
     "found_at": "2026-12-27T12:55:36.129017+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane",
+    "source": "WeWorkRemotely",
+    "title": "ClickHouse: Senior Cloud Platform Engineer - Control Plane",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/clickhouse-senior-cloud-platform-engineer-control-plane?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n \n\n About the Role The Control Plane Platform team is building the shared foundation that every product in ClickHouse Cloud is built and shipped on. We give ClickHouse engineering teams one place to own and deploy their product, remove the overhead of rebuilding common plumbing, and keep the customer experience consistent as the number of integrating teams grows. The team owns API gateways and API standards, shared platform services, deployment and infrastructure patterns, testing and CI, local developer experience and Control Plane observability. Key Responsibilities: Design, implement and maintain scalable, highly available, and secure cloud-based infrastructure in AWS (EKS, SQS, DocumentDB, Redis, PostgreSQL, Lambdas) Experience with containerization technologies (Docker, Kubernetes) and orchestration platforms. Automate the provisioning of cloud infrastructure using Infrastructure as Code (IaC) tools such as Terraform, AWS CDK, CloudFormation, or ARM templates. Define and implement strategies for load balancing, auto-scaling, disaster recovery, and failover for cloud environments. Collaborate with cross-functional teams to ensure seamless integration, scalability, and security of cloud environments. Enhancing DevX Helping with instrumentation of cloud monitoring and alerting solutions Work with the security team to implement security best practices, including identity and access management (IAM), network security, encryption, and compliance controls within the cloud infrastructure. Identify and correct bottlenecks and fix bugs. Required Skills and Qualifications: 6+ years of experience in cloud infrastructure engineering or related roles. Strong proficiency in Kubernetes, SQS, RDBMS, Node.JS Deep understanding of cloud architecture, networking, and security. Proven experience designing and operating large-scale public and internal APIs. Excellent problem-solving skills and attention to detail. Knowledge of CI/CD pipelines. Preferred ",
+    "posted": "Sun, 27 Dec 2026 17:00:22 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 3,
+    "pitch": "I saw your opening for the Control Plane Platform team and wanted to reach out. While my background spans full-stack engineering, I have deep production experience building and automating scalable cloud infrastructure and internal platform tooling. I regularly work with AWS (EKS, PostgreSQL, Redis, Lambda), containerization via Docker and Kubernetes, and automated provisioning using Terraform. My focus on designing robust API gateways, streamlining CI/CD pipelines, and improving developer experience aligns directly with your mission to eliminate redundant plumbing for ClickHouse Cloud services. I would welcome the opportunity to discuss how my systems engineering and platform background can support your control plane reliability.",
+    "status": "new",
+    "found_at": "2026-12-27T22:01:15.426999+00:00"
   }
 }
