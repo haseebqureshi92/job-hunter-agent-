@@ -22871,5 +22871,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-27T05:11:19.927753+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/vxforward-salesforce-developer-remote": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/vxforward-salesforce-developer-remote",
+    "source": "WeWorkRemotely",
+    "title": "VXForward: Salesforce Developer - Remote",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/vxforward-salesforce-developer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n     URL:   https://vxforward.com \n \n\n \n   Join our innovative team and help us in shaping the future of Technology! About Us: VXForward is a leading technology solutions provider that helps to create a business value with innovative and cost-effective services across different industries. Why Join Us: \n \n Exciting Projects, Meaningful Impact \n Continuous Learning and Growth \n State-of-the-Art Technologies \n Collaborative Team Environment \n Make a Real Difference \n Work-Life Balance \n \n Responsibilities: \n \n \n Agentforce Architecture & Development:  Design, configure, and deploy advanced Agentforce AI agents tailored to complex business requirements and interactive workflows. \n \n Customization & Integration:  Build custom actions, prompt templates, and seamless integrations between Agentforce, Salesforce Data Cloud, and external systems to ensure AI agents have the context and capabilities needed to execute tasks. \n \n Optimization & Troubleshooting:  Act as the primary technical escalation point for Agentforce, monitoring agent performance, refining conversational flows, and optimizing autonomous decision-making logic. \n \n Technical Delivery:  Lead end-to-end technical delivery within a fast-paced environment, ensuring scalable and secure implementations aligned with enterprise best practices. \n \n \n Required Qualifications & Technical Skills: \n \n \n Primary Skill:  Salesforce Agentforce (Advanced level strictly required). \n \n Role Experience:  Proven track record as a Senior Developer with deep expertise in AI-driven CRM solutions, LLM integrations, and automated workflows. \n \n VXForward is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, age, national origin, disability, family care or medical leave status, genetic information, veteran status, ",
+    "posted": "Sun, 27 Dec 2026 08:40:29 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 7,
+    "pitch": "Hi VXForward team, I saw your need for an advanced Salesforce Agentforce developer to architect autonomous AI agents. As a full-stack and AI engineer, I specialize in building agentic workflows, custom prompt templates, and seamless API integrations that connect complex enterprise data layers to interactive systems. My background includes architecting secure backend services and integrating real-time context from systems like Data Cloud to drive reliable autonomous decision-making. I can step in immediately to design, test, and optimize your Agentforce implementations for high-throughput enterprise performance. Let's connect to discuss how I can help accelerate your deployment timeline.",
+    "status": "new",
+    "found_at": "2026-12-27T12:55:36.129017+00:00"
   }
 }
