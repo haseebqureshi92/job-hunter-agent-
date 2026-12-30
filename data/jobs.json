@@ -23063,5 +23063,87 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-30T05:46:29.502519+00:00"
+  },
+  "remoteok-1139578": {
+    "id": "remoteok-1139578",
+    "source": "RemoteOK",
+    "title": "Founding Software Engineer",
+    "company": "Neuroscale AI",
+    "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+    "description": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a notetaker, all run by AI agents that work across every step. Teams run Arbi as their ATS or CRM, or sync the ATS they already have and use Arbi alongside it. We're backed by top operators and investors, and we're growing fast. Our momentum is helped by blue-chip partners and programs, including our active DoD SBIR Phase II award and contract. We're hiring Founding Software Engineers to build the agentic infrastructure that will re-write the laws of recruiting as we know it today. The Role You'll work on things that sit at the center of Arbi. AI Matching. Arbi captures a huge amount of signal: candidate profiles, jobs, applications, interviews, outreach, and how recruiters and hiring managers actually decide. You'll turn that into agentic recruiting systems that surface strong matches between candidates, companies and recruiters, across hundreds of millions of profiles, and that get better with every hire. Recruiting OS. You'll build the tools that make Arbi the place where recruiters do their best work: a recruiter CRM, AI-assisted workflows, and deep integrations that take the friction out of every step from first touch to signed offer. The whole stack is TypeScript. Who You Are You have design taste, and you know what elegant SaaS looks like. You're an ex-founder or ex-founding engineer who's done 0 \u00e2\u0086\u0092 1. You pick things up very quickly. You ship with AI every day. You intend to make a sh*t ton of money. How We Build We built Arbi AI-first, all the way down, and we don't ration the tools. Unlimited tokens. Every engineer gets top models with no budget to watch: Claude, GPT, Gemini, whatever does the job best. If running ten agents at once ships it faster, run ten. Agents write the first draft. M",
+    "posted": "2026-12-29T16:01:06+00:00",
+    "tags": [
+      "dev",
+      "design",
+      "saas",
+      "react",
+      "redis",
+      "hr",
+      "sys admin",
+      "infosec",
+      "exec",
+      "technical",
+      "recruiter",
+      "customer support",
+      "marketing",
+      "web dev",
+      "javascript",
+      "typescript",
+      "api",
+      "engineer",
+      "digital nomad"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-30T23:28:18.718267+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer",
+    "source": "WeWorkRemotely",
+    "title": "Outmarket AI: Marketing Engineer",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/outmarket-ai-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote US\n \n\n About Outmarket Outmarket is the AI platform that leading insurance teams use to outperform the market. It works inside the systems an agency already runs on, brings each client\u2019s information into one place, and does the work behind every account across commercial lines, personal lines and employee benefits. More than 10,000 insurance professionals at over 300 firms, from independent agencies to 30 of the 100 largest U.S. brokers, rely on Outmarket. Our mission is to fuel the ambition of the people who protect everyone else. We\u2019ve raised $56.5 million from investors including SignalFire and Permanent Capital, and we\u2019re headquartered in San Francisco. Why this role matters We\u2019re hiring our first Marketing Engineer to build the systems and AI agents that turn our go-to-market strategy into pipeline. You\u2019ll automate our marketing campaigns and build the infrastructure for an AI-native marketing team. The role combines marketing engineering and GTM engineering: you\u2019ll build for ads, content and search as well as for data, signals and outbound. You\u2019ll treat marketing and GTM as a systems problem. You\u2019ll find the manual, repetitive work slowing down our sales and marketing teams, then build AI workflows and agents that do it better and faster. You\u2019ll own what you build from the first prototype to the version the team relies on every day, and you\u2019ll be measured on the pipeline and productivity it creates, not on how many tools you configure. This is a technical role, but it is not product engineering. You won\u2019t work on Outmarket\u2019s product. You\u2019ll build on our GTM stack (Clay, HubSpot, enrichment and sequencing tools, ad platforms, LLMs) and write code where it helps. Why join now Ownership.  You\u2019re the first person in this seat. The agents, the market data, the signal system and the campaign system are yours to design. Who you\u2019ll work with.  You\u2019ll report to our SVP of Marketing and work every day with sales, revenue operations and our CTO. Wha",
+    "posted": "Wed, 30 Dec 2026 21:30:02 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 8,
+    "pitch": "Hi Outmarket team, I can help you build the automated infrastructure and AI agents needed to supercharge your GTM pipeline. As a full-stack and AI engineer, I specialize in treating growth as a software problem\u2014connecting third-party APIs, building custom data pipelines, and orchestrating LLM agents to automate outbound signals, ad workflows, and content generation. I bridge the gap between engineering rigor and commercial outcomes, delivering production-grade systems from initial prototype to dependable daily driver. I would love to discuss how I can help streamline your manual sales and marketing bottlenecks to drive measurable pipeline growth.",
+    "status": "new",
+    "found_at": "2026-12-30T23:28:46.027232+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity",
+    "source": "WeWorkRemotely",
+    "title": "Mind Computing: ETL/Data Integration Developer (Remote Opportunity)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n \n\n Mind Computing is seeking a fulltime, 100% remote  ETL/Data Integration Developer  to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience designing, developing, and maintaining data integration solutions, with strong expertise in Extract, Transform, and Load (ETL) processes, AWS cloud services, and data architecture. This individual will collaborate with cross-functional teams to build scalable, secure, and high-performing data pipelines in an Agile environment. The candidate must reside within the continental US. Responsibilities: Design, develop, and maintain ETL processes to extract, transform, and load data across multiple systems and platforms. Develop, optimize, and maintain scalable data pipelines and integration workflows using AWS cloud services. Collaborate with business analysts, data architects, and technical stakeholders to gather requirements and deliver effective data integration solutions. Perform data validation, profiling, and cleansing to ensure data accuracy, quality, and integrity. Develop and transform X12 healthcare claims transactions to support data exchange and integration requirements. Implement data integration best practices, including security, governance, and compliance with federal requirements. Troubleshoot, debug, and resolve data integration issues while supporting production systems. Document data workflows, system processes, and technical specifications. Participate in Agile ceremonies, including sprint planning, daily stand-ups, and retrospectives. Contribute to team objectives and take on additional responsibilities as needed. Qualifications: Bachelor's degree in Computer Science, Information Technology, or a related field, or equivalent practical experience. 5+ years of experience in ETL development and data integration projects. Strong proficiency with AWS cloud services and data integration tools, including AWS Glue. Extensive exp",
+    "posted": "Wed, 30 Dec 2026 16:45:02 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-30T23:30:16.168024+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq",
+    "source": "WeWorkRemotely",
+    "title": "Thomson Reuters: Implementation Consultant, HighQ",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-implementation-consultant-highq?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States of America, New York, New York\n \n\n Job Description As an Implementation Consultant, you\u2019ll have a proven track record in consulting and project delivery, of SaaS and Enterprise Solutions. You\u2019ll understand the importance of consulting and delivering a high level of customer service. You will be comfortable communicating technical aspects of a project and effectively working with clients to understand their requirements and articulating your proposed solutions based on our software and methods. You\u2019ll need to demonstrate both your technical and business knowledge and relate this to specific situations. Key Responsibilities \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Provide a value-add service to Legal Software customers through training, implementation and best practice consulting \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Work with customers to understand their requirements and provide guidance on how our services and solutions can help them achieve their goals \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Engage with key teams such as Product Management & Customer Success + Support as appropriate to deliver end to end solutions \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Partner with leadership on business-critical initiatives Required Qualifications \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  1\u20132 years of experience implementing SaaS or enterprise software solutions \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Experience using AI tools in day-to-day work \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Strong technical aptitude, including familiarity with software solutions and data analytics \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Demonstrated ability to understand client needs, solve complex problems, and deliver consultative solutions \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Proven ability to manage multiple priorities, work independently, and meet project deadlines \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Strong business acumen and a customer-focused approach to delivering successful outcomes Preferred Qualifications \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Experience with HTML or CSS \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Legal software product knowledge \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Understanding of legal workflows, such as contract or litigation management, or experience in a corporate legal department or law firm \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0  Experience b",
+    "posted": "Wed, 30 Dec 2026 15:15:03 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-30T23:31:08.966871+00:00"
   }
 }
