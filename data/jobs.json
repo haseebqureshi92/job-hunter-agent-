@@ -23161,5 +23161,57 @@
     "pitch": "I lead and build production-grade customer solutions at the intersection of enterprise architecture and cutting-edge AI. As a hands-on engineer with a background delivering full-stack platforms and production AI/ML integrations, I understand what it takes to guide customer-facing engineering teams through complex, ambiguous client environments. My technical experience spans architecting robust data-driven applications, setting rigorous engineering standards, and mentoring developers to deliver tangible business outcomes on tight schedules. I would welcome the opportunity to bring this mix of technical depth, client delivery excellence, and team-building experience to lead your Forward Deployed Engineering initiatives at Databricks.",
     "status": "new",
     "found_at": "2026-12-31T05:47:00.911491+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us",
+    "source": "WeWorkRemotely",
+    "title": "TRM Labs: Senior Software Engineer, Data Governance (US)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/trm-labs-senior-software-engineer-data-governance-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  United States\n \n\n Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure. The Data Platform team builds highly available, scalable data infrastructure for TRM's products and services. As a Software Engineer focused on data governance, you will build the systems that control who and what can access our onchain and offchain data at petabyte scale, trace where it comes from and prove it can be trusted, for both people and AI agents. Ultimately you will help build a safer financial system for billions of people. The impact you will have here: Enforce access control inside the data platform (role, attribute, row and column level), so every person, service and agent sees only what it is allowed to. Protect sensitive data with classification, masking and audit logging, with policies defined as code. Trace data from 190+ blockchains and offchain sources through the lakehouse to the products that use it, with lineage and catalog systems you design. Catch bad data before it reaches customers, with quality checks and data contracts built into pipelines. Give agents across TRM an MCP layer to discover and query data, with governance enforced on every request. Make governance self serve, so engineers and agents can find data and request access without waiting on the platform team. What we're looking for: Bachelor's degree (or equivalent) in Computer Science or a related field. 5+ years of hands-on data engineering, taking systems from design to production. Strong Python, SQL and data modeling, with experience on open table formats and engines such as Iceberg, Spark and StarRocks. Has built, not just configured, one or more of the following on a product",
+    "posted": "Thu, 31 Dec 2026 15:45:02 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-31T23:20:25.640481+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud",
+    "source": "WeWorkRemotely",
+    "title": "NVIDIA: Senior Performance Engineer - DGX Cloud",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-performance-engineer-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  US, CA, Santa Clara\n \n\n NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It\u2019s a unique legacy of innovation that\u2019s fueled by great technology\u2014and amazing people.\u00a0 Today, we\u2019re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what\u2019s never been done before takes vision, innovation, and the world\u2019s best talent. As an NVIDIAN, you\u2019ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. What you'll be doing This role places performance engineering at the center of large-scale AI. You\u2019ll examine how workloads behave across GPUs, networks, storage, and software, then turn findings into practical production improvements. With NVIDIA\u2019s DGX Cloud AI Efficiency Team, we\u2019ll improve AI workload performance, efficiency, and resiliency through careful measurement and collaborative engineering. Responsibilities Assess end-to-end performance, particularly for distributed inference and production serving, across compute, networking, storage, and software. Build and run performance studies to establish baselines, diagnose regressions, and quantify bottlenecks. Define evaluation methods, benchmarks, and success metrics for AI workload performance and efficiency. Apply profiling, observability, and data analysis to develop prioritized optimization plans. Partner with deep learning engineers, platform teams, and GPU architects to validate and deliver improvements. Communicate findings, tradeoffs, and recommendations clearly, helping teams make informed system and software development decisions. What we need to see Requirements A BS or higher in computer science, computer engineering, or a related field, or equivalent experience. 5+ years of",
+    "posted": "Thu, 31 Dec 2026 14:45:03 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-31T23:20:26.460700+00:00"
+  },
+  "workingnomads-https://www.workingnomads.com/job/go/2135080/": {
+    "id": "workingnomads-https://www.workingnomads.com/job/go/2135080/",
+    "source": "WorkingNomads",
+    "title": "Senior Full-Stack Engineer (TypeScript)",
+    "company": "OneYBT",
+    "url": "https://www.workingnomads.com/job/go/2135080/",
+    "description": "Senior Full-Stack Engineer (TypeScript), Remote \n OneYBT (oneybt.com) is a healthcare software company. We are hiring engineers to build a large platform for a healthcare client, covering booking, messaging, payments and staff tools. A detailed clickable prototype already exists. You will help turn it into real software. \n What you will do \n - Build complete features, from screen to database \n - Write automated tests and review other engineers' code \n - Use AI tools, and be responsible for everything they write \n - Show working software every week \n Requirements \n - Must be fluent in English, spoken and written. Interviews, meetings and documents are all in English. \n - 5+ years building web software used by real customers \n - Strong TypeScript, React and SQL \n - Available at least 4 hours a day between 9 AM and 5 PM Mountain Standard Time (UTC-7), Monday to Friday \n Helpful: experience with healthcare, payments or other sensitive data \n Pay: Base $2,500 to $4,000 USD/month, plus performance bonuses. Total pay can exceed $10,000/month. The bonus plan is shared in writing before you accept. Full-time contract, starting with a paid trial task. \n To apply, email ben@oneybt.com with the subject \"Engineer \u2013 [your country]\" and include: \n 1. A link to something you built, and which parts were yours \n 2. Your country, required monthly base and start date \n 3. A 2-minute video in English introducing yourself and one project",
+    "posted": "2026-12-31T16:39:33-05:00",
+    "tags": [
+      "typescript",
+      "react",
+      "engineer",
+      "sql",
+      "Development"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2026-12-31T23:20:27.321622+00:00"
   }
 }
