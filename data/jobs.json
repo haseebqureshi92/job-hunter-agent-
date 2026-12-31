@@ -23145,5 +23145,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-30T23:31:08.966871+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/databricks-manager-fde-forward-deployed-engineering": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/databricks-manager-fde-forward-deployed-engineering",
+    "source": "WeWorkRemotely",
+    "title": "Databricks: Manager - FDE (Forward Deployed Engineering)",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/databricks-manager-fde-forward-deployed-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Remote - India\n     URL:   https://databricks.com \n \n\n CSQ427R331 \n About the Team \n Databricks' Forward Deployed Engineering (FDE) organization is a highly specialized, customer-facing engineering team. We work with our most strategic customers to design, build, and productionize first-of-their-kind data and AI solutions. We deliver impactful business solutions built on the Databricks Data Intelligence Platform while enabling our team to push their curiosity across the latest trends in AI, data engineering, and enterprise application architecture. \n Role Description \n As a  Manager , \u00a0Forward Deployed Engineering , you will hire, develop, and lead a team of Forward Deployed Engineers who build production-grade solutions for our most strategic customers. You will set the technical bar for your team, participate in architecture and design decisions as a hands-on engineering leader, and ensure your team delivers transformational outcomes on the Databricks platform. \n \u00a0 \n This role sits at the intersection of engineering leadership, customer delivery, and talent development. You will be responsible for building a team of exceptional software engineers who thrive in customer-facing environments, driving delivery excellence across engagements, and partnering with cross-functional stakeholders to scale impact.\u00a0 \n The Impact You Will Have \n \n Build an Elite Team : Hire and develop world-class Forward Deployed Engineers, applying the new FDE hiring bar \u2014 prioritizing grounded software engineering experience, top education, top company pedigree, standout builds, and entrepreneurial drive. Every candidate is assessed on five elements, with software engineering at the core. \n Technical Leadership : Participate in key architecture and design decisions as a hands-on engineering manager. Guide your team in delivering production-grade systems spanning data engineering, AI/GenAI applications, and custom software \u2014 ensuring solutions are secure, scalable, and aligned ",
+    "posted": "Thu, 31 Dec 2026 03:15:03 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "I lead and build production-grade customer solutions at the intersection of enterprise architecture and cutting-edge AI. As a hands-on engineer with a background delivering full-stack platforms and production AI/ML integrations, I understand what it takes to guide customer-facing engineering teams through complex, ambiguous client environments. My technical experience spans architecting robust data-driven applications, setting rigorous engineering standards, and mentoring developers to deliver tangible business outcomes on tight schedules. I would welcome the opportunity to bring this mix of technical depth, client delivery excellence, and team-building experience to lead your Forward Deployed Engineering initiatives at Databricks.",
+    "status": "new",
+    "found_at": "2026-12-31T05:47:00.911491+00:00"
   }
 }
