@@ -23213,5 +23213,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2026-12-31T23:20:27.321622+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark",
+    "source": "WeWorkRemotely",
+    "title": "Everforth, Cybercoders: Sr Data Engineer - Healthcare, HIPPA, Databricks, Apache Spark",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/everforth-cybercoders-sr-data-engineer-healthcare-hippa-databricks-apache-spark?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "description": "Headquarters:  Boston, Massachusetts\n \n\n Job Description Job Description Sr Data Engineer  Senior Data Engineer Healthcare  (Medicare/Medicaid) Position Overview  We are seeking a Senior Data Engineer to design, build, and operate robust, secure, and scalable data platforms that enable analytics and product teams supporting Medicare and Medicaid programs. This role will lead data architecture and implementation efforts across cloud environments with a focus on Apache Spark and Databricks-based processing, AWS data services, and strict healthcare compliance (HIPAA/HIPPA). The ideal candidate pairs deep technical expertise in large-scale data engineering with domain knowledge of healthcare payer systems to deliver high-quality, governed data solutions. Qualifications     7+ years of data engineering experience building production data platforms and pipelines, with demonstrable experience in Healthcare, Medicare, or Medicaid data domains.   Deep understanding of healthcare data standards, privacy, and compliance experience working under HIPAA/HIPPA constraints and implementing appropriate security and encryption controls.   Databricks experience (Delta Lake, Unity Catalog, Workflows).   Strong hands-on experience with Apache Spark for large-scale data processing.   Experience with AWS data services (S3, Glue, Redshift, EMR, Lambda, Kinesis) and cloud-native architecture patterns.   Proficient with SQL and relational databases (PostgreSQL, MySQL) and comfortable working with NoSQL stores (MongoDB, Cassandra) as needed.   Proven experience building batch and streaming data pipelines, and knowledge of stream-processing frameworks (Kafka, Kafka Streams, Flink, or Beam).   Strong data modeling skills (dimensional modeling, star schema), experience with parquet/columnar formats, and techniques for performance tuning.   Proficiency in Python, PySpark, Scala, or Java for ETL/ELT development.   Familiarity with orchestration and workflow tools (Airflow), transformation framewor",
+    "posted": "Fri, 01 Jan 2027 17:01:07 +0000",
+    "tags": [
+      "full-stack"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2027-01-01T19:39:50.231358+00:00"
   }
 }
