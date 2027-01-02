@@ -23229,5 +23229,21 @@
     "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
     "status": "new",
     "found_at": "2027-01-01T19:39:50.231358+00:00"
+  },
+  "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering": {
+    "id": "wwr-https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering",
+    "source": "WeWorkRemotely",
+    "title": "Reddit: Senior Android Software Engineer, Consumer Engineering",
+    "company": "",
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-android-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "description": "Headquarters:  Remote - United States\n \n\n \n \n \n \n \n Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit  www.redditinc.com . \n \n \n \n \n The  Reddit Consumer Engineering  organization builds and scales the products that Redditors use directly to discover content, participate in communities, and connect with others. Sitting at the intersection of large-scale distributed systems and core user journeys, Android Software Engineers in Consumer Engineering work with Product Managers, Designers, Data Scientists, ML Engineers, Backend Engineers, and other mobile engineers to build, experiment with, and scale the experiences that help hundreds of millions of users discover, join, navigate, and engage with Reddit. \n This centralized role hires across several high-impact consumer teams, including: \n \n \n Core Product & Feeds:  Home Experience, Recommendations & Content Discovery, Contribution \n \n \n Community & Presence:  Reddit Pro, Youth Experience & Teen Safety, Creator Tools \n \n \n Growth & Engagement:  Authentication, Notifications, Social Sharing, SEO, Onboarding \n \n \n Monetization & Conversion:  Paid User Acquisition, Conversion Funnel Optimization \n \n \n Identity & Security:  Account Management, Trust & Safety \n \n \n What You\u2019ll Do \n \n \n Build and evolve user-facing Android experiences that help people discover, consume, create, and engage with content and communities. \n \n \n Lead projects through the full development lifecycle, from product definition and technical design to implementation, experimentation, launch, and ongoing improvement. \n \n \n Partner with product, design, data science, ML, backend",
+    "posted": "Thu, 03 Dec 2026 18:33:07 +0000",
+    "tags": [
+      "programming"
+    ],
+    "score": 5,
+    "pitch": "(AI drafting failed this run \u2014 check GEMINI_API_KEY / rate limits.)",
+    "status": "new",
+    "found_at": "2027-01-02T05:38:12.328600+00:00"
   }
 }
